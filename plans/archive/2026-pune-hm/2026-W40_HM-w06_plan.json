@@ -1,0 +1,94 @@
+{
+  "week": "2026-W40_HM-w06",
+  "phase": "Build 1",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "walk",
+      "duration_min": 57,
+      "target_zone": "recovery <112 bpm",
+      "purpose": "Active Recovery Walk (completed 4.70 km, 57 min) — Ortho consult day",
+      "notes": "Bike skipped per athlete decision; completed 4.70 km evening walk (avg HR 99 bpm, load 2, 333 kcal). 100% shoulder-safe active recovery."
+    },
+    {
+      "day": "Tue",
+      "discipline": "run",
+      "duration_min": 40,
+      "target_zone": "easy 138-150 bpm",
+      "purpose": "Base Run 1 — aerobic consistency, walk breaks at 150 bpm ceiling",
+      "notes": "Completed (~07:30 AM start). Athlete confirmed effort was strictly EASY (conversational). Optical HR sensor glitched/stuck. High radiant solar heat. Locked as easy for weekly analyst."
+    },
+    {
+      "day": "Tue",
+      "discipline": "strength",
+      "duration_min": 45,
+      "target_zone": "sub-recovery HR",
+      "purpose": "Gym Session A (OCTOBER_STRENGTH_PLAN) — Lower-body strength & metabolic density",
+      "notes": "Leg press (4x10-12), goblet squats (3x10-12), leg extensions (3x12-15), calf raises (4x15), deadbugs (3x12/side), supine leg raises (3x15). Zero shoulder strain."
+    },
+    {
+      "day": "Wed",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "rest",
+      "purpose": "Full Rest Day (Fever Recovery) — Athlete reported fever/fatigue",
+      "notes": "Full rest day taken due to fever. Sleep, hydration, immune recovery. All training sessions shifted to Thu-Sun without skipping anything."
+    },
+    {
+      "day": "Thu",
+      "discipline": "run",
+      "duration_min": 40,
+      "target_zone": "pace-governed: 5:25-5:30/km (HR uncapped)",
+      "purpose": "Build 1 Quality Run (Hard Session #1) — Proper 40-min Fartlek / Intervals",
+      "notes": "COMPLETED (Track 1790818485): 6.13 km in 40:53. 5x (2m ON / 2m float) executed: 5:15, 5:33, 5:33, 5:15, 5:15/km (avg ON pace 5:22/km). Cadence on reps 166-170 spm, max HR 166 bpm, load 65, VO2max 53."
+    },
+    {
+      "day": "Thu",
+      "discipline": "strength",
+      "duration_min": 40,
+      "target_zone": "plyo & core",
+      "purpose": "Gym Session B (OCTOBER_STRENGTH_PLAN) — Low-impact plyometrics & dynamic core",
+      "notes": "Low pogo hops (3x20), low box step-ups w/ knee drive (3x8/leg), skater bounds (3x8/side), hollow body holds (4x30s), Russian twists (3x24), flutter kicks (3x40). Keep plyo light/elastic. Zero heavy hamstring loading."
+    },
+    {
+      "day": "Fri",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_zone": "easy 138-150 bpm",
+      "purpose": "Base Run 3 — Pure Aerobic Flush (NO strides)",
+      "notes": "Start 06:15-06:30 AM. Strict easy Zone 2 jog (HR <150 bpm). Flushes metabolic fatigue from Thursday intervals and plyo. Clear sky morning."
+    },
+    {
+      "day": "Fri",
+      "discipline": "strength",
+      "duration_min": 35,
+      "target_zone": "posterior chain",
+      "purpose": "Gym Session C (OCTOBER_STRENGTH_PLAN) — Posterior chain power & unilateral stability",
+      "notes": "Evening session. Hamstring leg curls (4x10-12), DB RDLs (3x10), walking lunges (3x12/leg), tibialis wall raises (3x20), seated calf raises (3x15), side hip crunches (3x12/side). Speed is done; full Saturday rest ahead to recover."
+    },
+    {
+      "day": "Sat",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "rest",
+      "purpose": "Full Rest Day (Off Legs) — protects Sunday Long Run with fresh legs",
+      "notes": "Zero running, zero gym. Preps Saturday night: chill hydration in fridge, lay out kit/cap/sunglasses, lights out by 22:30."
+    },
+    {
+      "day": "Sun",
+      "discipline": "run",
+      "duration_min": 75,
+      "target_zone": "aerobic + 15 min race-pace tempo/intervals (5:35-5:39/km)",
+      "purpose": "Build 1 Quality Long Run (75 min, ~11.5-12.0 km) — Hard Session #2 (UNTOUCHED)",
+      "notes": "MANDATORY 06:15 AM start. Cap + sunglasses. First 45 min easy (HR 145-155); take 25-30g carbs at min 40; min 45-60 execute quality block (15 min continuous @ 5:35-5:39/km or 3x 4m intervals @ 5:30/km with 1m float, cap HR 165); 15 min easy cooldown. Fresh legs from Saturday rest."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 190,
+    "run_km": 26.5,
+    "swim_sessions": 0,
+    "bike_min": 0,
+    "strength_sessions": 3,
+    "hard_sessions_max": 2
+  }
+}

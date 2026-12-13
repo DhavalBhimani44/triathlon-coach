@@ -1,0 +1,9 @@
+{
+  "name": "Dhaval 70.3 Logbook",
+  "short_name": "D·703",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f4f7",
+  "theme_color": "#f2f4f7",
+  "description": "Mobile-only triathlon, gym armor, and Path A recomp tracker."
+}

@@ -1,0 +1,474 @@
+{
+  "_comment": "LTHR IS NOW FETCHABLE: use mcp__zepp__zepp_training_thresholds. These values are a cache/fallback only - the weekly report must fetch live.",
+  "_run_days_deprecated_note": "Deprecated 2026-09-13 in favor of the latest plans/YYYY-Www_<BLOCK>-w<NN>_plan.json, which covers every discipline, not only running. This field is kept as a fallback for the weekly-analyst's volume-target calculation only until the weekly-planner has produced its first plan.json.",
+  "_known_disruptions_deprecated_note": "Deprecated 2026-09-13 in favor of plans/CALENDAR.md (events) and plans/INJURY_LOG.md (injuries specifically). This array is kept for history and as the seed those files were built from \u2014 new events should be added to CALENDAR.md/INJURY_LOG.md, not here.",
+  "lthr": 180,
+  "lthr_updated": "2026-12-09",
+  "lthr_source": "zepp_training_thresholds current=2026-12-09 (180 bpm, 6:33/km); 2026-12-13 HM track 1797116796 foot summary showed provisional 190 bpm / 6:00/km (360 s/km) pending zepp_training_thresholds endpoint update",
+  "vo2max": 58,
+  "vo2max_updated": "2026-12-02",
+  "vo2max_source": "zepp_training_thresholds live fetch (2026-12-02 run, track 1796216524, 5.01km in Pune) - 58 is NEW ALL-TIME watch high",
+  "_vo2max_comment": "Added 2026-09-27 (Dhaval's request), corrected same day once he supplied the verified run-by-run table: VO2max is tracked in its OWN vo2max_history array below (NOT nested in lthr_history) because it updates on every outdoor run (13 runs, 2026-08-08 to present) while lthr_history only has an entry when the LTHR estimate itself changes/re-confirms (11 entries) -- two run dates (2026-08-08, 2026-09-18) never produced an lthr_history entry at all, so nesting vo2max there would silently drop those two readings. Backfill below is Dhaval's own verified table from zepp-app-mcp's raw workout_history data, not inferred from report prose. [2026-10-04 correction: 2026-09-18 DOES appear in the live LTHR history (172, 5:34/km) and is now carried in lthr_history; only 2026-08-08 has no LTHR estimate (runs_without_an_estimate: 1). The separate-array design is unchanged and still correct.]",
+  "lthr_validation": {
+    "_comment": "RESOLVED 2026-09-13. Originally written 2026-08-30 when the stored lthr was deliberately left at a contradicted 166 pending live confirmation. Superseded once zepp_training_thresholds (added 2026-08-30) started returning 173 directly -- the top-level lthr field has read 173 since then. Keeping this block for history rather than deleting it.",
+    "status": "RESOLVED - live-fetched value (173) now matches the top-level lthr field and has held for 6 consecutive estimates",
+    "original_estimated_range": [
+      172,
+      178
+    ],
+    "resolution": "zepp_training_thresholds is now fetched live every weekly report per REPORT_SPEC.md and CLAUDE.md; no further manual app-reading action needed."
+  },
+  "hr_max_observed": 200,
+  "weight_kg": 90.8,
+  "run_target_total": 60,
+  "run_target_deadline": "2026-12-13",
+  "runs_completed_on_watch": 33,
+  "runs_completed_asof": "2026-12-13",
+  "longest_run_km": 21.3,
+  "run_target_streak_weeks": 1,
+  "run_days": {
+    "Tue": {
+      "session": "Easy run",
+      "duration_min": 40,
+      "active": true
+    },
+    "Thu": {
+      "session": "Fartlek",
+      "duration_min": 55,
+      "active": false,
+      "deferred_until_week": 4,
+      "note": "Dhaval deferring 2 more weeks (wk2, wk3). Resumes wk4 ~14 Sep."
+    },
+    "Sat": {
+      "session": "Easy run",
+      "duration_min": 40,
+      "active": true
+    },
+    "Sun": {
+      "session": "Long run",
+      "duration_min": 65,
+      "active": true
+    }
+  },
+  "known_disruptions": [
+    {
+      "date": "2026-09-01",
+      "type": "exam",
+      "note": "Exam - Tuesday run day"
+    },
+    {
+      "start": "2026-09-02",
+      "end": "2026-09-06",
+      "type": "vacation",
+      "note": "CORRECTED 2026-09-07 (was wrongly logged as starting 09-03): Dhaval confirmed directly the vacation ran Wed 2 Sep - Sun 6 Sep, i.e. it swallows the Wed run day the W35 report had planned to use as a free bank day. Combined with the 1 Sep exam, only Monday 31 Aug was a fully clear day. Trained opportunistically anyway: 1 run (Wed 2 Sep) + 4 swims including a 1,200 m PB."
+    },
+    {
+      "date": "2026-09-26",
+      "type": "exam",
+      "note": "dMAT per Plan B wk5"
+    },
+    {
+      "start": "2026-09-07",
+      "end": "2026-09-13",
+      "type": "injury",
+      "note": "Right shoulder, muscular, pain on backward/extension motion. Icing + meds, expected to clear over the week. Cleared: running, cycling, lower-body gym (Tue day already shoulder-safe as written - DB-based, no barbell). Out: all swimming (3 sessions), all upper-body gym (Upper A + Upper B). Running/lower-gym targets UNCHANGED this week - deliberately not backfilled with extra running. Plan: reports/2026-W37_HM-w03-shoulder-adj.md. If pain persists past Wed/Thu or worsens, reassess rather than push through."
+    }
+  ],
+  "lthr_history": [
+    {
+      "value": 166,
+      "date": "2026-08-29",
+      "pace": "5:22/km"
+    },
+    {
+      "value": 173,
+      "date": "2026-08-30",
+      "pace": "5:25/km"
+    },
+    {
+      "value": 173,
+      "date": "2026-09-02",
+      "pace": "5:25/km",
+      "note": "HELD - first convergence signal"
+    },
+    {
+      "value": 173,
+      "date": "2026-09-08",
+      "pace": "5:27/km"
+    },
+    {
+      "value": 173,
+      "date": "2026-09-12",
+      "pace": "5:28/km"
+    },
+    {
+      "value": 173,
+      "date": "2026-09-13",
+      "pace": "5:30/km",
+      "note": "6th consecutive estimate at 173 bpm (since 30 Aug) - strong convergence. Pace continues drifting slower despite flat bpm; caveated in HM_RACE_PLAN.md as thin/hot-weather data."
+    },
+    {
+      "value": 172,
+      "date": "2026-09-15",
+      "pace": "5:31/km",
+      "note": "First move since convergence -- 1 bpm down. From Tuesday's run, already flagged as running warmer than its easy prescription."
+    },
+    {
+      "value": 172,
+      "date": "2026-09-18",
+      "pace": "5:34/km",
+      "note": "Present in the live zepp_training_thresholds history (fetched 2026-10-04) but absent from this array until now -- added 2026-10-04. Corrects the earlier note that 2026-09-18 never produced an LTHR estimate."
+    },
+    {
+      "value": 172,
+      "date": "2026-09-20",
+      "pace": "5:36/km"
+    },
+    {
+      "value": 172,
+      "date": "2026-09-22",
+      "pace": "5:39/km"
+    },
+    {
+      "value": 171,
+      "date": "2026-09-24",
+      "pace": "5:41/km",
+      "note": "1 bpm dip to 171 bpm. Pace regression artifact in 24.9C dew point."
+    },
+    {
+      "value": 171,
+      "date": "2026-09-27",
+      "pace": "5:44/km",
+      "note": "Held 171 bpm. Threshold pace 5:44/km; VO2max ticked up to 53."
+    },
+    {
+      "value": 171,
+      "date": "2026-09-29",
+      "pace": "6:57/km",
+      "note": "Threshold pace estimate jumped +73 s/km in one step (5:44 -> 6:57) on a 07:30 run, dew point 22.3C. Regression artifact on hot slow runs, not verified against the algorithm."
+    },
+    {
+      "value": 170,
+      "date": "2026-10-01",
+      "pace": "6:48/km",
+      "note": "1 bpm dip to 170 from the interval session; pace estimate did not move toward the interval effort."
+    },
+    {
+      "value": 170,
+      "date": "2026-10-03",
+      "pace": "7:00/km"
+    },
+    {
+      "value": 170,
+      "date": "2026-10-04",
+      "pace": "6:38/km",
+      "note": "Long run 11.50 km. LTHR 170 held for 3 estimates; ~57 s/km slower than the 5:41/km sub-2:00 requirement on the watch's own number -- heat-regression caveat applies."
+    },
+    {
+      "value": 169,
+      "date": "2026-10-26",
+      "pace": "6:35/km",
+      "note": "First run back from left ankle sprain (3.02 km). LTHR dipped 1 bpm to 169."
+    },
+    {
+      "value": 169,
+      "date": "2026-10-28",
+      "pace": "6:48/km",
+      "note": "5.03 km run. LTHR held at 169 bpm."
+    },
+    {
+      "value": 169,
+      "date": "2026-10-30",
+      "pace": "6:57/km",
+      "note": "4.01 km run in humid evening. LTHR held at 169 bpm."
+    },
+    {
+      "value": 169,
+      "date": "2026-11-01",
+      "pace": "6:51/km",
+      "note": "8.02 km long run. LTHR held at 169 bpm for 4th consecutive estimate."
+    },
+    {
+      "date": "2026-11-12",
+      "lthr_bpm": 170,
+      "threshold_pace": "6:57/km",
+      "source": "track 17944438563 Singapore run"
+    },
+    {
+      "date": "2026-11-25",
+      "lthr_bpm": 171,
+      "threshold_pace": "6:55/km",
+      "source": "track 1795612497 run"
+    },
+    {
+      "date": "2026-11-27",
+      "lthr_bpm": 180,
+      "threshold_pace": "6:38/km",
+      "source": "track 1795739773 16.02km run"
+    },
+    {
+      "date": "2026-12-02",
+      "lthr_bpm": 180,
+      "threshold_pace": "6:34/km",
+      "source": "track 1796216524 5.01km Pune comeback run"
+    },
+    {
+      "date": "2026-12-04",
+      "lthr_bpm": 180,
+      "threshold_pace": "6:43/km",
+      "source": "track 1796391859 4.14km easy cruise"
+    },
+    {
+      "date": "2026-12-06",
+      "lthr_bpm": 180,
+      "threshold_pace": "6:39/km",
+      "source": "track 1796558613 9.00km dress rehearsal"
+    },
+    {
+      "date": "2026-12-09",
+      "lthr_bpm": 180,
+      "threshold_pace": "6:33/km",
+      "source": "track 1796782201 4.80km race opener"
+    }
+  ],
+  "vo2max_history": [
+    {
+      "date": "2026-08-08",
+      "value": 49,
+      "distance_km": 3.36,
+      "track_id": "1786191738"
+    },
+    {
+      "date": "2026-08-29",
+      "value": 49,
+      "distance_km": 5.65,
+      "track_id": "1787970240"
+    },
+    {
+      "date": "2026-08-30",
+      "value": 49,
+      "distance_km": 8.42,
+      "track_id": "1788056390"
+    },
+    {
+      "date": "2026-09-02",
+      "value": 49,
+      "distance_km": 5.55,
+      "track_id": "1788315670"
+    },
+    {
+      "date": "2026-09-08",
+      "value": 50,
+      "distance_km": 5.52,
+      "track_id": "1788833146"
+    },
+    {
+      "date": "2026-09-12",
+      "value": 50,
+      "distance_km": 7.36,
+      "track_id": "1789177928"
+    },
+    {
+      "date": "2026-09-13",
+      "value": 51,
+      "distance_km": 10.25,
+      "track_id": "1789263318"
+    },
+    {
+      "date": "2026-09-15",
+      "value": 51,
+      "distance_km": 5.34,
+      "track_id": "1789437220"
+    },
+    {
+      "date": "2026-09-18",
+      "value": 51,
+      "distance_km": 5.32,
+      "track_id": "1789697090"
+    },
+    {
+      "date": "2026-09-20",
+      "value": 52,
+      "distance_km": 9.51,
+      "track_id": "1789868175"
+    },
+    {
+      "date": "2026-09-22",
+      "value": 52,
+      "distance_km": 5.3,
+      "track_id": "1790042740"
+    },
+    {
+      "date": "2026-09-24",
+      "value": 52,
+      "distance_km": 5.32,
+      "track_id": "1790215550"
+    },
+    {
+      "date": "2026-09-27",
+      "value": 53,
+      "distance_km": 8.15,
+      "track_id": "1790473673"
+    },
+    {
+      "date": "2026-09-29",
+      "value": 53,
+      "distance_km": 5.02,
+      "track_id": "1790647200"
+    },
+    {
+      "date": "2026-10-01",
+      "value": 53,
+      "distance_km": 6.13,
+      "track_id": "1790818485"
+    },
+    {
+      "date": "2026-10-03",
+      "value": 54,
+      "distance_km": 4.61,
+      "track_id": "1790993163"
+    },
+    {
+      "date": "2026-10-04",
+      "value": 54,
+      "distance_km": 11.5,
+      "track_id": "1791074241"
+    },
+    {
+      "date": "2026-10-26",
+      "value": 54,
+      "distance_km": 3.02,
+      "track_id": "1793022387"
+    },
+    {
+      "date": "2026-10-28",
+      "value": 55,
+      "distance_km": 5.03,
+      "track_id": "1793194272"
+    },
+    {
+      "date": "2026-10-30",
+      "value": 55,
+      "distance_km": 4.01,
+      "track_id": "1793365917"
+    },
+    {
+      "date": "2026-11-01",
+      "value": 55,
+      "distance_km": 8.02,
+      "track_id": "1793493583"
+    },
+    {
+      "date": "2026-11-03",
+      "value": 56,
+      "distance_km": 5.64,
+      "track_id": "1793712334"
+    },
+    {
+      "date": "2026-11-04",
+      "value": 56,
+      "distance_km": 4.01,
+      "track_id": "1793799111"
+    },
+    {
+      "date": "2026-11-06",
+      "value": 56,
+      "distance_km": 12.04,
+      "track_id": "1793924800"
+    },
+    {
+      "date": "2026-11-12",
+      "value": 57,
+      "distance_km": 6.54,
+      "track_id": "1794438563"
+    },
+    {
+      "date": "2026-11-23",
+      "value": 57,
+      "distance_km": 6.03,
+      "track_id": "1795438488"
+    },
+    {
+      "date": "2026-11-25",
+      "value": 57,
+      "distance_km": 4.31,
+      "track_id": "1795612497"
+    },
+    {
+      "date": "2026-11-27",
+      "value": 57,
+      "distance_km": 16.02,
+      "track_id": "1795739773"
+    },
+    {
+      "date": "2026-12-02",
+      "value": 58,
+      "distance_km": 5.01,
+      "track_id": "1796216524"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 58,
+      "distance_km": 4.14,
+      "track_id": "1796391859"
+    },
+    {
+      "date": "2026-12-06",
+      "value": 58,
+      "distance_km": 9.0,
+      "track_id": "1796558613"
+    },
+    {
+      "date": "2026-12-09",
+      "value": 58,
+      "distance_km": 4.8,
+      "track_id": "1796782201"
+    },
+    {
+      "date": "2026-12-13",
+      "value": 58,
+      "distance_km": 21.3,
+      "track_id": "1797116796"
+    }
+  ],
+  "_vo2max_history_source": "Dhaval's own zepp-app-mcp source + a direct query of his Zepp account's workout_history for every outdoor_running record to date (13 runs, 2026-08-08 to 2026-09-27), supplied 2026-09-27. Field origin: summary.VO2_max on each run record (COMMON_FIELDS in workouts.py); zepp_training_thresholds (server.py:338-343) takes the latest running record's value. Update every week: after the weekly run, append the new (date, value, distance_km, track_id) row rather than only overwriting the top-level vo2max/vo2max_updated fields -- the top-level fields are the current snapshot, this array is the full trajectory.",
+  "threshold_pace_sec_per_km": 393,
+  "weight_updated": "2026-11-03",
+  "weight_history": [
+    {
+      "kg": 87,
+      "date": "2025-12-15",
+      "source": "scale (verified)"
+    },
+    {
+      "kg": 93,
+      "date": "2026-07-20",
+      "source": "scale (verified)"
+    },
+    {
+      "kg": 95,
+      "date": "2026-09-05",
+      "source": "self-reported"
+    }
+  ],
+  "height_cm": 183,
+  "weight_note": "The 90 kg reported on 2026-08-29 was an ERROR, retracted by Dhaval 2026-09-05. Do not use it.",
+  "protein_target_g": 170,
+  "protein_floor_g": 150,
+  "protein_note": "Revised down from 210 g on 2026-09-05. 210 was scaled to TOTAL bodyweight, which overestimates for someone at BMI 28.4 \u2014 fat mass does not need feeding. 170 g = 1.79 g/kg total, 1.93 g/kg target weight (88 kg), ~2.3 g/kg estimated lean mass. Squarely in the supported range. He was struggling to reach 150 g.",
+  "known_meals": {
+    "breakfast": {
+      "item": "Protein oats \u2014 50 g oats + 250 ml milk",
+      "protein_g": 21,
+      "kcal": 355,
+      "note": "His actual, established breakfast. Confirmed 2026-09-06. Anchor the day on this, do not replace it."
+    }
+  },
+  "food_preferences": {
+    "self_described": "insane foodie \u2014 cannot eat the same thing daily, needs 3-5 alternatives per meal",
+    "sweets": "loves them, has them AFTER lunch deliberately (his own reasoning: no spike on an empty stomach \u2014 correct)",
+    "evening_snack": "murmura and namkeen",
+    "flexibility": "wants the plan adjusted to him, not him to the plan; 'can adjust a little'"
+  },
+  "weight_source": "zepp_body_composition live fetch (2026-11-03T07:42:57Z): 90.8 kg (down from 95.0 kg on 2026-09-05). BMI 27.1 at 183cm."
+}

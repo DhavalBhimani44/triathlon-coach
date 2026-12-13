@@ -1,0 +1,86 @@
+{
+  "week": "2026-W51_TRI-w01",
+  "phase": "Post-HM Decompression (W51 — Path A 2027-2028 Launch)",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest",
+      "purpose": "Pune to Rajkot return + absorb 845 HM load and Km 15/19 calf/ham cramps",
+      "notes": "Zero training. 3.5-4L fluids + ORS, 150+ g veg protein, ~2200-2350 kcal recovery meals, light 10m walk, 8h+ sleep."
+    },
+    {
+      "day": "Tue",
+      "discipline": "strength",
+      "duration_min": 45,
+      "target_pace": null,
+      "target_zone": "RPE 6-7 (3+ RIR, zero failure)",
+      "purpose": "Fasted morning scale weigh-in + Gym 1: Upper Pump, Biceps & Core ONLY",
+      "notes": "AM: sync fasted weight on scale (prior 90.8 kg Nov 03) + check stairs calf soreness. PM: mandatory 5m shoulder warmup + chest-supported row, neutral incline DB press, lateral raises, biceps + hammers, cable crunches. ZERO leg work."
+    },
+    {
+      "day": "Wed",
+      "discipline": "bike",
+      "duration_min": 35,
+      "target_pace": null,
+      "target_zone": "Zone 1-2 (<135 bpm, 85+ rpm)",
+      "purpose": "Easy zero-impact bike flush (Dec pool-slot placeholder) + gentle evening mobility",
+      "notes": "Stationary bike or flat Montra spin; skip if calves still feel beat up. Gentle foam rolling in evening."
+    },
+    {
+      "day": "Thu",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest (Rest Firewall)",
+      "purpose": "CNS & tendon recovery reset",
+      "notes": "Walk + mobility only, early dinner by 20:30, 155g protein, lights out 23:15."
+    },
+    {
+      "day": "Fri",
+      "discipline": "bike",
+      "duration_min": 40,
+      "target_pace": null,
+      "target_zone": "Zone 2 (<140 bpm)",
+      "purpose": "AM: Dec pool-slot bike flush",
+      "notes": "Smooth easy spin on Montra Blues 1.1 or stationary bike."
+    },
+    {
+      "day": "Fri",
+      "discipline": "strength",
+      "duration_min": 45,
+      "target_pace": null,
+      "target_zone": "RPE 6-7 (2-3 RIR)",
+      "purpose": "PM Gym 2: Back Width, Delts, Biceps #2 & Hanging Leg Raises",
+      "notes": "5m shoulder warmup; neutral pulldowns, cable rows, face pulls, incline curls, hammer curls, hanging leg raises. Still ZERO lower-body lifting."
+    },
+    {
+      "day": "Sat",
+      "discipline": "run",
+      "duration_min": 27,
+      "target_pace": "7:20-7:45/km",
+      "target_zone": "Easy (<148 bpm) — GATED on stairs + 10x SL calf-raise test",
+      "purpose": "Gated re-entry jog (3.5-4.0 km) + 15m ATFL/tibialis prehab",
+      "notes": "Run ONLY if stairs AND 10x single-leg calf raises are 0/10 pain-free. Otherwise swap cleanly to 35m easy bike."
+    },
+    {
+      "day": "Sun",
+      "discipline": "bike",
+      "duration_min": 60,
+      "target_pace": null,
+      "target_zone": "Zone 2 (<142 bpm)",
+      "purpose": "Montra Blues 1.1 easy aerobic ride (+ optional 3.5-4.0 km easy jog if Sat 0/10)",
+      "notes": "Low-impact aerobic anchor + Electral hydration. Keep total W51 run distance strictly <=8 km."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 55,
+    "run_km": 8,
+    "swim_sessions": 0,
+    "bike_min": 135,
+    "strength_sessions": 2,
+    "hard_sessions_max": 0
+  }
+}

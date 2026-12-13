@@ -1,0 +1,95 @@
+{
+  "week": "2026-W45_HM-w11",
+  "phase": "Build 2 / Pre-Singapore Bank",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "strength",
+      "duration_min": 45,
+      "target_pace": null,
+      "target_zone": "recovery / hypertrophy",
+      "purpose": "Lower-body strength & core stability (Session A)",
+      "notes": "Leg press, goblet squats, calf raises, supine core. Rest legs off running."
+    },
+    {
+      "day": "Tue",
+      "discipline": "run",
+      "duration_min": 40,
+      "target_pace": "7:00-7:25/km (opening 15m @ 7:15-7:30/km)",
+      "target_zone": "easy 81-87% (138-147 bpm)",
+      "purpose": "Base aerobic run with strict 15-min opening governor",
+      "notes": "Start 06:15 AM. First 15 min capped at 7:15-7:30/km (<145 bpm). Walk 60s if HR touches 150 bpm."
+    },
+    {
+      "day": "Tue",
+      "discipline": "bike",
+      "duration_min": 30,
+      "target_pace": null,
+      "target_zone": "Zone 1-2 recovery (<130 bpm)",
+      "purpose": "Evening active recovery flush spin",
+      "notes": "Easy cadence (85-90 rpm) to clear metabolic waste from morning run."
+    },
+    {
+      "day": "Wed",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_pace": "7:10-7:35/km (strides @ 5:20-5:35/km)",
+      "target_zone": "easy 81-87% (138-147 bpm)",
+      "purpose": "Base easy run + neuromuscular cadence strides",
+      "notes": "Finish with 4x 15s light strides at 168+ spm cadence on flat ground. Zero competitive football."
+    },
+    {
+      "day": "Wed",
+      "discipline": "strength",
+      "duration_min": 35,
+      "target_pace": null,
+      "target_zone": "hypertrophy / core",
+      "purpose": "Core cinching & posterior chain (Session C)",
+      "notes": "DB RDLs, lunges, deadbugs, hollow holds. Light weights."
+    },
+    {
+      "day": "Thu",
+      "discipline": "bike",
+      "duration_min": 25,
+      "target_pace": null,
+      "target_zone": "Zone 1 recovery (<120 bpm)",
+      "purpose": "Active recovery flush spin & rest off impact",
+      "notes": "Light non-impact flush. Completely OFF LEGS from running to guarantee full recovery before Friday morning long run."
+    },
+    {
+      "day": "Fri",
+      "discipline": "run",
+      "duration_min": 75,
+      "target_pace": "6:50-7:15/km (opening 20m @ 7:10-7:25/km)",
+      "target_zone": "easy 81-87% (140-150 bpm, drift to 154 permitted late)",
+      "purpose": "Banked pre-Singapore long run (~10.5-11.0 km)",
+      "notes": "Start 06:00 AM sharp. Cap & sunglasses mandatory. Minute-40 fuel test (1 date/gel + water). 35 hours of recovery before Saturday 18:50 flight."
+    },
+    {
+      "day": "Sat",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "rest",
+      "purpose": "Transit & travel day (Rajkot -> AMD -> Singapore)",
+      "notes": "Flight AI 2938 AMD 18:50 -> DEL 20:30 | AI 2380 DEL 22:35 -> SIN 07:00. Wear compression socks / ankle brace."
+    },
+    {
+      "day": "Sun",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "rest / recovery",
+      "purpose": "Arrival in Singapore (lands 07:00 AM) & hotel settling",
+      "notes": "Rest off impact. Optional gentle 20m walking recon or hotel pool shakeout. Zero volume pressure."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 150,
+    "run_km": 21,
+    "swim_sessions": 0,
+    "bike_min": 55,
+    "strength_sessions": 2,
+    "hard_sessions_max": 1
+  }
+}

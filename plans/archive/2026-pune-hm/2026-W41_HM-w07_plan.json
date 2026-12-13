@@ -1,0 +1,71 @@
+{
+  "week": "2026-W41_HM-w07",
+  "phase": "Build 1 (Acute Left Ankle Injury Suspension & Swelling Control)",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "football",
+      "duration_min": 80,
+      "target_zone": "match intensity, Hard Session #1",
+      "purpose": "Competitive Football Match (Evening) - INJURY SUSTAINED",
+      "notes": "Left ankle inversion sprain with audible/felt pop and acute lateral swelling ('small ball' over ATFL). All subsequent running suspended."
+    },
+    {
+      "day": "Tue",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "acute protection / elevation",
+      "purpose": "Phase 1 Acute Injury Protocol - Left Ankle",
+      "notes": "ZERO weight bearing. Keep ankle elevated above heart on 2-3 pillows. Snug compression wrap. NO heat/hot water. Ottawa rules check & X-ray advised."
+    },
+    {
+      "day": "Wed",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "acute protection / elevation",
+      "purpose": "Phase 1 Acute Injury Protocol - Swelling Control",
+      "notes": "Running SUSPENDED. Elevation and compression. Optional: supine core (deadbugs with arms crossed over chest, hollow holds, reverse crunches). Zero ankle load."
+    },
+    {
+      "day": "Thu",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "acute protection / elevation",
+      "purpose": "Phase 1 Acute Injury Protocol - Swelling Reassessment",
+      "notes": "Running SUSPENDED. Re-evaluate lateral hematoma. Continue elevation above heart level whenever sitting/lying."
+    },
+    {
+      "day": "Fri",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "early gentle mobility (non-weight bearing)",
+      "purpose": "Phase 2 Transition - Ankle Alphabets",
+      "notes": "Running SUSPENDED. If acute swelling has stabilized: non-weight-bearing ankle alphabets (A-Z with big toe in air) 2-3x/day to pump lymphatic fluid."
+    },
+    {
+      "day": "Sat",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "early joint mobility",
+      "purpose": "Phase 2 Non-Weight-Bearing Mobility",
+      "notes": "Running SUSPENDED. Ankle alphabets, gentle plantarflexion/dorsiflexion without resistance. Gentle flat-foot walking around house only if completely pain-free."
+    },
+    {
+      "day": "Sun",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "reassessment",
+      "purpose": "End-of-Week Injury Assessment & W42 Cross-Training Setup",
+      "notes": "Running SUSPENDED. Assess weight-bearing tolerance. Setup stationary indoor bike cross-training plan for Week 42."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 0,
+    "run_km": 0,
+    "football_sessions": 1,
+    "swim_sessions": 0,
+    "bike_min": 0,
+    "strength_sessions": 0,
+    "hard_sessions_max": 1
+  }
+}

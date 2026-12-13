@@ -1,0 +1,95 @@
+{
+  "week": "2026-W38_HM-w04",
+  "phase": "Base",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "rest",
+      "purpose": "Full recovery post Sunday 10.25 km long run and short sleep (5h48m)",
+      "notes": "Hydration, light mobility, target 23:30 sleep onset"
+    },
+    {
+      "day": "Tue",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_zone": "easy (140–151 bpm / 81–87% LTHR)",
+      "purpose": "Base Run 1 — aerobic maintenance with strict slow-start discipline",
+      "notes": "No pace target — first 3-4 min should feel almost too easy; check HR at that mark and back off before it climbs toward 148-150. HR watch alert set to 149-150 bpm."
+    },
+    {
+      "day": "Tue",
+      "discipline": "strength",
+      "duration_min": 45,
+      "target_zone": "sub-recovery HR",
+      "purpose": "Lower-body gym — posterior chain durability and tendon strength",
+      "notes": "DB Romanian deadlifts (4x6-8), goblet squats, lunges, calf raises; strictly shoulder-safe"
+    },
+    {
+      "day": "Wed",
+      "discipline": "bike",
+      "duration_min": 45,
+      "target_zone": "recovery / easy (HR <135 bpm)",
+      "purpose": "Aerobic Ride 1 (Done: 16.2 km, HR 137, load 46)",
+      "notes": "Completed morning."
+    },
+    {
+      "day": "Wed",
+      "discipline": "football",
+      "duration_min": 80,
+      "target_zone": "match effort (Hard Session #1)",
+      "purpose": "Football match (evening) — counts as Hard Session #1 (load ~200–440+)",
+      "notes": "Placement rule triggered: Thursday fartlek / LTHR test cancelled, downgrades to easy recovery"
+    },
+    {
+      "day": "Thu",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_zone": "easy recovery (HR <145 bpm / Active Recovery & Fat Burning)",
+      "purpose": "Base Run 2 — active aerobic recovery flush post-football",
+      "notes": "Fartlek & Guided LTHR test cancelled due to Wednesday football. Strict HR ceiling at 145 bpm."
+    },
+    {
+      "day": "Thu",
+      "discipline": "strength",
+      "duration_min": 20,
+      "target_zone": "recovery HR",
+      "purpose": "Core stability and hip pelvic control",
+      "notes": "Dead bugs, bird dogs, glute bridges; avoid planks or hanging movements (shoulder-safe)"
+    },
+    {
+      "day": "Fri",
+      "discipline": "bike",
+      "duration_min": 50,
+      "target_zone": "recovery / easy (HR <135 bpm)",
+      "purpose": "Aerobic Ride 2 (~20 km) — complete 40 km weekly bike target, flush legs before weekend running",
+      "notes": "Strictly pure aerobic stance: flat route, light gear, HR <135 bpm"
+    },
+    {
+      "day": "Sat",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_zone": "easy (140–151 bpm / 81–87% LTHR)",
+      "purpose": "Base Run 3 — easy aerobic volume and RPE recalibration",
+      "notes": "Must feel genuinely effortless (RPE 1–2) with measured HR strictly below 151 bpm"
+    },
+    {
+      "day": "Sun",
+      "discipline": "run",
+      "duration_min": 65,
+      "target_zone": "aerobic (145–158 bpm / 84–91% LTHR, ceiling 165 bpm)",
+      "purpose": "Base Run 4 — consolidate ~10 km endurance and test in-run carbohydrate fueling",
+      "notes": "Take 30g carbs (gel/dates/carb drink) + electrolytes at 40 min; zero time above 170 bpm"
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 175,
+    "run_km": 24,
+    "swim_sessions": 0,
+    "bike_min": 95,
+    "bike_km": 40,
+    "strength_sessions": 2,
+    "hard_sessions_max": 2
+  }
+}

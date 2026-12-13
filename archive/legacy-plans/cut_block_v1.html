@@ -1,0 +1,549 @@
+<title>The 88 Kilo Cut</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+  --ground:#F5F5F2; --raised:#FFFFFF; --sunk:#EDEDE8;
+  --ink:#14181A; --ink-2:#4A5157; --ink-3:#7C848A;
+  --rule:#DDDDD6; --rule-2:#C8C8C0;
+  --primary:#26356B; --primary-soft:#E7EAF4;
+  --signal:#9A6608; --signal-soft:#F7EDD8;
+  --good:#2E6B4F; --good-soft:#E2EFE8;
+  --warn:#A33C2E; --warn-soft:#F8E7E3;
+  --display:'Archivo',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --body:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --data:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#14161A; --raised:#1C1F24; --sunk:#101216;
+    --ink:#E9EAE6; --ink-2:#A8AEB4; --ink-3:#767D84;
+    --rule:#2A2E34; --rule-2:#3A3F46;
+    --primary:#8FA1E0; --primary-soft:#1E2540;
+    --signal:#E0A94A; --signal-soft:#33280F;
+    --good:#6DB395; --good-soft:#16281F;
+    --warn:#DE8878; --warn-soft:#2E1A16;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#14161A; --raised:#1C1F24; --sunk:#101216;
+  --ink:#E9EAE6; --ink-2:#A8AEB4; --ink-3:#767D84;
+  --rule:#2A2E34; --rule-2:#3A3F46;
+  --primary:#8FA1E0; --primary-soft:#1E2540;
+  --signal:#E0A94A; --signal-soft:#33280F;
+  --good:#6DB395; --good-soft:#16281F;
+  --warn:#DE8878; --warn-soft:#2E1A16;
+}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--body);
+  font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px 96px}
+h1,h2,h3,.lbl,.num,table,.chip{font-family:var(--display)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.04;font-weight:700;
+  letter-spacing:-.025em;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,3.4vw,28px);font-weight:600;letter-spacing:-.015em;
+  line-height:1.18;text-wrap:balance;margin:0}
+h3{font-size:17px;font-weight:600;letter-spacing:-.005em;margin:0}
+p{margin:0}
+.lbl{font-family:var(--display);font-size:11px;font-weight:600;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--ink-3)}
+.mono{font-family:var(--data);font-variant-numeric:tabular-nums}
+
+header{padding:64px 0 40px;border-bottom:2px solid var(--ink)}
+.eyebrow{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:22px}
+.dek{font-size:19px;color:var(--ink-2);margin-top:20px;max-width:60ch}
+
+section{padding-top:52px}
+.sechead{display:flex;align-items:baseline;gap:14px;
+  border-bottom:1px solid var(--rule-2);padding-bottom:11px;margin-bottom:26px}
+.sechead .n{font-family:var(--data);font-size:13px;font-weight:600;color:var(--primary)}
+.stack{display:flex;flex-direction:column;gap:20px}
+.prose{max-width:66ch}
+.prose+.prose{margin-top:14px}
+
+.verdict{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:34px}
+.vcell{background:var(--raised);padding:16px 18px}
+.vcell .num{display:block;font-family:var(--data);font-size:27px;font-weight:600;
+  letter-spacing:-.02em;line-height:1.1}
+.vcell .cap{font-size:12.5px;color:var(--ink-3);margin-top:5px;font-family:var(--display)}
+
+.phases{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.phase{background:var(--raised);border:1px solid var(--rule);padding:19px}
+.phase.p1{border-left:4px solid var(--warn)}
+.phase.p2{border-left:4px solid var(--signal)}
+.phase.p3{border-left:4px solid var(--good)}
+.phase .when{font-family:var(--data);font-size:12px;color:var(--ink-3);margin-top:3px}
+.phase p{font-size:14.5px;color:var(--ink-2);margin-top:11px;line-height:1.55}
+.phase .rate{font-family:var(--data);font-size:20px;font-weight:600;margin-top:13px;display:block}
+
+.scroll{overflow-x:auto;border:1px solid var(--rule);background:var(--raised)}
+table{width:100%;border-collapse:collapse;font-size:14px;
+  font-variant-numeric:tabular-nums;min-width:440px}
+th{font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule-2);
+  white-space:nowrap;background:var(--sunk)}
+td{padding:10px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+tbody tr:last-child td{border-bottom:none}
+td.n,th.n{text-align:right;font-family:var(--data)}
+td.k{font-family:var(--data);font-size:13px;color:var(--ink-2);white-space:nowrap}
+tr.band td{background:var(--primary-soft)}
+tr.total td{font-weight:600;border-top:2px solid var(--ink);background:var(--sunk)}
+
+.chip{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.07em;
+  text-transform:uppercase;padding:3px 8px;border-radius:2px;white-space:nowrap}
+.c-warn{background:var(--warn-soft);color:var(--warn)}
+.c-sig{background:var(--signal-soft);color:var(--signal)}
+.c-good{background:var(--good-soft);color:var(--good)}
+.c-pri{background:var(--primary-soft);color:var(--primary)}
+
+.note{border-left:3px solid var(--primary);background:var(--raised);
+  padding:16px 20px;font-size:15.5px;color:var(--ink-2);line-height:1.58}
+.note.alert{border-left-color:var(--warn)}
+.note.key{border-left-color:var(--signal)}
+.note strong{color:var(--ink)}
+
+.rules{display:flex;flex-direction:column;gap:0;border:1px solid var(--rule);
+  background:var(--raised)}
+.rule-row{display:flex;gap:16px;padding:15px 18px;border-bottom:1px solid var(--rule);
+  font-size:15px;line-height:1.55;color:var(--ink-2)}
+.rule-row:last-child{border-bottom:none}
+.rule-row .mk{font-family:var(--data);font-size:12px;font-weight:600;
+  color:var(--primary);flex-shrink:0;width:22px;padding-top:3px}
+.rule-row strong{color:var(--ink)}
+
+footer{margin-top:72px;padding-top:22px;border-top:1px solid var(--rule);
+  font-size:13.5px;color:var(--ink-3);max-width:66ch}
+a{color:var(--primary)}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">
+    <span class="lbl">Cut Block v1</span>
+    <span class="lbl" style="color:var(--primary)">7 Sep &rarr; 13 Dec 2026</span>
+    <span class="lbl">Pure vegetarian &middot; 95 kg &middot; 183 cm</span>
+  </div>
+  <h1>Aggressive, then protected.</h1>
+  <p class="dek">Fourteen weeks. The deficit is front-loaded into the seven weeks where it costs
+  the race nothing, then eased before the peak block so the sessions that decide 13 December
+  arrive fuelled. Body composition continues past the race into a second block.</p>
+
+  <div class="verdict">
+    <div class="vcell"><span class="num">0.8&#37;</span><span class="cap">per week, weeks 3&ndash;9</span></div>
+    <div class="vcell"><span class="num">88.7 kg</span><span class="cap">projected race weight</span></div>
+    <div class="vcell"><span class="num">&minus;6.3 kg</span><span class="cap">total, ~13&ndash;16 s/km</span></div>
+    <div class="vcell"><span class="num">170 g</span><span class="cap">protein target &middot; 150 g floor</span></div>
+  </div>
+</header>
+
+<section>
+  <div class="sechead"><span class="n">01</span><h2>Start here: you don't track</h2></div>
+  <div class="stack">
+    <p class="prose">Every calorie number below is built on an estimated maintenance of
+    <span class="mono">3,200 kcal</span>. That estimate could be wrong by 400 kcal in either
+    direction, which is the difference between this working and this stalling. So the first ten
+    days are measurement, not cutting.</p>
+
+    <div class="rules">
+      <div class="rule-row"><span class="mk">01</span><div><strong>Log everything for 10 days, eating normally.</strong> Any app. Weigh rice, dal, atta and paneer dry or raw &mdash; eyeballed portions of Gujarati food are wrong by 30&ndash;40&#37; and always in the same direction.</div></div>
+      <div class="rule-row"><span class="mk">02</span><div><strong>Weigh yourself daily, same conditions.</strong> Morning, after the toilet, before food or water. Record all seven days &mdash; you use the <em>average</em>, never a single reading.</div></div>
+      <div class="rule-row"><span class="mk">03</span><div><strong>After 10 days:</strong> if weight held steady, your average intake <em>is</em> your maintenance. If it moved, adjust by <span class="mono">7,700 kcal per kg</span> over the period. That number replaces the 3,200 estimate everywhere below.</div></div>
+    </div>
+
+    <div class="note key"><strong>Two things start immediately, no calibration needed.</strong>
+    The 170 g protein target and the 23:30 bedtime. Neither depends on knowing your maintenance,
+    and both are doing more work for muscle retention than the calorie number is.</div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">02</span><h2>Three phases, not one deficit</h2></div>
+  <div class="stack">
+    <p class="prose">A flat 14-week deficit would put you at your leanest and most depleted
+    exactly when your training peaks &mdash; weeks 10&ndash;13 carry 40&ndash;44 km, race-pace
+    work and 19 km long runs. That is the worst possible week to be short on glycogen. So the
+    cut is shaped around the race, not against it.</p>
+
+    <div class="phases">
+      <div class="phase p1">
+        <h3>Phase 1 &mdash; Aggressive</h3>
+        <div class="when">HM weeks 3&ndash;9 &middot; 7 Sep &ndash; 25 Oct</div>
+        <span class="rate">&minus;0.8&#37;/wk</span>
+        <p>The whole cut happens here, while run volume is still building and the sessions are
+        forgiving. 95.0 &rarr; 89.8 kg. This is the aggressive block you asked for.</p>
+      </div>
+      <div class="phase p2">
+        <h3>Phase 2 &mdash; Hold</h3>
+        <div class="when">HM weeks 10&ndash;13 &middot; 26 Oct &ndash; 22 Nov</div>
+        <span class="rate">&minus;0.3&#37;/wk</span>
+        <p>Peak training. The deficit shrinks to almost nothing so quality survives. You still
+        drift down, but slowly. Week 13 is your dress rehearsal &mdash; it needs you fed.</p>
+      </div>
+      <div class="phase p3">
+        <h3>Phase 3 &mdash; Fuel</h3>
+        <div class="when">HM weeks 14&ndash;16 &middot; 23 Nov &ndash; 13 Dec</div>
+        <span class="rate">maintenance</span>
+        <p>No deficit. Taper needs full glycogen. The scale will rise 1&ndash;1.5 kg in the final
+        week from stored carbohydrate and water &mdash; that is the plan working, not failing.</p>
+      </div>
+    </div>
+
+    <div class="note alert"><strong>The honest trade-off: this does not reach 86&ndash;87 kg.</strong>
+    That target was set at 94 kg with 16 weeks to go. At 95 kg with 14 weeks left, hitting it
+    means either cutting through your peak block or running a rate that costs lean mass. The gap
+    is <span class="mono">1.7 kg</span> &mdash; worth about <span class="mono">4 s/km</span>.
+    You would be trading your best training weeks for four seconds. Take 88.7 kg.</div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">03</span><h2>The 12&ndash;15&#37; goal, and when it actually lands</h2></div>
+  <div class="stack">
+    <p class="prose">From the side photo: there is <strong>real muscle there</strong> &mdash;
+    deltoid and arm development consistent with the gym block, and a chest that has been trained.
+    Fat is carried centrally and anteriorly, the standard male pattern, and the standard pattern
+    that responds well to a deficit. No abdominal definition yet.</p>
+
+    <div class="note alert"><strong>What that photo cannot do is give you a number.</strong>
+    Visual body-fat estimation is &plusmn;5&#37; even for people who do it professionally, and
+    worse from a single angle with the lower body clothed. My honest read is somewhere in the
+    <span class="mono">22&ndash;27&#37;</span> band. That is a guess, not a measurement, and you
+    should not plan off it.</div>
+
+    <p class="prose">Here is why that matters more than it did last week &mdash; the size of the
+    job changes completely depending on where you actually start:</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>If you're at</th><th class="n">Lean mass</th><th class="n">Weight at 15&#37;</th><th class="n">Lose</th><th class="n">Weight at 12&#37;</th><th class="n">Lose</th></tr></thead>
+        <tbody>
+          <tr><td>22&#37;</td><td class="n">74.1 kg</td><td class="n">87.2 kg</td><td class="n">7.8 kg</td><td class="n">84.2 kg</td><td class="n">10.8 kg</td></tr>
+          <tr class="band"><td>25&#37;</td><td class="n">71.2 kg</td><td class="n">83.8 kg</td><td class="n">11.2 kg</td><td class="n">81.0 kg</td><td class="n">14.0 kg</td></tr>
+          <tr><td>28&#37;</td><td class="n">68.4 kg</td><td class="n">80.5 kg</td><td class="n">14.5 kg</td><td class="n">77.7 kg</td><td class="n">17.3 kg</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note key"><strong>The spread is 8 kg to 17 kg.</strong> That is the difference
+    between a four-month project and a nine-month one, and no photo settles it. You have said no
+    to a BCA and that is your call &mdash; but a body-fat <em>target</em> without a body-fat
+    <em>measurement</em> is the one combination that cannot work. A gym InBody scan is usually
+    free or a few hundred rupees. It is a fifteen-minute errand that would replace the whole
+    table above with one row.</div>
+
+    <h3 style="margin-top:8px">12&ndash;15&#37; is not a December goal. It's a Germany goal.</h3>
+    <p class="prose">At a sustainable rate, and assuming the middle of that band, 15&#37; is about
+    <span class="mono">18 weeks</span> away and 12&#37; is about <span class="mono">23 weeks</span>.
+    The half marathon is 14. Trying to force it before 13 December means cutting through your peak
+    block, which is exactly the trade this plan exists to avoid.</p>
+    <p class="prose">So it splits in two &mdash; and the second block lands in a genuinely better
+    window than the first.</p>
+
+    <div class="phases">
+      <div class="phase p2">
+        <h3>Block 1 &mdash; Race weight</h3>
+        <div class="when">Now &rarr; 13 Dec &middot; 14 weeks</div>
+        <span class="rate">95.0 &rarr; 88.7 kg</span>
+        <p>Everything in this document. The half marathon is protected; body fat falls as a
+        by-product, probably into the high teens.</p>
+      </div>
+      <div class="phase p3">
+        <h3>Block 2 &mdash; Composition</h3>
+        <div class="when">14 Dec &rarr; Mar 2027 &middot; 14 weeks</div>
+        <span class="rate">88.7 &rarr; ~82&ndash;84 kg</span>
+        <p><strong>This is where 12&ndash;15&#37; happens.</strong> Post-race base period: aerobic
+        volume, low intensity, no race to protect. The best cutting window you will get all year.</p>
+      </div>
+    </div>
+
+    <div class="note"><strong>And the sequence serves Erkner rather than fighting it.</strong>
+    You land in Germany in March/April at roughly 83 kg and 12&ndash;15&#37;, then build to the
+    70.3 from a lean base instead of dragging a cut through your biggest training year. Arriving
+    at a 70.3 at that composition is a genuinely strong place to race from.</div>
+
+    <h3 style="margin-top:8px">Face fat</h3>
+    <p class="prose"><strong>You cannot target it.</strong> There is no exercise, massage or
+    technique that preferentially removes facial fat &mdash; it goes when systemic fat goes, and
+    for most people the face is one of the earlier places it shows. At 12&ndash;15&#37; it will be
+    substantially gone. That is the honest answer and there is no shortcut inside it.</p>
+    <p class="prose">But facial <em>puffiness</em> is a different thing from facial fat, it is
+    water, and it moves within days:</p>
+    <div class="rules">
+      <div class="rule-row"><span class="mk">01</span><div><strong>Sleep timing is the big one for you.</strong> Onset at 00:04&ndash;02:32 produces exactly the periorbital puffiness people read as face fat. The 23:30 bedtime will change your face faster than the deficit will.</div></div>
+      <div class="rule-row"><span class="mk">02</span><div><strong>Sodium timing, not sodium removal.</strong> You sweat heavily and need ORS around training &mdash; keep it. Just move the salt load toward your sessions and away from late evening.</div></div>
+      <div class="rule-row"><span class="mk">03</span><div><strong>Hydrate consistently.</strong> Chronic mild dehydration makes the body hold water, which reads as puffiness. Counter-intuitive but real.</div></div>
+      <div class="rule-row"><span class="mk">04</span><div><strong>Alcohol</strong> &mdash; if it features at all, it is the single fastest way to a puffy face the next morning.</div></div>
+    </div>
+
+    <h3 style="margin-top:8px">Tracking it without a scan</h3>
+    <p class="prose">Since there is no BCA, the photo you just took becomes the baseline. Make it
+    a protocol, not a habit:</p>
+    <div class="rules">
+      <div class="rule-row"><span class="mk">&#9635;</span><div><strong>Same three angles</strong> &mdash; front, side, back. Monthly, on the 1st.</div></div>
+      <div class="rule-row"><span class="mk">&#9635;</span><div><strong>Same conditions</strong> &mdash; morning, fasted, same room, same light, same distance, relaxed not braced. Inconsistent conditions are why most progress photos are useless.</div></div>
+      <div class="rule-row"><span class="mk">&#9635;</span><div><strong>Waist at the navel, weekly</strong> &mdash; a tape measure costs nothing and tracks fat loss better than the scale does.</div></div>
+      <div class="rule-row"><span class="mk">&#9635;</span><div><strong>Read them against the lifts.</strong> Waist down + photos changing + loads holding = exactly what you asked for. Any two without the third means something needs adjusting.</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">04</span><h2>Week by week</h2></div>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>HM wk</th><th>Dates</th><th>Phase</th><th class="n">Rate</th><th class="n">Target kg</th><th>Training note</th></tr></thead>
+      <tbody>
+        <tr><td class="k">3</td><td class="k">7&ndash;13 Sep</td><td><span class="chip c-warn">Aggressive</span></td><td class="n">0.8&#37;</td><td class="n">94.2</td><td>Fartlek returns wk 4</td></tr>
+        <tr><td class="k">4</td><td class="k">14&ndash;20 Sep</td><td><span class="chip c-warn">Aggressive</span></td><td class="n">0.8&#37;</td><td class="n">93.5</td><td>Quality work begins</td></tr>
+        <tr><td class="k">5</td><td class="k">21&ndash;27 Sep</td><td><span class="chip c-warn">Aggressive</span></td><td class="n">0.8&#37;</td><td class="n">92.7</td><td>dMAT 26 Sep &mdash; hold steady</td></tr>
+        <tr><td class="k">6</td><td class="k">28 Sep&ndash;4 Oct</td><td><span class="chip c-warn">Aggressive</span></td><td class="n">0.8&#37;</td><td class="n">92.0</td><td>&mdash;</td></tr>
+        <tr class="band"><td class="k">7</td><td class="k">5&ndash;11 Oct</td><td><span class="chip c-warn">Aggressive</span></td><td class="n">0.8&#37;</td><td class="n">91.3</td><td>Down week &mdash; ideal cut week</td></tr>
+        <tr><td class="k">8</td><td class="k">12&ndash;18 Oct</td><td><span class="chip c-warn">Aggressive</span></td><td class="n">0.8&#37;</td><td class="n">90.5</td><td>Tempo blocks</td></tr>
+        <tr><td class="k">9</td><td class="k">19&ndash;25 Oct</td><td><span class="chip c-warn">Aggressive</span></td><td class="n">0.8&#37;</td><td class="n">89.8</td><td>Last aggressive week</td></tr>
+        <tr><td class="k">10</td><td class="k">26 Oct&ndash;1 Nov</td><td><span class="chip c-sig">Hold</span></td><td class="n">0.3&#37;</td><td class="n">89.5</td><td>Peak begins &mdash; 40 km</td></tr>
+        <tr><td class="k">11</td><td class="k">2&ndash;8 Nov</td><td><span class="chip c-sig">Hold</span></td><td class="n">0.3&#37;</td><td class="n">89.3</td><td>42 km, 19 km long run</td></tr>
+        <tr class="band"><td class="k">12</td><td class="k">9&ndash;15 Nov</td><td><span class="chip c-sig">Hold</span></td><td class="n">0.3&#37;</td><td class="n">89.0</td><td>Down week &middot; your birthday</td></tr>
+        <tr><td class="k">13</td><td class="k">16&ndash;22 Nov</td><td><span class="chip c-sig">Hold</span></td><td class="n">0.3&#37;</td><td class="n">88.7</td><td><strong>Dress rehearsal &mdash; eat</strong></td></tr>
+        <tr><td class="k">14</td><td class="k">23&ndash;29 Nov</td><td><span class="chip c-good">Fuel</span></td><td class="n">0&#37;</td><td class="n">88.7</td><td>Taper starts</td></tr>
+        <tr><td class="k">15</td><td class="k">30 Nov&ndash;6 Dec</td><td><span class="chip c-good">Fuel</span></td><td class="n">0&#37;</td><td class="n">88.7</td><td>&mdash;</td></tr>
+        <tr class="total"><td class="k">16</td><td class="k">7&ndash;13 Dec</td><td><span class="chip c-good">Fuel</span></td><td class="n">0&#37;</td><td class="n">88.7</td><td>Carb load &middot; <strong>RACE</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">05</span><h2>Daily energy, by day type</h2></div>
+  <div class="stack">
+    <p class="prose">Same weekly deficit, distributed so carbohydrate lands where it earns
+    something. Protein does not move &mdash; ever. Fat holds at roughly 70 g as a hormonal floor.
+    Everything that flexes is carbohydrate.</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Day</th><th class="n">kcal</th><th class="n">Protein</th><th class="n">Carbs</th><th class="n">Fat</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Sunday &mdash; long run</td><td class="n">2,750</td><td class="n">170 g</td><td class="n">360 g</td><td class="n">70 g</td><td>Longest session of the week</td></tr>
+          <tr><td>Thursday &mdash; quality</td><td class="n">2,600</td><td class="n">170 g</td><td class="n">320 g</td><td class="n">70 g</td><td>Fartlek / tempo / race pace</td></tr>
+          <tr><td>Mon, Tue, Fri, Sat</td><td class="n">2,250</td><td class="n">170 g</td><td class="n">235 g</td><td class="n">70 g</td><td>Easy runs, swim, gym</td></tr>
+          <tr><td>Wednesday &mdash; rest</td><td class="n">2,100</td><td class="n">170 g</td><td class="n">195 g</td><td class="n">70 g</td><td>Recovery swim only</td></tr>
+          <tr class="total"><td>Weekly average</td><td class="n">2,350</td><td class="n">170 g</td><td class="n">&mdash;</td><td class="n">&mdash;</td><td>&asymp; 800 kcal/day deficit</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note"><strong>Phase 2 adds roughly 550 kcal back to every day</strong> (to about
+    2,900 average), all of it carbohydrate. Phase 3 returns to full maintenance, around 3,200.
+    Recalculate all three from your real maintenance once the ten days are done.</div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">06</span><h2>Eating it: swaps, sweets and namkeen</h2></div>
+  <div class="stack">
+    <div class="note alert"><strong>Correction to v1: 210 g protein was wrong, and a fixed daily
+    menu was worse.</strong> 210 g was scaled to total bodyweight &mdash; fat mass does not need
+    feeding. Properly scaled the range is <span class="mono">158&ndash;176 g</span>.
+    <strong>170 g target, 150 g floor.</strong> And nothing below is a menu. It is a set of
+    interchangeable pieces &mdash; hit the number, choose the food.</div>
+
+    <h3>The core, and what's left over</h3>
+    <p class="prose">The protein core comes to roughly <span class="mono">1,665 kcal</span> for
+    165 g. Everything after that is yours to spend:</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Day</th><th class="n">Budget</th><th class="n">Core</th><th class="n">Flex</th><th>What flex buys</th></tr></thead>
+        <tbody>
+          <tr><td>Mon, Tue, Fri, Sat</td><td class="n">2,250</td><td class="n">1,665</td><td class="n">585</td><td>Sweet ~200 &middot; snack ~175 &middot; oil ~150 &middot; chai/fruit</td></tr>
+          <tr><td>Wednesday &mdash; rest</td><td class="n">2,100</td><td class="n">1,665</td><td class="n">435</td><td>Smaller sweet, or skip the namkeen</td></tr>
+          <tr><td>Thursday &mdash; quality</td><td class="n">2,600</td><td class="n">1,665</td><td class="n">935</td><td>Everything, comfortably</td></tr>
+          <tr class="band"><td><strong>Sunday &mdash; long run</strong></td><td class="n">2,750</td><td class="n">1,665</td><td class="n"><strong>1,085</strong></td><td><strong>Your biggest food day. Family lunch fits here.</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Sweets &mdash; you are having them, so let's place them well</h3>
+    <p class="prose"><strong>Your instinct is already right.</strong> Sugar after a mixed meal
+    behaves very differently from sugar on an empty stomach &mdash; the protein, fat and fibre
+    already in your gut slow everything down. Post-lunch is the correct slot and you found it
+    yourself. Keep doing that.</p>
+    <p class="prose">The second good window you may not have thought of: <strong>after the Sunday
+    long run</strong>, when your muscles are actively pulling glucose out of the blood to refill
+    glycogen. That is the one time sweets are doing straightforward work.</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Sweet</th><th class="n">kcal</th><th class="n">Protein</th><th>Verdict</th></tr></thead>
+        <tbody>
+          <tr class="band"><td>Peda, 1 pc</td><td class="n">90</td><td class="n">2 g</td><td>Cheapest hit available</td></tr>
+          <tr><td>Jalebi, 1 pc</td><td class="n">100</td><td class="n">0 g</td><td>Small enough to fit</td></tr>
+          <tr class="band"><td>Kaju katli, 2 pcs</td><td class="n">120</td><td class="n">2 g</td><td>Easy to portion &mdash; that matters</td></tr>
+          <tr class="band"><td>Rasmalai, 1 pc</td><td class="n">150</td><td class="n">4 g</td><td>Chenna base &mdash; better than it looks</td></tr>
+          <tr><td>Gulab jamun, 1 pc</td><td class="n">150</td><td class="n">1 g</td><td>Fine, one</td></tr>
+          <tr><td>Mohanthal, 1 pc</td><td class="n">150</td><td class="n">3 g</td><td>Besan + ghee, dense</td></tr>
+          <tr class="band"><td><strong>Shrikhand, 100 g</strong></td><td class="n">180</td><td class="n">5 g</td><td><strong>Best of the lot &mdash; it's hung curd, it counts toward protein</strong></td></tr>
+          <tr><td>Besan ladoo, 1 pc</td><td class="n">180</td><td class="n">3 g</td><td>Ghee-heavy</td></tr>
+          <tr><td>Basundi, 100 g</td><td class="n">200</td><td class="n">4 g</td><td>Reduced milk, some protein</td></tr>
+          <tr><td>Rasgulla, 2 pcs</td><td class="n">240</td><td class="n">4 g</td><td>Squeeze the syrup out and it drops a lot</td></tr>
+          <tr><td>Halwa, 100 g</td><td class="n">250</td><td class="n">3 g</td><td>Most expensive per bite</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note key"><strong>Chenna and curd sweets beat besan and ghee sweets</strong> &mdash;
+    shrikhand, rasmalai, peda, kaju katli give you the same moment for half the cost, and carry a
+    little protein. Halwa, ladoo and mohanthal are where the calories hide. No sweet is banned;
+    some are just better value.</div>
+
+    <h3>Evening snack &mdash; murmura and namkeen</h3>
+    <p class="prose"><strong>Murmura is one of the best things a person cutting can eat.</strong>
+    It is mostly air &mdash; 40 g is a large bowl for 145 kcal. Fried namkeen is the opposite.
+    Both stay; the portions differ.</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Option</th><th class="n">kcal</th><th class="n">Protein</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr class="band"><td><strong>Murmura + roasted chana, 40 g each</strong></td><td class="n">305</td><td class="n">11 g</td><td><strong>The best version</strong> &mdash; big volume and it counts toward protein</td></tr>
+          <tr><td>Murmura bhel, 40 g (onion, tomato, lemon, no sev)</td><td class="n">175</td><td class="n">4 g</td><td>Everyday default</td></tr>
+          <tr><td>Roasted chana, 40 g</td><td class="n">160</td><td class="n">8 g</td><td>Straight namkeen swap with protein in it</td></tr>
+          <tr><td>Chana chor garam, 40 g</td><td class="n">170</td><td class="n">7 g</td><td>Good middle ground</td></tr>
+          <tr><td>Khakhra &times; 2, plain</td><td class="n">90</td><td class="n">3 g</td><td>Cheapest option</td></tr>
+          <tr><td>Fried sev / mixture, 30 g</td><td class="n">165</td><td class="n">3 g</td><td>Fine &mdash; but into a bowl, never from the packet</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Breakfast &mdash; pick any, they all land ~20&ndash;26 g</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Option</th><th class="n">Protein</th><th class="n">kcal</th></tr></thead>
+        <tbody>
+          <tr class="band"><td><strong>Protein oats</strong> &mdash; 50 g oats + 250 ml milk <em>(yours)</em></td><td class="n">21 g</td><td class="n">355</td></tr>
+          <tr><td>Besan chilla &times; 3 (60 g besan) + curd 100 g</td><td class="n">24 g</td><td class="n">325</td></tr>
+          <tr><td>Paneer bhurji (120 g low-fat) + 1 roti</td><td class="n">27 g</td><td class="n">325</td></tr>
+          <tr><td>Poha + soya granules 25 g + curd 100 g</td><td class="n">20 g</td><td class="n">330</td></tr>
+          <tr><td>Upma + soya granules 25 g + curd 100 g</td><td class="n">22 g</td><td class="n">330</td></tr>
+          <tr><td>Moong dal chilla &times; 3 + curd 100 g</td><td class="n">18 g</td><td class="n">310</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Lunch and dinner &mdash; one base, six anchors</h3>
+    <p class="prose">Base stays the same: <span class="mono">dal + roti + curd + sabzi</span>.
+    Swap the protein anchor. Use a different one at lunch and dinner and you have thirty
+    combinations before you repeat.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Anchor</th><th class="n">Protein</th><th class="n">kcal</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr class="band"><td><strong>Low-fat paneer, 150 g</strong></td><td class="n">30 g</td><td class="n">225</td><td>Sabzi, tikka, bhurji, palak paneer</td></tr>
+          <tr class="band"><td><strong>Soya chunks, 40 g dry</strong></td><td class="n">21 g</td><td class="n">140</td><td>Boil, squeeze, cook into any sabzi</td></tr>
+          <tr><td>Tofu, 200 g</td><td class="n">18 g</td><td class="n">180</td><td>Bhurji or in a curry</td></tr>
+          <tr><td>Rajma, 70 g dry</td><td class="n">15 g</td><td class="n">240</td><td>Carries carbs too &mdash; good on run days</td></tr>
+          <tr><td>Chole / chana, 70 g dry</td><td class="n">13 g</td><td class="n">240</td><td>Same</td></tr>
+          <tr><td>Soya granules, 25 g, cooked into the dal</td><td class="n">13 g</td><td class="n">90</td><td>Invisible &mdash; nobody notices</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Post-gym</h3>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Option</th><th class="n">Protein</th><th class="n">kcal</th></tr></thead>
+        <tbody>
+          <tr><td>Whey, 1 scoop in water</td><td class="n">25 g</td><td class="n">110</td></tr>
+          <tr><td>Whey + banana</td><td class="n">26 g</td><td class="n">210</td></tr>
+          <tr><td>Whey in chaas / salted lassi</td><td class="n">27 g</td><td class="n">160</td></tr>
+          <tr><td>Low-fat paneer, 100 g, with chaat masala</td><td class="n">20 g</td><td class="n">150</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note"><strong>The only rule that does not flex is the number.</strong> 170 g
+    protein, 150 g floor, and stay inside the day's budget. Which foods get you there is
+    genuinely up to you &mdash; there is no version of this where I ask you to eat the same
+    thing on Tuesday that you ate on Monday.</div>
+
+    <div class="rules">
+      <div class="rule-row"><span class="mk">&#9651;</span><div><strong>Sweet after lunch, not before.</strong> You already do this. Also fine after the Sunday long run.</div></div>
+      <div class="rule-row"><span class="mk">&#9651;</span><div><strong>Namkeen into a bowl, never from the packet.</strong> The single highest-yield habit on this page.</div></div>
+      <div class="rule-row"><span class="mk">&#9651;</span><div><strong>Short on protein late in the day?</strong> Extra whey scoop, or swap the evening murmura for murmura + roasted chana.</div></div>
+      <div class="rule-row"><span class="mk">&#9651;</span><div><strong>Big family meal coming?</strong> Put it on Sunday. You have 1,085 kcal of flex that day &mdash; the plan is built to absorb it.</div></div>
+      <div class="rule-row"><span class="mk">&#9651;</span><div><strong>Below 150 g protein two days running</strong> &mdash; ease the deficit, do not try harder.</div></div>
+    </div>
+
+    <div class="note alert"><strong>Two dependencies.</strong> This leans on dairy &mdash; any
+    lactose trouble and I rebuild it around soya, tofu and legumes. And if someone else cooks,
+    the paneer and soya quantities are a kitchen conversation, not a willpower one.</div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">07</span><h2>Keeping the muscle</h2></div>
+  <div class="rules">
+    <div class="rule-row"><span class="mk">01</span><div><strong>Cut sets, never loads.</strong> The single most important rule here. Drop roughly a quarter of your working sets, and keep the weight on the bar exactly where it is. Training intensity is what signals your body to retain muscle in a deficit &mdash; volume is what costs recovery. Three lifting days, unchanged.</div></div>
+    <div class="rule-row"><span class="mk">02</span><div><strong>150 g is the floor, on every kind of day.</strong> Rest days, sick days, travel days, exam days. Target 170 g, never drop under 150 &mdash; that is the line where muscle retention starts to suffer, and it is the one number that does not flex.</div></div>
+    <div class="rule-row"><span class="mk">03</span><div><strong>23:30, lights out.</strong> You committed to 23:30&ndash;00:00 and I have built the rate around that. Sleep restriction during a deficit shifts the proportion of weight lost away from fat and toward lean tissue &mdash; no amount of protein or creatine compensates for it. If bedtime slips past midnight for a week, the rate drops to 0.5&#37;.</div></div>
+    <div class="rule-row"><span class="mk">04</span><div><strong>Creatine 5 g every day, deficit or not.</strong> You are already on it. Keep it through the whole block including race week &mdash; it is not a bulking supplement and it does not cause the water retention people fear at maintenance doses.</div></div>
+    <div class="rule-row"><span class="mk">05</span><div><strong>Never run the long run fasted.</strong> Two dates or a banana 30&ndash;45 minutes before. Fasted long runs in a deficit are where lean mass actually goes.</div></div>
+    <div class="rule-row"><span class="mk">06</span><div><strong>One refeed day per week, at maintenance.</strong> Take it Sunday, alongside the long run. It is already built into the 2,750 figure &mdash; it is not a cheat day, it is a scheduled glycogen top-up.</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">08</span><h2>Monitoring without a body scan</h2></div>
+  <div class="stack">
+    <p class="prose">You have decided against a BCA, so we cannot measure lean mass directly.
+    That is workable &mdash; but it means the proxies below stop being optional. Read them
+    together, never one alone.</p>
+
+    <div class="scroll">
+      <table>
+        <thead><tr><th>Signal</th><th>How often</th><th>Healthy</th><th>Trouble</th></tr></thead>
+        <tbody>
+          <tr class="band"><td><strong>Gym working loads</strong></td><td class="k">Every session</td><td>Held or rising</td><td><strong>Down &gt;5&#37; over 2 weeks</strong> &mdash; your best muscle-loss proxy</td></tr>
+          <tr><td>Weight, 7-day average</td><td class="k">Daily, read weekly</td><td>0.6&ndash;0.9 kg/wk</td><td>&gt;1.1 kg/wk two weeks running</td></tr>
+          <tr><td>Waist at navel</td><td class="k">Weekly, Sunday</td><td>Falling</td><td>Flat while weight drops</td></tr>
+          <tr><td>Easy-run pace at HR 145</td><td class="k">Weekly</td><td>Same or quicker</td><td>Slowing week on week</td></tr>
+          <tr><td>Resting heart rate</td><td class="k">Daily, Zepp</td><td>52&ndash;58</td><td>Up &gt;5 bpm for 5+ days</td></tr>
+          <tr><td>Sleep score</td><td class="k">Daily, Zepp</td><td>&gt;70</td><td>Falling trend</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note key"><strong>Waist falling while lifts hold is the whole game.</strong>
+    If the scale drops but your loads drop with it, you are losing the thing you asked me to
+    protect &mdash; add 250 kcal of carbohydrate per day and reassess in a week.</div>
+  </div>
+</section>
+
+<section>
+  <div class="sechead"><span class="n">09</span><h2>When to stop</h2></div>
+  <div class="stack">
+    <div class="note alert"><strong>You have already been ill once this block from
+    under-eating and under-hydrating.</strong> That is the failure mode this section exists to
+    prevent. None of the triggers below are judgement calls &mdash; if one fires, you act.</div>
+    <div class="rules">
+      <div class="rule-row"><span class="mk">&#9888;</span><div><strong>Any illness</strong> &mdash; straight to maintenance until fully recovered, then resume. No catching up.</div></div>
+      <div class="rule-row"><span class="mk">&#9888;</span><div><strong>Working loads down more than 10&#37;</strong> &mdash; the cut is costing muscle. Move to Phase 2 rates immediately, whatever week you are in.</div></div>
+      <div class="rule-row"><span class="mk">&#9888;</span><div><strong>Two consecutive weeks losing over 1.1 kg</strong> &mdash; too fast. Add 300 kcal per day.</div></div>
+      <div class="rule-row"><span class="mk">&#9888;</span><div><strong>Week 13 dress rehearsal goes badly</strong> &mdash; that session tells the truth about race day. If it fails, the cut ends there and the last three weeks are pure fuelling.</div></div>
+      <div class="rule-row"><span class="mk">&#9888;</span><div><strong>Any pain that changes your gait</strong> &mdash; stop running and eat at maintenance. Tissue repairs badly in a deficit, and you are asking your legs to carry 95 kg over 40 km a week.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Built against <strong>Hybrid Plan v5 (Plan B)</strong> &mdash; week numbering, session
+  structure and the 13 December race date are taken from it, unchanged. This document adds the
+  nutrition layer only. Where the two disagree, Plan B wins on training and this wins on food.</p>
+  <p style="margin-top:12px">All calorie figures are provisional until the ten-day calibration is
+  complete. Weight targets assume the rate is achieved, not that it will be exactly.
+  <span class="mono">v1.2 &middot; 6 Sep 2026 &middot; protein 210 &rarr; 170 g &middot; body-composition arc &middot; swap system, sweets and namkeen built in</span></p>
+</footer>
+
+</div>

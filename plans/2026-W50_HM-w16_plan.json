@@ -1,0 +1,87 @@
+{
+  "week": "2026-W50_HM-w16",
+  "phase": "Taper / Race Week (Pune HM Sun 13 Dec)",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest",
+      "purpose": "Post-rehearsal absorption off running legs",
+      "notes": "Clean home meals, weigh yourself today/Tue (last synced weight 90.8 kg on Nov 03), elevate/ice ankle 15m if tender, 3.5L+ fluids, lights out 22:30."
+    },
+    {
+      "day": "Tue",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest from running",
+      "purpose": "Planned rest off running legs for left ATFL recovery & maximum Sunday freshness",
+      "notes": "Athlete decision (08 Dec): skip 3.5 km easy run for ~60-72h zero-impact rest before Wed Opener. Step on scale today and confirm 0/10 ankle."
+    },
+    {
+      "day": "Tue",
+      "discipline": "strength",
+      "duration_min": 12,
+      "target_pace": null,
+      "target_zone": "Bodyweight mobility / core ONLY (NO jumping)",
+      "purpose": "Final pre-race hip & core primer (Pogo hops removed for ATFL protection)",
+      "notes": "Leg swings, 90/90 hips, 2x10 BW glute bridges, static SL balance 2x20s, 2x20s hollow hold. Pogo ankle hops REMOVED after Sun ankle twinge. Zero weights."
+    },
+    {
+      "day": "Wed",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_pace": "DONE: 4.80 km in 35:18 (avg 7:16/km, best 5:22/km)",
+      "target_zone": "DONE (Track 1796782201 — avg HR 159 / max 177, Load 74, LT pace 6:33/km)",
+      "purpose": "Run 1: Race Opener & NB Shoe Validation (DONE — GREEN LIGHT)",
+      "notes": "Completed 07:40-08:15 AM in New Balance race shoes (+49.4m/-52.1m, 19.3-21.2C). Athlete confirmed post-run: ankle is 100% perfect (0/10 pain). New Balance race shoes LOCKED for Sunday 13 Dec. No scale at Pune home; defer baseline weigh-in to Rajkot (~15 Dec)."
+    },
+    {
+      "day": "Thu",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest",
+      "purpose": "Course recon & race kit/fuel audit",
+      "notes": "Zero running. Optional non-impact drive near Bremen/Dhore Patil climb. Trim toenails tonight; verify 3 untouched Fast&Up Zesty Lemon gels and set out locked New Balance race shoes."
+    },
+    {
+      "day": "Fri",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "complete rest / carb load day 1",
+      "target_pace": null,
+      "purpose": "SPPU Race Expo Pickup (11:00 AM-8:00 PM) + Carb Load Day 1 & real sleep bank",
+      "notes": "Pick up bib/chip TODAY at SPPU (protects Saturday!). Target 500-600g clean low-fiber carbs (white rice, idli, poha, potatoes, oats, bananas). Lights out 22:00 sharp (8h+ bank)."
+    },
+    {
+      "day": "Sat",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest off legs (optional 1.5k shakeout skipped)",
+      "purpose": "09:00 AM SPPU Expo Pickup + Carb Load Day 2 + Off Feet All Afternoon",
+      "notes": "Skipped optional 1.5 km shakeout cleanly (preserves ~93h left ATFL rest + avoids stacking run + Expo walking). Go sharp at 09:00 AM in comfy shoes (not NB race flats), eat breakfast first, get off feet by ~11 AM. Buy Sun 2 AM food (bananas + white bread + honey/jam), 1 ORS sachet PM, early dinner 19:00, pin bib, 3 gels + Vaseline + watch 100%, lights out 20:30-20:45 for 01:45 AM alarms."
+    },
+    {
+      "day": "Sun",
+      "discipline": "run",
+      "duration_min": 119,
+      "target_pace": "Even Sub-2:00 (5:37/km) — Patient Km 1-3 (5:45/5:37 -> 17:00), Boring Km 4-10 (5:37 -> 56:20), Smart Km 11-16 (5:42 climb / 5:32 drop -> 1:30:00), Brave Km 17+ (5:37, Km 19 5:45 -> ~1:59:30)",
+      "target_zone": "Locked Race Effort (LTHR 180, Max 200)",
+      "purpose": "RACE DAY: Pune Half Marathon (21.1 km — Reporting 03:30 AM, Flag-Off 04:30 AM, Finish ~06:29-06:30 AM)",
+      "notes": "Wake 01:45 AM; 02:00 AM light carbs; 03:30 AM SPPU reporting; 04:08-04:16 AM 8-min anti-rust corral warmup; 04:30 AM Flag-Off (18.5-19.8C). Dropped negative split for even 5:37/km throughout (cap Km 2-3 downhill faster than 5:28). Gel #1 @ Km 7 + Gel #2 @ Km 14 on the move. Empty tank past Km 17 if anything left; keep tangents tight (1:59:37 @ 21.25k / 1:59:54 @ 21.30k)."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 35,
+    "run_km": 4.8,
+    "race_km": 21.1,
+    "swim_sessions": 0,
+    "bike_min": 0,
+    "strength_sessions": 1,
+    "hard_sessions_max": 2
+  }
+}

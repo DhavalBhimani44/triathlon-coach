@@ -1,0 +1,86 @@
+{
+  "week": "2026-W39_HM-w05",
+  "phase": "Base",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "strength",
+      "duration_min": 45,
+      "target_zone": "light load",
+      "purpose": "Upper-body push (chest & triceps) — shoulder reintroduction trial #1",
+      "notes": "Completed 21 Sep: used light weights, all good with very little strain. Shoulder tolerated pressing well."
+    },
+    {
+      "day": "Tue",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_zone": "easy 139-151 bpm",
+      "purpose": "Base Run 1 — strict easy-zone HR discipline",
+      "notes": "Completed 22 Sep morning: 5.30 km / 38:28, avg HR 154 (touched 6:00 pace in late km)."
+    },
+    {
+      "day": "Tue",
+      "discipline": "strength",
+      "duration_min": 45,
+      "target_zone": "sub-recovery HR",
+      "purpose": "Lower-body gym — posterior chain durability, unchanged routine",
+      "notes": "Completed 22 Sep evening: DB Romanian deadlifts, goblet squats, walking lunges, calf raises."
+    },
+    {
+      "day": "Wed",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "rest",
+      "purpose": "Full Rest — whole day off for complete physical and nervous system recovery",
+      "notes": "Legs and upper body fully rest. Helps clear cortisol and balance autonomic recovery."
+    },
+    {
+      "day": "Thu",
+      "discipline": "run",
+      "duration_min": 30,
+      "target_zone": "easy 139-151 bpm",
+      "purpose": "Base Run 2 — short shakeout pre-travel",
+      "notes": "Walk-at-cap discipline (HR 139-151 bpm). Benefited by Wednesday full rest. Shakeout before Friday travel."
+    },
+    {
+      "day": "Thu",
+      "discipline": "strength",
+      "duration_min": 35,
+      "target_zone": "light-moderate load",
+      "purpose": "Upper-body pull & core — back, biceps, and core stability",
+      "notes": "Keep pulling motions (rows, pulldowns) smooth and shoulder-safe. Core work (planks, deadbugs)."
+    },
+    {
+      "day": "Fri",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "rest",
+      "purpose": "Travel to Ahmedabad for dMAT exam — no structured training",
+      "notes": "Travel day. Optional light mobility only if convenient."
+    },
+    {
+      "day": "Sat",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_zone": "rest",
+      "purpose": "dMAT exam day & return travel to Rajkot Saturday night",
+      "notes": "Exam completed during day; returns to Rajkot Saturday night. Full rest."
+    },
+    {
+      "day": "Sun",
+      "discipline": "run",
+      "duration_min": 65,
+      "target_zone": "aerobic 145-158 bpm, ceiling 165",
+      "purpose": "Base Run 3 — long run, back in Rajkot on fully refreshed legs",
+      "notes": "Target ~9.5 km. Run early morning (06:00 AM). Carb-fuel 25-30g at ~40 min. Walk-break authorised at 165 ceiling. Benefited by 2 full non-running rest days (Fri-Sat)."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 130,
+    "run_km": 18,
+    "swim_sessions": 0,
+    "bike_min": 0,
+    "strength_sessions": 3,
+    "hard_sessions_max": 2
+  }
+}

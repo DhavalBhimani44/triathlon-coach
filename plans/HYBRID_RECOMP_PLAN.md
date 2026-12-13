@@ -1,0 +1,116 @@
+# 2027–2028 Triathlon & Recomp Master Plan (`14 Dec 2026 → 2028 Sub-6:00 IRONMAN 70.3`)
+
+**Athlete:** Dhaval (22 yrs · 183 cm · *Re-anchoring fasted weight Tue `15 Dec` AM; prior `90.8 kg` on `03 Nov`*)  
+**Context:** Remote founder · **Rajkot Base (`15 Dec → ~Mar/Apr 2027`)** → **Germany Relocation (`~Mar/Apr 2027`)**  
+**Approved Time Budget & Focus (`2026-12-13` PM Interview):** **`~10 hours/week` (`9.0–10.0 hrs`)** · **Football: DROPPED** · **Hyrox: DROPPED** · **Strategy: Path A (Cut-First in Rajkot → Speed & Bike Upgrade in Germany → 2028 Sub-6:00 70.3)**  
+**Equipment:** Rajkot Gym (weights, stationary bike/rower) + **`Montra Blues 1.1`** (Dec–Mar) → **Road/Tri Bike** (Germany Spring 2027) · **Swimming opens Jan 2027**  
+**Supersedes:** `archive/legacy-plans/dhaval_hybrid_v5_planB.html`, `archive/legacy-plans/2027_IRONMAN_70.3_Erkner_Budget_Plan.md`, and earlier pre-consultation drafts (`10-session Hyrox split` & `Jan-31 40 km sprint`).
+
+---
+
+## 1 · Priority Hierarchy & 2027–2028 Goal Ladder
+
+- **2028 North Star:** **Sub-6:00 IRONMAN 70.3** (`~42–46m` 1.9 km swim · `~2:50–3:00` 90 km bike @ `30–31.8 km/h` · `~2:05–2:12` HM run · `~8–10m` T1/T2 = `5:45–5:58`).
+- **2027 Targets (Sequenced by Quarter, NOT Crammed Simultaneously):**
+  1. **Path A Fast Clean Cut (`-7 to -8 kg`, `~90.8 → ~82–83 kg`) + Upper/Core Muscle:** Bank **`-5 to -6 kg`** first in Rajkot (`Q1`, `~0.6–0.7 kg/wk`) via diet + zero-impact bike/swim burn; drop final `-1.5–2.5 kg` in `Q2` (`May/Jun`).
+  2. **Sub-2:00 Half Marathon (`5:41/km`):** Target **`Q2/Q3 2027` (`May–Sep`)** after stabilizing `35–40 km/wk` at `~83–84 kg` + calf/hamstring armor.
+  3. **Sub-50:00 10K (`5:00/km`):** Target **`Q3 2027` (`Aug–Oct`)** (dropping from `57:50` Pune HM split).
+  4. **Cycling Benchmarks (`2027`):** `60–75 km` Z2 on `Montra` (`Q1`) → **`45–60 km @ 28–30 km/h` solo & `100 km` Century** on Germany road/tri bike (`Q2/Q3`) + **Olympic Distance Tri** (`Q3`) → **`90 km <3:00` (`≥30 km/h` aerobic / `~240–260 W` FTP)** (`Q4`).
+  5. **Sub-4:00 Full Marathon *(Optional / Bonus Only — Negotiable)*:** Attempt in **`Q4 2027` (`Oct–Dec`)** *ONLY IF* weight is `~82–83 kg`, `40+ km/wk` is 100% cramp/ATFL pain-free, Sub-2 HM is already done, and calories move to maintenance (`55–65 km/wk`). Otherwise roll straight into 2028 70.3 bike/swim winter base.
+
+---
+
+## 2 · Injury, Cramp & Recovery Guardrails (`INJURY_LOG.md` & `PATTERNS.md`)
+
+1. **Left Calf & Hamstring Cramp Armor (`13 Dec` `Km 15/19` & `04 Oct` events):**
+   - Lower-body gym runs **1×/week on Wednesday PM** (`≥72 hrs` clear of Sunday Long Run/Bike): **straight-leg + seated/bent-knee calf raises**, **eccentric RDL / lying leg curls**, split squats/leg press, and tibialis raises (`2–3 RIR`, zero sets to failure).
+   - **Mandatory fueling/hydration rehearsal:** Practice **Electral/sodium + gel/carbs** on every `≥70 min` weekend session starting `Q1`.
+2. **Right Shoulder (`95%` pain-free & stiff as of `2026-12-08`):**
+   - Mandatory **5-min warmup** before all upper gym & Jan swim sessions: band pull-aparts (`2×15`), external rotations (`2×12`), scapular wall slides (`2×10`).
+   - *Weeks 1–2 (`15–28 Dec`):* Neutral-grip DBs, cables, chest-supported rows, `30–45°` incline press (`RPE 7–8`, `2–3` RIR). **Zero** max barbell OHP, deep dips, or kipping pull-ups until `100%` pain-free. **Swimming opens Jan 2027.**
+3. **Left ATFL Ankle (`05 Oct` sprain, cleared `100%` post-HM `13 Dec`):**
+   - Maintain crisp cadence (`155+ spm` easy / `162–166 spm` tempo), cap running volume steps, and continue 2×/wk single-leg balance (`10–15s` eyes closed / open).
+4. **Ramp Tripwires (Adapted from `2026-12-13` Review — ANY 1 = Hold Mileage; ANY 2 or Cramp = Deload Immediately):**
+   - Morning RHR `≥60 bpm` on 2 consecutive mornings (Dec baseline `52–57 bpm`).
+   - Any calf/hamstring cramp on a run, or tendon/ATFL pain `≥3/10` persisting next morning.
+   - Sleep `<6.5 hrs` on 3 nights in a week.
+   - Wed lower-gym soreness still lingering into Fri/Sat running → trim Wed gym volume first, never force tired running legs.
+   - **Sleep Firewall:** Aim for **`7.5+ hrs`** (`23:15–23:30` lights out) so cortisol/aldosterone don't stall facial/waist fat loss.
+
+---
+
+## 3 · Quarterly Periodization (`Dec 2026 → Dec 2027`)
+
+| Phase | Dates | Run Volume | Bike & Swim | Gym (`3×/wk`) | Focus |
+|---|---|---|---|---|---|
+| **W51 · Post-HM Decompression** | **14–20 Dec 2026** | `0–8 km` *(stairs + calf-raise gated)* | `2×35–40m` + Sun `60m` easy Z2 `Montra` spin | `2×` light upper/core (`RPE 6–7`) | Clear `845` HM load; fasted **Tue `15 Dec`** weigh-in |
+| **W52–W53 · Dec Pool Replacement** | **21 Dec–3 Jan** | **`20 → 23 km`** (`4` runs) | `2×40–45m` **Z2 `Montra` / stationary bike / rower** (swim-slot placeholders) + `60–75m` Sat `Montra` + alt Sun ride | Full `3×/wk` (`Upper` / `Lower Armor` / `Arms-Back`) | Start Path A cut (`~0.6–0.7 kg/wk`) + re-anchor strength & cramp armor |
+| **Q1 (`W54–W64`) · Rajkot Cut + Tri Base** | **4 Jan → ~Mid-Mar** | **`25 → 28–30 km/wk`** with strict **3:1 deloads** (`-30%` every 4th wk) | **Swimming OPENS (`2×/wk`, `40–45m` → `1.5–1.9 km` continuous)** + `2×/wk` `Montra` Z2 building to **`60–75 km`** | `3×/wk` progressive (`12–14` bicep sets/wk + weighted core) | Drop **`-5 to -6 kg`** cleanly before Germany while locking swim habit & calf armor |
+| **Q2 (`Apr–Jun 2027`, Germany)** | **Apr → Jun 2027** | Ramp at `~83–84 kg`: **`30 → 40 km/wk`** (3:1 deloads) | **Upgrade to Road/Tri Bike:** `45–60 km @ 28–30 km/h` aerobic + **first `100 km` Century**; `2–3×` swim | `2–3×/wk` strength maintenance | Finish `-7–8 kg` cut (`~82–83 kg`); hit **Sub-2:00 Half Marathon (`5:41/km`)** |
+| **Q3 (`Jul–Sep 2027`, Germany)** | **Jul → Sep 2027** | `38–44 km/wk` w/ threshold/VO2 focus | `70–90 km` steady aerobic (`29–31 km/h`) + brick runs; open-water swim `1.5–2.2 km` | `2×/wk` maintenance + armor | **Sub-50:00 10K (`5:00/km`)** + **Olympic Tri (`1.5k/40k/10k`)** |
+| **Q4 (`Oct–Dec 2027`, Gated)** | **Oct → Dec 2027** | **Gate:** `55–65 km/wk` FM build *ONLY if* all Q3 metrics green, else `35–42 km/wk` | Winter **90 km Bike Base (`<3:00` / `≥30 km/h` / `~240–260 W`)** + `2.2 km+` swim | `2×/wk` injury armor | Optional **Sub-4:00 Marathon** OR clean runway into **2028 Sub-6:00 IRONMAN 70.3** |
+
+---
+
+## 4 · Approved Weekly Architecture (`Q1` · `~9.5–10.0 hrs/week` Starting `W52`)
+
+*Rule: Minimum `6–8h` between AM & PM sessions. **Thursday stays 100% OFF.** In `W52–W53` (21 Dec–3 Jan), **Mon AM & Fri AM Swim slots run as `40–45 min` Z2 `Montra` / stationary bike / rower** until the pool opens in January.*
+
+| Day | AM Session | PM Session | Weekly Hrs | Focus & Rules |
+|---|---|---|---|---|
+| **Mon *(Double)*** | **Swim #1 (`40–45m`)** *(Dec: `40m` Z2 bike/row)* | **Gym 1 (`55m`):** Upper Push/Pull + **Biceps** + Weighted Abs | `~1h 35m` | 5m shoulder prep; chest/back compounds, 4–5 sets biceps, cable crunches |
+| **Tue *(Single)*** | **Quality Run #1 (`45–50m`)** + `10m` ATFL balance | *Off Gym* | `~50m` | Cadence lock (`162–166 spm`) + cruise intervals/tempo (`W54+`); carbs timed pre/post |
+| **Wed *(Double)*** | **Easy Run #2 (`35–40m`, `5–6 km`, `<155 bpm`)** | **Gym 2 (`55m`):** **Lower Cramp Armor** + Core | `~1h 35m` | Eccentric RDL/leg curl, straight + bent-knee calves, split squat/leg press, tibialis, Pallof (`2–3 RIR`) |
+| **Thu *(REST)*** | **OFF** | **OFF** *(10k steps walk + foam roll only)* | `0m` | **Cortisol & facial-bloat reset**; keeps Friday lifts explosive |
+| **Fri *(Double)*** | **Swim #2 (`45m`)** *(Dec: `45m` Z2 `Montra`/bike)* | **Gym 3 (`55m`):** Back Width, Delts, **Biceps #2** & Hanging Leg Raises | `~1h 40m` | V-taper + stretch incline curls + hammer curls (`12–14` dir. bicep sets/wk w/ Mon) + abs |
+| **Sat *(Double)*** | **`Montra` Z2 Bike (`60–75m`, `<145 bpm`)** | **Easy Run #3 (`30m` + `4×15s` strides)** *(optional brick)* | `~1h 35m` | Low-impact calorie burn + relaxed leg turnover (`165+ spm` strides) |
+| **Sun *(Single Anchor)*** | **Long Endurance (`75–150m`):**<br>• **Even / Run Wks (3 of 4):** Long Run #4 (`10–14 km` Z2 w/ gel + Electral)<br>• **Odd / Bike Wks (1–2×/mo):** Long **`Montra` Z2 Bike (`90–150m`, → `60–75 km`)** | *Off Gym* | `~1h 30m–2h 30m` | Keeps running strictly `22–30 km/wk` while building 70.3 aerobic endurance & fueling habits |
+
+- **Travel Fallback (`Minimum 5 Sessions/Wk`):** Never drop to zero on travel weeks — hold `3` Runs (`2×30m` easy + `1×45m` steady) + `2` Gym/Hotel sessions (`Upper + Biceps + Core` & `Lower Armor`).
+
+---
+
+## 5 · Complete Gym Workout Cards (`W52+` · `3×/Week` · Exact Exercises, Sets & Reps)
+
+> **Progression & Joint Rules:**
+> - **Mandatory 5-min Shoulder Prep (before EVERY Mon & Fri Gym):** Band Pull-Aparts (`2 × 15`) → Cable/Band External Rotations (`2 × 12/side`) → Scapular Wall Slides (`2 × 10`).
+> - **Double-Progression Rule:** Once you hit the top of the rep range cleanly with strict form (`0` body swing) for **2 straight sessions**, bump weight **`+1.25–2.5 kg`**.
+> - **Right Shoulder Ramp (`95%` -> `100%`):** Weeks `W52–W53` keep neutral grips + `2–3 RIR` with zero barbell OHP/deep dips; add `W54+` overhead work (light landmine/DB press) only when `100%` pain-free next morning.
+> - **Wed Leg Rule (Anti-DOMS / Anti-Cramp):** Start `W52–W53` at `2` sets/lift (`RPE 6 / 3–4 RIR`) → `W54+` full sets (`RPE 7 / 2–3 RIR`). **NEVER train legs to muscular failure** — leave `2–3` crisp reps in the tank.
+
+### Gym 1 · Mon PM (`~55 min`) — Upper Push/Pull + Biceps #1 + Weighted Core
+| # | Exercise | Sets × Reps | Rest | Cue & Target Effort |
+|---|---|---|---|---|
+| **0** | **5-Min Shoulder Warmup** | Pull-aparts / Ext Rot / Wall Slides | — | Mandatory pre-lift scapular activation |
+| **1** | **`30°` Incline DB Press *(Neutral Grip Wks 1–2)*** | **3 × 8–10** | 90s | Controlled 2s lower, strong drive (`2 RIR`) |
+| **2** | **Chest-Supported Machine / T-Bar Row** | **3 × 8–10** | 90s | Pull elbows back cleanly, zero lumbar swing (`2 RIR`) |
+| **3** | **Flat Machine Chest Press *or* Cable/Pec Deck Fly** | **3 × 10–12** | 75s | Upper chest/pec shape (`1–2 RIR`); W54+ optional controlled dips |
+| **4** | **EZ-Bar *or* Straight-Bar Cable Bicep Curl** | **4 × 8–10** | 75s | Elbows pinned to ribs, zero torso swing (`1–2 RIR`) |
+| **5** | **Rope Tricep Pushdowns** | **3 × 10–12** | 60s | Lock elbows softly at ribs for overall arm size (`1–2 RIR`) |
+| **6** | **Heavy Kneeling Rope Cable Crunches** | **3 × 12–15** | 60s | Curl ribcage toward pelvis (don't hinge hips!), add weight weekly |
+
+### Gym 2 · Wed PM (`~55 min`) — Lower Cramp Armor + ATFL Shield + Deep Core
+*(Placed `≥72 hrs` clear before Sunday Long Run/Bike to eliminate `Km 15/19` calf & hamstring cramps!)*
+
+| # | Exercise | Sets × Reps | Rest | Purpose & Execution |
+|---|---|---|---|---|
+| **1** | **Leg Press *(Feet Shoulder-Width)*** | **3 × 8–10** | 120s | Quad power with **zero** barbell-on-shoulder external rotation (`2–3 RIR`) |
+| **2** | **Lying *or* Seated Leg Curl *(3-sec Lower)*** | **3 × 10–12** | 75s | **#1 armor vs `Km 19` hamstring cramps** (`2 RIR`) |
+| **3** | **Dumbbell Romanian Deadlift (RDL)** | **3 × 8–10** | 90s | Smooth hip hinge, feel hamstring stretch (`2–3 RIR`) |
+| **4** | **Bulgarian Split Squat *(DBs Light-Mod)*** | **2 × 8 / leg** | 75s | Fixes side-to-side imbalance & stabilizes pelvis (`2–3 RIR`) |
+| **5a** | **Standing Straight-Knee Calf Raises** | **3 × 12–15** | 60s | **2-sec pause at full bottom stretch** (gastrocnemius cramp armor) |
+| **5b** | **Seated Bent-Knee Calf Raises** | **3 × 15** | 60s | **Targets soleus** (carries ~60%+ of distance-running load!) |
+| **6** | **Tibialis Wall Raises + Barefoot SL Balance** | **2 × 15–20** + **2 × 20s** | 45s | Shin & left ATFL ankle proprioception protection |
+| **7** | **Cable Pallof Press + Ab Wheel Rollouts** | **3 × 10/side** + **3 × 8–12** | 60s | Deep core corset keeps posture upright late in races & slims waist |
+
+### Gym 3 · Fri PM (`~55 min`) — Back Width, Delts, Biceps #2 + Lower Abs
+| # | Exercise | Sets × Reps | Rest | Cue & Target Effort |
+|---|---|---|---|---|
+| **0** | **5-Min Shoulder Warmup** | Pull-aparts / Ext Rot / Wall Slides | — | Mandatory pre-lift scapular activation |
+| **1** | **Neutral-Grip Lat Pulldown** | **3 × 8–10** | 90s | Builds V-taper lats safely without shoulder pinch (`2 RIR`) |
+| **2** | **Seated Cable Row *(45° Elbows)*** | **3 × 10–12** | 75s | Mid-back thickness & posture (`2 RIR`) |
+| **3** | **DB Lateral Raises *(2-sec Eccentric)*** | **4 × 12–15** | 60s | Side-delt width for lean T-shirt silhouette (`1–2 RIR`) |
+| **4** | **Rope Face Pulls *(To Forehead + Rotate)*** | **3 × 15** | 60s | Direct rotator-cuff & rear-delt rehab |
+| **5** | **`45°` Incline Dumbbell Curls *(Deep Stretch)*** | **4 × 8–12** | 75s | Maximum long-head bicep hypertrophy (`1–2 RIR`) |
+| **6** | **Cross-Body *or* Rope Hammer Curls** | **4 × 10–12** | 60s | Brachialis + forearm thickness (`1–2 RIR`; **12 total bicep sets/wk**) |
+| **7** | **Hanging / Captain's Chair Leg Raises** | **3 × 10–15** | 60s | Curl pelvis upward slowly, zero swinging (`9–12` heavy ab sets/wk total) |

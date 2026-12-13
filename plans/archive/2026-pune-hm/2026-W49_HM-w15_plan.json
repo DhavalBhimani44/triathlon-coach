@@ -1,0 +1,77 @@
+{
+  "week": "2026-W49_HM-w15",
+  "phase": "Sharpen / Taper Week 1",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest",
+      "purpose": "Goa social recovery off running legs",
+      "notes": "Hydrate steadily; protect ankle; zero running."
+    },
+    {
+      "day": "Tue",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest / transit",
+      "purpose": "Goa departure & hard cutoff night",
+      "notes": "100% hard cutoff on alcohol, cigarettes, and vaping tonight. Hydrate before overnight Pune transit."
+    },
+    {
+      "day": "Wed",
+      "discipline": "run",
+      "duration_min": 35,
+      "target_pace": "6:56/km actual (splits: 7:11, 7:27, 7:08, 6:57, 6:14; best 4:20)",
+      "target_zone": "Progressive Aerobic -> Threshold (avg HR 162, max 189, Load 119)",
+      "purpose": "Run 1: Pune Homecoming Flush & Lung Opener (EXECUTED — Track 1796216524)",
+      "notes": "Completed 5.01 km in 35:21 (+39m climb). VO2max jumped to NEW ALL-TIME HIGH 58! Runs on watch: 29. RPE 1, TE 3.3/2.2, Load 119."
+    },
+    {
+      "day": "Thu",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest / recovery",
+      "purpose": "Full rest off legs (~35h buffer post-Load 119)",
+      "notes": "Gym skipped cleanly — ideal buffer after Wed's 189 bpm closing km. Steam Inhalation #2, hydration (3.0-3.5L)."
+    },
+    {
+      "day": "Fri",
+      "discipline": "run",
+      "duration_min": 32,
+      "target_pace": "7:39/km actual (splits: 7:48, 7:47, 7:38, 7:39; best 5:23)",
+      "target_zone": "Textbook Aerobic (avg HR 159, max 182, Load 80)",
+      "purpose": "Run 2: Evening aerobic cruise (EXECUTED — Track 1796391859)",
+      "notes": "Completed 4.14 km in 31:57 (+30.8m climb). Anaerobic TE 0.1, Load 80, RPE 1, VO2max held 58. Runs on watch: 30."
+    },
+    {
+      "day": "Sat",
+      "discipline": "strength",
+      "duration_min": 20,
+      "target_pace": null,
+      "target_zone": "Rehab / elastic spring (bodyweight ONLY)",
+      "purpose": "Strength 2: ATFL ankle proprioception, glute activation & core",
+      "notes": "Single-leg eyes-closed balance 3x20s/side, SL glute bridges 3x10/side, low pogo hops 2x15, side planks 2x25s/side, reverse crunches 3x12. Zero weights."
+    },
+    {
+      "day": "Sun",
+      "discipline": "run",
+      "duration_min": 59,
+      "target_pace": "6:29/km actual (Km 1-5: 7:47/7:07/6:57/6:39/7:09 · Km 6-9 @ 5:38/km avg)",
+      "target_zone": "Aerobic -> Max Threshold (avg HR 175, max 196, Load 302)",
+      "purpose": "Run 3: Taper Dress Rehearsal Long Run (EXECUTED — 9.00 km, Track 1796558613)",
+      "notes": "Shifted to 17:33-18:32 PM (28-30C warmth). Crushed 4 km @ 5:38/km avg; stopped at 9.00 km after slight twinge in injured left ankle, followed by clean 1.41 km walk (Track 1796563427). Week 49 total: 18.15 km."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 126,
+    "run_km": 18.15,
+    "swim_sessions": 0,
+    "bike_min": 0,
+    "strength_sessions": 2,
+    "hard_sessions_max": 2
+  }
+}

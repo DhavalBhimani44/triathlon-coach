@@ -1,0 +1,86 @@
+{
+  "week": "2026-W48_HM-w14",
+  "phase": "Build 2 / Peak Load Week (16 km Peak Long Run)",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "run",
+      "duration_min": 40,
+      "target_pace": "6:40/km actual (splits 6:09-7:11/km)",
+      "target_zone": "Threshold (avg HR 170 bpm, max 181)",
+      "purpose": "Run 1: Pune Re-Entry Run (EXECUTED — Track 1795438488)",
+      "notes": "Completed 6.03 km in 40:11. Avg HR 170 bpm, Load 112, VO2max 57. Counted as Hard Session #1 due to threshold heart rate."
+    },
+    {
+      "day": "Tue",
+      "discipline": "rest",
+      "duration_min": 30,
+      "target_pace": null,
+      "target_zone": "recovery",
+      "purpose": "Active recovery, gentle walk & mobility",
+      "notes": "Off running legs following Monday evening's 6 km threshold effort. Gentle walking (480 steps), ankle mobility."
+    },
+    {
+      "day": "Wed",
+      "discipline": "run",
+      "duration_min": 32,
+      "target_pace": "7:28/km actual (splits 7:43, 7:15, 7:23, 7:17, final 300m @ 5:47/km)",
+      "target_zone": "Aerobic + Strides (avg HR 164 bpm, max 192 bpm)",
+      "purpose": "Run 2: Evening Aerobic Shakeout + Strides (EXECUTED — Track 1795612497)",
+      "notes": "Completed 4.31 km in 32:11. Pacing held strictly to target (7:15-7:43/km). Strong finishing strides touching max HR 192 bpm (Anaerobic TE 2.3). RPE 1. Load 117. LTHR updated to 171 bpm."
+    },
+    {
+      "day": "Thu",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "rest / fuel storage",
+      "purpose": "Full rest off running legs before 16K long run",
+      "notes": "100% off running legs. Hydration with electrolytes, clean carbohydrate loading, early sleep to ensure maximum freshness for Friday morning."
+    },
+    {
+      "day": "Fri",
+      "discipline": "run",
+      "duration_min": 109,
+      "target_pace": "6:48/km actual (Km 1-6 @ 7:08/km avg · Km 7-12 @ 5:40/km avg with best 5:25/km · Km 13-16 flush)",
+      "target_zone": "Aerobic -> Max Threshold / VO2max (avg HR 178 bpm, max 196 bpm, TE 5.0, Load 514)",
+      "purpose": "Run 3: THE 16.02 KM ALL-TIME PB LONG RUN (EXECUTED — Track 1795739773)",
+      "notes": "NEW ALL-TIME LIFETIME DISTANCE RECORD: 16.02 km in 1:48:53! Crushed 6 km of continuous race-pace efforts (5:25-5:54/km). Surpassed previous watch PB (12.04 km) and all-time history (14.01 km). Exercise load: 514 (all-time peak). LTHR auto-updated to 180 bpm. Fast&Up gels tested cleanly!"
+    },
+    {
+      "day": "Fri",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "rest / transit",
+      "purpose": "Evening departure to Goa with friends",
+      "notes": "Travel comfortably, stay hydrated, wear compression socks on journey."
+    },
+    {
+      "day": "Sat",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "rest / holiday",
+      "purpose": "Goa arrival, beach relaxation & physical recovery",
+      "notes": "Casual beach walking, off running legs. Immediate muscular recovery from the 16 km effort. If consuming alcohol, maintain a strict 1:1 water ratio."
+    },
+    {
+      "day": "Sun",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "rest / recovery",
+      "purpose": "Active Rest / Scratched: Sunday flush jog scratched (100% rest off running legs in Goa)",
+      "notes": "Athlete reported running in Goa is near impossible. Coach approved scratching immediately. Week 48 finishes at 26.36 km banked across 3 high-quality runs. Peak load locked; zero running in Goa."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 181,
+    "run_km": 26.36,
+    "swim_sessions": 0,
+    "bike_min": 0,
+    "strength_sessions": 1,
+    "hard_sessions_max": 2
+  }
+}

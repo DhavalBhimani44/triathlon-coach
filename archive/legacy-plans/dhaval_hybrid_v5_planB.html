@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhaval — Hybrid Plan v5 (Plan B)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--o:#C0522A;--ol:#FDF0EB;--p:#6B3FAB;--pl:#EEEDFE;--b:#1D6FA4;--bl:#E8F3FB;--g:#0F6E56;--gl:#E0F5EE;--r:#C0392B;--rl:#FDECEA;--gd:#B8860B;--gdl:#FEF9E7;--gy:#888;--gyl:#F5F5F0;--t:#1a1a1a;--t2:#555;--t3:#999;--bd:#E8E8E0;--c:#fff;--bg:#F5F5F0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--t);font-size:15px;line-height:1.6}
+.hdr{background:var(--t);color:#fff;padding:18px 15px 14px}
+.hdr h1{font-size:19px;font-weight:700}
+.hdr p{font-size:11.5px;color:#aaa;margin-top:3px}
+.cnt{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-top:12px}
+.cbx{background:#2a2a2a;border-radius:8px;padding:8px 10px}
+.cv1{font-size:15px;font-weight:700;color:#fff}
+.cl1{font-size:9.5px;color:#888;margin-top:1px}
+.nav{display:flex;overflow-x:auto;background:var(--c);border-bottom:1px solid var(--bd);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nb{flex-shrink:0;padding:11px 12px;font-size:12px;font-weight:600;color:var(--t3);background:none;border:none;border-bottom:2px solid transparent;cursor:pointer;white-space:nowrap}
+.nb.active{color:var(--o);border-bottom-color:var(--o)}
+.sec{display:none;padding:14px 13px 80px}
+.sec.active{display:block}
+.st{font-size:15.5px;font-weight:700;margin:18px 0 9px}
+.st:first-child{margin-top:2px}
+.bn{border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.55;margin-bottom:11px;border:1px solid}
+.bo{background:var(--ol);border-color:var(--o);color:#7A2E0E}
+.bb{background:var(--bl);border-color:var(--b);color:#0D4F7A}
+.bg2{background:var(--gl);border-color:var(--g);color:#074D3C}
+.br{background:var(--rl);border-color:var(--r);color:#7B1E1E}
+.bgd{background:var(--gdl);border-color:var(--gd);color:#7D5A00}
+.cd{background:var(--c);border-radius:12px;border:1px solid var(--bd);margin-bottom:9px;overflow:hidden}
+.ch{padding:12px 13px;display:flex;align-items:center;gap:9px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.cdot{width:9px;height:9px;border-radius:50%;flex-shrink:0}
+.ct{font-size:13.5px;font-weight:600;flex:1}
+.ctag{font-size:10px;font-weight:600;padding:2px 7px;border-radius:4px;flex-shrink:0}
+.tp{background:var(--pl);color:var(--p)}.tg{background:var(--gl);color:var(--g)}.to{background:var(--ol);color:var(--o)}.tb{background:var(--bl);color:var(--b)}.tr2{background:var(--rl);color:var(--r)}
+.cv{font-size:11px;color:#ccc;transition:transform .2s;flex-shrink:0}
+.cv.open{transform:rotate(180deg)}
+.cb{display:none;padding:0 13px 12px}
+.cb.open{display:block}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{color:var(--t3);font-weight:600;text-align:left;padding:5px 0 3px;border-bottom:1px solid var(--bd);font-size:10.5px}
+td{padding:6px 0;border-bottom:1px solid var(--gyl);vertical-align:top}
+td:not(:first-child){padding-left:7px}
+tr:last-child td{border-bottom:none}
+.nt{background:var(--gyl);border-radius:8px;padding:9px 11px;font-size:11.5px;color:var(--t2);margin-top:9px;line-height:1.6}
+.wn{background:var(--rl);border:1px solid var(--r);border-radius:8px;padding:9px 11px;font-size:11.5px;color:#7B1E1E;margin-top:9px;line-height:1.6}
+.tip{background:var(--gl);border:1px solid var(--g);border-radius:8px;padding:9px 11px;font-size:11.5px;color:#074D3C;margin-top:9px;line-height:1.6}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-bottom:13px}
+.dy{background:var(--c);border-radius:7px;padding:7px 3px;text-align:center;border:1px solid var(--bd);min-height:98px}
+.dn{font-size:9px;font-weight:700;color:var(--t3);text-transform:uppercase;margin-bottom:3px}
+.dp{display:block;font-size:8.5px;font-weight:700;padding:2px 3px;border-radius:3px;margin-bottom:2px}
+.dl{background:var(--pl);color:var(--p)}.ds{background:var(--bl);color:var(--b)}.dru{background:var(--ol);color:var(--o)}.dbk{background:var(--gl);color:var(--g)}.dr{background:var(--gyl);color:var(--gy)}.dpy{background:var(--gdl);color:var(--gd)}
+.dt{font-size:8px;color:var(--t3);line-height:1.3;margin-top:1px}
+.tl{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid var(--gyl);font-size:12.5px;line-height:1.5}
+.tl:last-child{border-bottom:none}
+.tln{font-weight:800;color:var(--o);width:16px;flex-shrink:0;font-size:13px}
+.pace{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin:10px 0}
+.pc{background:var(--c);border:1px solid var(--bd);border-radius:8px;padding:9px 10px}
+.pcn{font-size:11px;color:var(--t3)}
+.pcv{font-size:14px;font-weight:700;color:var(--o);margin-top:1px}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <h1>Hybrid Plan v5 — Race Block</h1>
+  <p>Plan B · 16 weeks · Half Marathon 13 Dec 2026 · Sub 1:59:00</p>
+  <div class="cnt">
+    <div class="cbx"><div class="cv1">16 wks</div><div class="cl1">Aug 24 → Dec 13</div></div>
+    <div class="cbx"><div class="cv1">5:39/km</div><div class="cl1">Required race pace</div></div>
+    <div class="cbx"><div class="cv1">6:14/km</div><div class="cl1">Current 14km PB pace</div></div>
+    <div class="cbx"><div class="cv1">−35s/km</div><div class="cl1">The gap to close</div></div>
+  </div>
+</div>
+
+<div class="nav">
+  <button class="nb active" onclick="sh('over',this)">Overview</button>
+  <button class="nb" onclick="sh('week',this)">The Week</button>
+  <button class="nb" onclick="sh('run',this)">Running</button>
+  <button class="nb" onclick="sh('gym',this)">Gym</button>
+  <button class="nb" onclick="sh('plyo',this)">Plyo + Core</button>
+  <button class="nb" onclick="sh('swimbike',this)">Swim + Bike</button>
+  <button class="nb" onclick="sh('phases',this)">16-Week Map</button>
+  <button class="nb" onclick="sh('zepp',this)">Zepp Coach</button>
+  <button class="nb" onclick="sh('fuel',this)">Fuelling</button>
+  <button class="nb" onclick="sh('rules',this)">Rules</button>
+</div>
+
+<!-- ══ OVERVIEW ══ -->
+<div id="over" class="sec active">
+  <div class="bn bo"><strong>Everything in this plan serves one thing: crossing the line under 1:59:00 on 13 December.</strong> Physique work continues, but it's now supporting cast. When something has to give, the race wins.</div>
+
+  <p class="st">Weekly load</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Discipline</th><th>Sessions</th><th>Role this block</th></tr>
+    <tr><td><strong>Running</strong></td><td>4×/wk <em>(3× in wks 1–2)</em></td><td>The goal. Everything else serves it.</td></tr>
+    <tr><td><strong>Gym — lifting</strong></td><td>3×/wk</td><td>Maintain muscle in a deficit, build durability</td></tr>
+    <tr><td><strong>Gym — plyo + core</strong></td><td>1×/wk</td><td>Running economy + trunk stability</td></tr>
+    <tr><td><strong>Swimming</strong></td><td>3×/wk</td><td>Zero-impact aerobic volume + 70.3 technique</td></tr>
+    <tr><td><strong>Bike</strong></td><td>1–2×/wk</td><td>Optional aerobic bonus. Becomes primary in Jan.</td></tr>
+  </table>
+  <p style="font-size:12px;color:var(--t3);margin-top:6px">= 11–13 sessions/week, roughly 10–12 hours.</p>
+
+  <p class="st">The three levers that decide this</p>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--gd)"></div><span class="ct">1. Bodyweight — over half the solution</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">At 94 kg, dropping to 86–87 kg by race day is worth roughly <strong>15–20 seconds per kilometre</strong> on its own — over half the 35 s/km gap, before a single training adaptation. Fat loss and race performance are aligned here, not competing. This means the kitchen and your sleep outrank adding sessions.</p></div>
+  </div>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--r)"></div><span class="ct">2. Building running volume without breaking</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">You're going from roughly one run a week to four. Bone, tendon and connective tissue adapt on a 6–12 week timeline — far slower than your cardiovascular system, which will feel ready long before your shins and achilles are. At 94 kg the impact load per stride is meaningfully higher than at 85 kg. Hence 3 runs in weeks 1–2, and no quality work until week 3.</p></div>
+  </div>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--b)"></div><span class="ct">3. Protecting the two sessions that matter</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6"><strong>Thursday quality and Sunday long run</strong> produce the 1:59. Everything else is supporting cast. The entire week is arranged so you arrive at those two fresh — one leg day only, placed on Tuesday; Wednesday evening rest; plyo placed where it can't compromise either.</p></div>
+  </div>
+
+  <p class="st">What changed from the earlier draft</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Change</th><th>Detail</th></tr>
+    <tr><td>Trap bar removed</td><td>Not available at your gym → <strong>DB Deadlift</strong> (closest mechanical match)</td></tr>
+    <tr><td>Lower day trimmed</td><td>6 → <strong>4 exercises</strong>, all runner-essential</td></tr>
+    <tr><td>New session added</td><td><strong>Thursday PM — Plyometrics + Core</strong></td></tr>
+    <tr><td>Gym total</td><td>3 lifting + 1 plyo/core = <strong>4 gym days</strong></td></tr>
+  </table>
+</div>
+
+<!-- ══ THE WEEK ══ -->
+<div id="week" class="sec">
+  <div class="wk">
+    <div class="dy"><div class="dn">Mon</div><span class="dp ds">SWIM</span><span class="dp dl">GYM</span><div class="dt">Swim AM<br>Upper A PM</div></div>
+    <div class="dy"><div class="dn">Tue</div><span class="dp dru">RUN</span><span class="dp dl">GYM</span><div class="dt">Easy run<br>Lower PM</div></div>
+    <div class="dy"><div class="dn">Wed</div><span class="dp ds">SWIM</span><span class="dp dr">REST</span><div class="dt">Recovery swim<br>Evening off</div></div>
+    <div class="dy"><div class="dn">Thu</div><span class="dp dru">QUALITY</span><span class="dp dpy">PLYO</span><div class="dt">Key run AM<br>Plyo+Core PM</div></div>
+    <div class="dy"><div class="dn">Fri</div><span class="dp ds">SWIM</span><span class="dp dl">GYM</span><div class="dt">Swim AM<br>Upper B PM</div></div>
+    <div class="dy"><div class="dn">Sat</div><span class="dp dru">RUN</span><span class="dp dbk">BIKE</span><div class="dt">Easy run or bike<br>Evening off</div></div>
+    <div class="dy"><div class="dn">Sun</div><span class="dp dru">LONG</span><span class="dp dr">REST</span><div class="dt">Long run<br>Full rest</div></div>
+  </div>
+
+  <p class="st">Why it's arranged this way</p>
+  <div class="cd" style="padding:0 13px">
+    <div class="tl"><div class="tln">1</div><div><strong>Thursday is your hard day, deliberately.</strong> Quality run in the morning, plyometrics in the evening. Stacking hard work on one day means the easy days stay genuinely easy — that's the whole principle. It also puts three clear days between plyo and Sunday's long run.</div></div>
+    <div class="tl"><div class="tln">2</div><div><strong>Thursday has no swim anyway</strong> (pool closed), so your key run arrives on the freshest morning of the week.</div></div>
+    <div class="tl"><div class="tln">3</div><div><strong>Lower-body gym sits on Tuesday</strong> — two days clear of Thursday's quality run, five days clear of Sunday's long run.</div></div>
+    <div class="tl"><div class="tln">4</div><div><strong>Swim days pair with upper-body gym</strong> (Mon, Fri) so your legs get a genuine break.</div></div>
+    <div class="tl"><div class="tln">5</div><div><strong>Wednesday and Sunday evenings are real rest.</strong> Don't fill them.</div></div>
+    <div class="tl"><div class="tln">6</div><div><strong>Saturday's run is the most expendable session.</strong> Swap it for a bike ride if your legs feel heavy before Sunday.</div></div>
+  </div>
+
+  <p class="st">Week 1 — starting Monday 24 August</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Day</th><th>Morning</th><th>Evening</th></tr>
+    <tr><td>Mon 24</td><td>Swim</td><td>Upper A</td></tr>
+    <tr><td>Tue 25</td><td>Easy run 4–5 km @ 7:00/km</td><td>Lower <em>(light — first hinge in months)</em></td></tr>
+    <tr><td>Wed 26</td><td>Swim</td><td>Rest</td></tr>
+    <tr><td>Thu 27</td><td>Easy run 4–5 km + 4×20s strides</td><td><strong>Core only</strong> — no plyo yet</td></tr>
+    <tr><td>Fri 28</td><td>Swim</td><td>Upper B</td></tr>
+    <tr><td>Sat 29</td><td>Rest or easy bike 40 min flat</td><td>Rest</td></tr>
+    <tr><td>Sun 30</td><td>Long run 8 km @ 7:00/km</td><td>Full rest</td></tr>
+  </table>
+  <div class="wn">⚠️ <strong>Weeks 1–2: core only on Thursday, no plyometrics.</strong> You're already adding a large new impact load by starting to run. Adding jumping on top of that in the same fortnight is doubling the stress on the same tissues. Plyo starts week 3, same time as the fourth run.</div>
+</div>
+
+<!-- ══ RUNNING ══ -->
+<div id="run" class="sec">
+  <div class="bn bo"><strong>Zepp Coach writes the sessions. This tab is the container it fills.</strong> Your job is to give Zepp accurate inputs and know which sessions are non-negotiable versus trimmable.</div>
+
+  <p class="st">Your paces (for 1:59:00)</p>
+  <div class="pace">
+    <div class="pc"><div class="pcn">Race pace</div><div class="pcv">5:39/km</div></div>
+    <div class="pc"><div class="pcn">Easy / recovery</div><div class="pcv">6:45–7:15/km</div></div>
+    <div class="pc"><div class="pcn">Long run</div><div class="pcv">6:30–7:00/km</div></div>
+    <div class="pc"><div class="pcn">Tempo</div><div class="pcv">5:45–6:00/km</div></div>
+    <div class="pc"><div class="pcn">Intervals</div><div class="pcv">5:00–5:20/km</div></div>
+    <div class="pc"><div class="pcn">Target finish</div><div class="pcv">1:59:00</div></div>
+  </div>
+  <div class="nt"><strong>Easy really does mean easy.</strong> 6:45–7:15/km will feel insultingly slow given you've run 6:14 for 14 km. Do it anyway. Roughly 80% of weekly volume sits here. Running easy runs too fast is the most common reason people miss goal times — it accumulates fatigue without producing adaptation, and it steals from the two sessions that matter.</div>
+
+  <p class="st">The four runs</p>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--o)"></div><span class="ct">Tuesday — Easy Run</span><span class="ctag to">Trimmable</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">5–8 km at 6:45–7:15/km. Pure aerobic volume. Most expendable of the four — cut it short or drop it if you're wrecked. Lower-body gym follows in the evening, so keep it genuinely easy.</p></div>
+  </div>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--r)"></div><span class="ct">Thursday — Quality</span><span class="ctag tr2">NON-NEGOTIABLE</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">This session produces the speed. Weeks 1–2: easy running + 4×20s strides only. Week 3 onward: intervals (e.g. 6×800 m at 5:00–5:20/km), progressing to tempo blocks at 5:45–6:00/km, then race-pace segments at 5:39/km. Zepp prescribes the specifics. Arrive fresh — this is why Wednesday evening is rest.</p></div>
+  </div>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--o)"></div><span class="ct">Saturday — Easy / Recovery</span><span class="ctag to">Trimmable</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">4–6 km very easy, or swap for a flat bike ride if your legs feel heavy before Sunday. Exists to add aerobic volume cheaply. Never let it compromise the long run.</p></div>
+  </div>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--r)"></div><span class="ct">Sunday — Long Run</span><span class="ctag tr2">NON-NEGOTIABLE</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">The single most important session of your week. Builds the endurance that decides whether you hold pace at km 16–21 or fall apart. Run at 6:30–7:00/km — slower than race pace, always. Progresses 8 km → 19 km across the block. Full rest afterwards.</p></div>
+  </div>
+
+  <p class="st">Practical — running at 94 kg in Rajkot</p>
+  <div class="cd" style="padding:0 13px">
+    <div class="tl"><div class="tln">1</div><div><strong>Shoes matter more than usual at your bodyweight.</strong> If your pair has more than ~500 km on it or you don't know its history, replace it before the block starts. A cushioned daily trainer, not a racing shoe. Cheapest injury insurance available.</div></div>
+    <div class="tl"><div class="tln">2</div><div><strong>Run before 7am.</strong> You sweat heavily and run hot — keep it early, take fluid on anything over 8 km.</div></div>
+    <div class="tl"><div class="tln">3</div><div><strong>Any pain that changes your gait = stop.</strong> Shin, knee, achilles, plantar. Soreness is fine. Sharp or localised pain that alters how you run is not. Two days off early beats four weeks off later.</div></div>
+    <div class="tl"><div class="tln">4</div><div><strong>Cap weekly volume increases at ~10%.</strong> Zepp should handle this, but sanity-check — it can't see your other eight sessions.</div></div>
+  </div>
+</div>
+
+<!-- ══ GYM ══ -->
+<div id="gym" class="sec">
+  <div class="bn bgd"><strong>Lower back is clear — hinges are back on the menu.</strong> But this is a race block, so the gym's job has changed: maintain muscle in a deficit, build durability so running doesn't break you, keep the upper-body physique work going. It is no longer the main event.</div>
+
+  <p class="st">Monday — Upper A (push)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>#</th><th>Exercise</th><th>Sets×Reps</th></tr>
+    <tr><td>1</td><td><strong>Incline DB Press</strong></td><td>4×8–10</td></tr>
+    <tr><td>2</td><td>Seated DB Shoulder Press</td><td>4×8–10</td></tr>
+    <tr><td>3</td><td>Pec Deck Fly</td><td>3×12–15</td></tr>
+    <tr><td>4</td><td>Cable Lateral Raise</td><td>4×15</td></tr>
+    <tr><td>5</td><td>Tricep Rope Pushdown</td><td>3×12</td></tr>
+    <tr><td>6</td><td>Overhead Tricep Extension</td><td>3×12</td></tr>
+  </table>
+
+  <p class="st">Tuesday — Lower (4 exercises, the only leg day)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>#</th><th>Exercise</th><th>Sets×Reps</th></tr>
+    <tr><td>1</td><td><strong>Dumbbell Deadlift</strong></td><td>4×6</td></tr>
+    <tr><td>2</td><td>Bulgarian Split Squat</td><td>3×8 each</td></tr>
+    <tr><td>3</td><td>Lying Leg Curl</td><td>4×12</td></tr>
+    <tr><td>4</td><td>Standing Calf Raise</td><td>4×20</td></tr>
+  </table>
+
+  <div class="cd" style="margin-top:9px">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--gd)"></div><span class="ct">Why the DB Deadlift replaces the trap bar</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">Hold a heavy dumbbell in each hand at your sides and hinge — the load sits <em>beside</em> your body rather than in front of it, exactly like a trap bar. That's the whole point of a trap bar: it keeps the weight in line with your centre of mass, which reduces the shear force on your lower back compared to a barbell out in front. The DB version reproduces that almost perfectly.<br><br><strong>If your gym's dumbbells cap out</strong> and 4×6 stops being challenging, switch to <strong>Barbell Romanian Deadlift 4×6–8</strong> — but only from week 3, and only if your back has stayed completely quiet.</p></div>
+  </div>
+
+  <div class="nt"><strong>Why only these four.</strong> Every one earns its place for a runner: a hinge for posterior-chain strength, unilateral work for the single-leg stability running actually demands, hamstring curls and calf raises because those are the tissues that break down under running load. <strong>No leg press, no leg extension</strong> — quad-pump work costs recovery and gives you nothing for the race. Glute bridges moved to the plyo/core session.</div>
+  <div class="wn">⚠️ Your back is clear, but hasn't been loaded through a hinge in months. <strong>Weeks 1–2: start deliberately light on the DB deadlift.</strong> Build from there. Stop immediately on any lower-back sensation — not soreness the next day, but anything during the lift.</div>
+
+  <p class="st">Friday — Upper B (pull)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>#</th><th>Exercise</th><th>Sets×Reps</th></tr>
+    <tr><td>1</td><td><strong>Lat Pulldown (wide)</strong></td><td>4×10</td></tr>
+    <tr><td>2</td><td>Seated Cable Row</td><td>4×10</td></tr>
+    <tr><td>3</td><td>Chest-Supported DB Row</td><td>3×12</td></tr>
+    <tr><td>4</td><td>Face Pulls</td><td>4×15</td></tr>
+    <tr><td>5</td><td>Barbell Curl</td><td>3×10</td></tr>
+    <tr><td>6</td><td>Incline DB Curl</td><td>3×12</td></tr>
+  </table>
+
+  <div class="tip"><strong>Progressive overload still applies, but expect it to slow.</strong> Maintaining your lifts while running 40 km a week in a deficit is a win, not a plateau. Log everything — it's how you'll know the difference between maintaining and slipping.</div>
+</div>
+
+<!-- ══ PLYO + CORE ══ -->
+<div id="plyo" class="sec">
+  <div class="bn bgd"><strong>Thursday evening. 40 minutes.</strong> This session exists for two reasons: plyometrics improve running economy (your legs return more energy per stride, so you run faster at the same effort), and a strong trunk is what stops your form collapsing at km 16–21.</div>
+
+  <div class="bn br"><strong>Weeks 1–2: core only. Plyometrics start in week 3.</strong> You're already adding a large new impact load by starting to run. Stacking jumping on top of that in the same fortnight loads the same tissues twice. Plyo arrives alongside the fourth run.</div>
+
+  <p class="st">Plyometrics block (from week 3) — ~15 min</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>#</th><th>Exercise</th><th>Sets×Reps</th><th>Rest</th></tr>
+    <tr><td>1</td><td><strong>Pogo Hops</strong></td><td>3×20</td><td>60s</td></tr>
+    <tr><td>2</td><td>Box Jumps <em>(step down)</em></td><td>4×5</td><td>90s</td></tr>
+    <tr><td>3</td><td>Lateral Bounds (skaters)</td><td>3×6 each</td><td>90s</td></tr>
+    <tr><td>4</td><td>Broad Jumps</td><td>3×5</td><td>90s</td></tr>
+  </table>
+  <div class="nt"><strong>Low volume, high quality, full recovery.</strong> Plyometrics are a nervous-system exercise, not a conditioning one. If you're breathing hard, you're doing them wrong — rest fully between sets. The moment your jumps get sloppy or your landings get loud, the set is over, regardless of how many reps are left.</div>
+  <div class="wn">⚠️ <strong>Always step down from the box, never jump down.</strong> At 94 kg the landing force from a depth drop is substantial and it goes straight through your knees and lower back. Step down every single rep, no exceptions.</div>
+
+  <p class="st">Core block — ~20 min</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>#</th><th>Exercise</th><th>Sets×Reps</th></tr>
+    <tr><td>5</td><td><strong>Pallof Press</strong> (cable, anti-rotation)</td><td>3×12 each side</td></tr>
+    <tr><td>6</td><td>Hanging Leg Raise</td><td>3×12</td></tr>
+    <tr><td>7</td><td>Side Plank</td><td>3×30s each side</td></tr>
+    <tr><td>8</td><td>Single-Leg Glute Bridge</td><td>3×12 each</td></tr>
+    <tr><td>9</td><td>Dead Bug</td><td>3×10 each</td></tr>
+  </table>
+  <div class="nt"><strong>This is runner's core work, not aesthetic ab work.</strong> The Pallof press and side plank train your trunk to <em>resist</em> rotation — which is exactly what it has to do thousands of times per run as your arms and legs swing in opposition. That anti-rotation strength is also the best insurance your lower back has. The glute bridge moved here from leg day because glute strength offloads the lower back directly.</div>
+
+  <p class="st">Progression</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Weeks</th><th>Plyo</th><th>Core</th></tr>
+    <tr><td>1–2</td><td>None</td><td>Full block</td></tr>
+    <tr><td>3–6</td><td>Full block as written</td><td>Full block</td></tr>
+    <tr><td>7–13</td><td>Add reps or box height, not sets</td><td>Add load (weighted Pallof, plate on plank)</td></tr>
+    <tr><td>14–16 <em>(taper)</em></td><td><strong>Drop plyo entirely</strong></td><td>Core only, light</td></tr>
+  </table>
+  <div class="tip"><strong>Drop plyometrics in the taper.</strong> Jumping produces muscle damage you don't have time to recover from in the final three weeks, and it gives you nothing on race day. Core work continues, lightly.</div>
+</div>
+
+<!-- ══ SWIM + BIKE ══ -->
+<div id="swimbike" class="sec">
+  <p class="st">Swimming — 3×/week (Mon, Wed, Fri)</p>
+  <div class="bn bb">Its role has shifted. Through December, swimming is primarily <strong>active recovery and aerobic volume with zero impact cost</strong> — cardiovascular work without adding to the pounding your legs take. The 70.3 technique work continues underneath.</div>
+
+  <p class="st">Your current baseline — what it actually says</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Metric</th><th>Value</th></tr>
+    <tr><td>Distance</td><td>840 m (40 laps × 21 m)</td></tr>
+    <tr><td>Elapsed time</td><td>45:13</td></tr>
+    <tr><td>Moving time</td><td><strong>16:01</strong></td></tr>
+    <tr><td>Rest time</td><td><strong>29:12</strong></td></tr>
+    <tr><td>Avg pace</td><td>1:54 / 100 m</td></tr>
+    <tr><td>Work : rest ratio</td><td><strong>1 : 1.8</strong></td></tr>
+  </table>
+  <div class="bn bgd"><strong>Read this carefully, because it's not the obvious conclusion.</strong> 1:54/100 m is genuinely decent — faster than most recreational swimmers manage. But you rested 29 of those 45 minutes: nearly twice as much rest as swimming. So your per-length <em>speed</em> isn't the problem. Your <strong>continuous swimming capacity</strong> is. For a 70.3 you need 1,900 m unbroken, and that gap — not pace — is the entire limiting factor right now.</div>
+  <div class="bn br"><strong>The fix is counterintuitive: slow down.</strong> 1:54/100 m is your sprint pace. Find a pace around <strong>2:20–2:30/100 m</strong> that you can hold without gasping. It will feel absurdly slow. That is the pace that builds an aerobic swim engine — and it's the same principle as your easy runs at 7:00/km.</div>
+
+  <p class="st">Volume progression (45-min slot ≈ 33–35 min in water)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Weeks</th><th>Session total</th><th>Longest continuous</th></tr>
+    <tr><td>1–2</td><td>28–32 laps (~630 m)</td><td>2 laps (42 m)</td></tr>
+    <tr><td>3–4</td><td>33–40 laps (~840 m)</td><td>4 laps (84 m)</td></tr>
+    <tr><td>5–6</td><td>40–48 laps (~1,000 m)</td><td>10 laps (210 m)</td></tr>
+    <tr><td>7–9</td><td>48–52 laps (~1,050 m)</td><td>20 laps (420 m)</td></tr>
+    <tr><td>10–13</td><td>52–60 laps (~1,250 m)</td><td>30 laps (630 m)</td></tr>
+    <tr><td>14–16</td><td>58–70 laps (~1,400 m)</td><td><strong>40 laps (840 m)</strong></td></tr>
+  </table>
+  <div class="nt">Weekly volume goes from ~1,900 m now to <strong>~4,000 m by December</strong>. Note the longest-continuous column climbs far faster than the total — that's deliberate. The total distance is almost a byproduct; unbroken capacity is the actual target.</div>
+
+  <p class="st">Session structures</p>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--b)"></div><span class="ct">Monday — Recovery / Technique</span><span class="ctag tb">~30 laps</span><span class="cv">▾</span></div>
+    <div class="cb">
+      <table>
+        <tr><th>Block</th><th>Volume</th><th>Notes</th></tr>
+        <tr><td>Warm-up</td><td>4 laps easy</td><td>Very relaxed</td></tr>
+        <tr><td>Drills</td><td>8 laps</td><td>Catch-up, single-arm, fingertip drag</td></tr>
+        <tr><td>Main</td><td>4 × 4 laps</td><td>Easy pace, <strong>30s fixed rest</strong></td></tr>
+        <tr><td>Cooldown</td><td>2 laps</td><td>—</td></tr>
+      </table>
+      <div class="nt">Day after the long run — this is a recovery session. If it feels like work, you're going too hard.</div>
+    </div>
+  </div>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--b)"></div><span class="ct">Wednesday — Coach-led technical</span><span class="ctag tb">Coach's call</span><span class="cv">▾</span></div>
+    <div class="cb"><p style="font-size:12.5px;color:var(--t2);line-height:1.6">Whatever your coach prescribes. Volume is secondary here — breathing rhythm and bilateral breathing are the priority. This is your freshest swim day, so it's the right slot for technical work that demands concentration.</p></div>
+  </div>
+  <div class="cd">
+    <div class="ch" onclick="tg(this)"><div class="cdot" style="background:var(--b)"></div><span class="ct">Friday — Continuous Build ⭐</span><span class="ctag tb">~40 laps</span><span class="cv">▾</span></div>
+    <div class="cb">
+      <table>
+        <tr><th>Block</th><th>Volume</th></tr>
+        <tr><td>Warm-up</td><td>4 laps easy</td></tr>
+        <tr><td><strong>Main</strong></td><td>Longest unbroken effort of the week</td></tr>
+        <tr><td>Cooldown</td><td>4 laps easy</td></tr>
+      </table>
+      <div class="tip">This is the session that moves the milestone. Everything else maintains; this one progresses. If you only get one good swim in a week, make it this one.</div>
+    </div>
+  </div>
+
+  <p class="st">The two rules that matter most</p>
+  <div class="cd" style="padding:0 13px">
+    <div class="tl"><div class="tln">1</div><div><strong>Fixed rest intervals, not "rest until I feel ready."</strong> Set 30 seconds and hold it. If you can't make the next rep on 30s, the rep was too fast — not too long. This single change is what will collapse your work:rest ratio.</div></div>
+    <div class="tl"><div class="tln">2</div><div><strong>Progress continuous reps before total volume.</strong> Go 2 laps → 3 → 4 unbroken before adding overall distance. Continuous capacity is what you're building.</div></div>
+  </div>
+  <div class="bn bg2"><strong>Track work:rest ratio as your real swim metric.</strong> You're at roughly 1:1.8 today. Getting that to <strong>1:0.3 by December</strong> matters far more than getting your 100 m pace down. Pace will improve on its own as a side effect — capacity won't.</div>
+
+  <div class="nt"><strong>Milestones:</strong> 400 m continuous by end of September · 800 m continuous by December. That keeps the 70.3 timeline alive without competing with the half marathon. Trust your swim coach completely — no parallel self-teaching from videos, conflicting cues destroy motor learning.</div>
+
+  <p class="st">Bike — 1–2×/week</p>
+  <div class="bn bg2">Mountain bike outdoors. For the next 16 weeks the bike is an <strong>optional aerobic bonus, not a training pillar</strong>. It becomes central from January when the 70.3 build begins — right now every hour on the bike competes with run recovery.</div>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Slot</th><th>Session</th><th>When</th></tr>
+    <tr><td>Saturday AM</td><td>45–75 min easy, flat</td><td>Instead of the easy run if legs feel heavy</td></tr>
+    <tr><td>Wed evening</td><td>30–45 min very easy spin</td><td>Only if genuinely fresh — otherwise rest</td></tr>
+  </table>
+  <div class="wn">⚠️ A mountain bike on rough terrain is a different stimulus from road cycling — more upper body and core, more braking and accelerating, harder on hands and back. <strong>Keep rides flat and steady until 14 December.</strong> Technical off-road riding after the race, not before.</div>
+
+  <p class="st">After the race — January onwards</p>
+  <div class="bn bgd">The balance flips for the 70.3: <strong>bike goes to 3×/week</strong> and becomes your biggest time investment (90 km is the longest leg of the race), <strong>swim to 4×</strong> with real distance work, <strong>run drops to 3×</strong> maintenance, <strong>gym to 2–3×</strong>. We'll rebuild the plan properly in December — but this is the direction, so you know what you're building toward.</div>
+</div>
+
+<!-- ══ PHASES ══ -->
+<div id="phases" class="sec">
+  <div class="bn bo">Zepp Coach generates the specific sessions. This is the shape of the block so you can sanity-check what it gives you.</div>
+
+  <p class="st">Phase 1 — Base Rebuild (Wks 1–4 · Aug 24 – Sep 20)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Wk</th><th>Runs</th><th>Volume</th><th>Long run</th><th>Plyo</th></tr>
+    <tr><td>1</td><td>3</td><td>14–16 km</td><td>8 km</td><td>No</td></tr>
+    <tr><td>2</td><td>3</td><td>18–20 km</td><td>10 km</td><td>No</td></tr>
+    <tr><td>3</td><td>4</td><td>22–24 km</td><td>11 km</td><td>Start</td></tr>
+    <tr><td>4</td><td>4</td><td>25–27 km</td><td>12 km</td><td>Yes</td></tr>
+  </table>
+  <div class="nt"><strong>Only 3 runs in weeks 1–2 — the most important decision in the plan.</strong> You're rebuilding tissue tolerance from near-zero. Quality work and plyometrics both wait until week 3.</div>
+  <div class="bn bb">⚠️ <strong>dMAT is 26 September — week 5.</strong> Hold training steady that week rather than chasing volume. A bad exam costs more than a flat training week, and stress from one bleeds into the other.</div>
+
+  <p class="st">Phase 2 — Build (Wks 5–9 · Sep 21 – Oct 25)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Wk</th><th>Volume</th><th>Long run</th><th>Quality focus</th></tr>
+    <tr><td>5</td><td>28–30 km</td><td>13 km</td><td>Intervals</td></tr>
+    <tr><td>6</td><td>31–33 km</td><td>14 km</td><td>Intervals</td></tr>
+    <tr><td><strong>7</strong></td><td><strong>26 km — DOWN WEEK</strong></td><td>11 km</td><td>Easy</td></tr>
+    <tr><td>8</td><td>34–36 km</td><td>16 km</td><td>Tempo</td></tr>
+    <tr><td>9</td><td>36–38 km</td><td>17 km</td><td>Tempo</td></tr>
+  </table>
+  <div class="nt">Week 7 is a deliberate down week. Don't skip it — recovery weeks are where adaptation consolidates. If Zepp doesn't schedule one, insert it yourself.</div>
+
+  <p class="st">Phase 3 — Peak (Wks 10–13 · Oct 26 – Nov 22)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Wk</th><th>Volume</th><th>Long run</th><th>Quality focus</th></tr>
+    <tr><td>10</td><td>40 km</td><td>18 km</td><td>Race-pace blocks</td></tr>
+    <tr><td>11</td><td>42 km</td><td>19 km</td><td>Race-pace blocks</td></tr>
+    <tr><td><strong>12</strong></td><td><strong>33 km — DOWN WEEK</strong></td><td>14 km</td><td>Easy</td></tr>
+    <tr><td>13</td><td>44 km</td><td>19 km</td><td><strong>HM simulation</strong></td></tr>
+  </table>
+  <div class="tip"><strong>Week 13 is your dress rehearsal.</strong> 16–18 km with the middle 10 km at 5:39/km — in race kit, at race time of day, with your planned fuelling. If you can hold race pace for 10 km inside a long run, 1:59 is on. If you can't, we set an honest target rather than blowing up on race day.</div>
+
+  <p class="st">Phase 4 — Taper (Wks 14–16 · Nov 23 – Dec 13)</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Wk</th><th>Volume</th><th>Long run</th><th>Gym</th></tr>
+    <tr><td>14</td><td>35 km</td><td>16 km</td><td>Normal, <strong>plyo dropped</strong></td></tr>
+    <tr><td>15</td><td>26 km</td><td>12 km</td><td>Reduced, lighter</td></tr>
+    <tr><td>16</td><td>15 km + RACE</td><td>Race day</td><td>Upper only, very light</td></tr>
+  </table>
+  <div class="nt"><strong>Taper feels wrong. Trust it.</strong> You'll feel sluggish and restless and convinced you're losing fitness — everyone does. Volume drops, intensity stays. No lower-body gym and no plyometrics in the final 10 days. Nothing new in the final two weeks: no new shoes, food, or supplements.</div>
+
+  <p class="st">Bodyweight trajectory</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Checkpoint</th><th>Target</th><th>Pace benefit</th></tr>
+    <tr><td>End Sep</td><td>90–91 kg</td><td>~8 s/km</td></tr>
+    <tr><td>End Oct</td><td>88–89 kg</td><td>~14 s/km</td></tr>
+    <tr><td>Race day</td><td>86–87 kg</td><td>~18–20 s/km</td></tr>
+  </table>
+  <div class="bn bgd">Book a BCA for the first week of September and again in early November. The scale alone won't tell you whether you're losing fat or muscle — and losing muscle during a race block would be a genuine problem worth catching early.</div>
+</div>
+
+<!-- ══ ZEPP ══ -->
+<div id="zepp" class="sec">
+  <div class="bn br"><strong>The critical thing to understand:</strong> Zepp Coach designs your running plan as if running is the only thing you do. It has no idea you're also swimming three times, lifting three times, doing plyometrics, and cycling. Its load model is blind to more than half your training.</div>
+
+  <p class="st">Setup</p>
+  <div class="cd" style="padding:0 13px">
+    <div class="tl"><div class="tln">1</div><div><strong>Goal:</strong> Half Marathon, 13 December 2026, target 1:59:00.</div></div>
+    <div class="tl"><div class="tln">2</div><div><strong>Tell it 4 runs/week</strong> — but manually reduce to 3 for the first two weeks. Zepp tends to start at your stated frequency immediately.</div></div>
+    <div class="tl"><div class="tln">3</div><div><strong>Long run = Sunday, quality = Thursday</strong>, so its schedule matches this plan rather than fighting it.</div></div>
+    <div class="tl"><div class="tln">4</div><div><strong>Run the LTHR test</strong> your Active 3 Premium supports and let it set heart-rate zones from that. Age-formula zones will be wrong for you.</div></div>
+    <div class="tl"><div class="tln">5</div><div><strong>Log swims, lifts and rides in Zepp</strong> where you can. Even rough entries improve its readiness and recovery estimates.</div></div>
+  </div>
+
+  <p class="st">When to override it</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Situation</th><th>What to do</th></tr>
+    <tr><td>Hard session scheduled the day after leg day</td><td>Move it or make it easy</td></tr>
+    <tr><td>Volume jumps more than ~10% week to week</td><td>Cap it manually</td></tr>
+    <tr><td>It prescribes 5+ runs a week</td><td>Drop to 4</td></tr>
+    <tr><td>No down week by week 7</td><td>Insert one yourself</td></tr>
+    <tr><td>Readiness score low but it prescribes hard</td><td><strong>Trust the readiness score</strong></td></tr>
+  </table>
+  <div class="tip"><strong>Treat Zepp's plan as a ceiling, not a floor.</strong> It's genuinely good at structuring progressive running load — worth using. But it optimises for a single-sport athlete, and you aren't one. You're the one who can see the whole picture.</div>
+</div>
+
+<!-- ══ FUELLING ══ -->
+<div id="fuel" class="sec">
+  <div class="bn bo"><strong>Your deficit needs to shrink.</strong> 2,400 kcal was right for a lifting-only block. With 40 km of running a week on top, that's too aggressive — it'll cost you muscle, wreck recovery, and slow your paces. Moderate deficit, better timed.</div>
+
+  <p class="st">Updated targets</p>
+  <table style="background:var(--c);border-radius:10px;border:1px solid var(--bd)">
+    <tr><th>Day type</th><th>Calories</th><th>Carbs</th><th>Protein</th></tr>
+    <tr><td>Easy / rest days</td><td>2,500</td><td>~270 g</td><td>165 g</td></tr>
+    <tr><td>Quality + gym days</td><td>2,750</td><td>~330 g</td><td>165 g</td></tr>
+    <tr><td>Long run days</td><td>2,900</td><td>~370 g</td><td>165 g</td></tr>
+  </table>
+  <div class="nt">Weekly average lands around 2,650 — roughly a 300 kcal deficit against your higher training expenditure. Slower fat loss than before (~0.4 kg/week) but that still gets you to 86–87 kg by race day, and it protects the muscle you spent months building. Protein stays high and constant.</div>
+
+  <p class="st">Carb timing (this matters now)</p>
+  <div class="cd" style="padding:0 13px">
+    <div class="tl"><div class="tln">1</div><div><strong>Night before long runs and quality sessions:</strong> eat your bigger carb meal at dinner. Rice, extra roti — this is where Gujarati food works perfectly for you.</div></div>
+    <div class="tl"><div class="tln">2</div><div><strong>Pre-run (30–45 min before):</strong> banana, small bowl of poha, or 2 dates. Something small and fast. Don't run fully fasted on quality days or long runs.</div></div>
+    <div class="tl"><div class="tln">3</div><div><strong>Long runs over 90 minutes:</strong> practise fuelling mid-run — dates, a banana, or a gel. Rehearse it well before race day. Never trial something new on 13 December.</div></div>
+    <div class="tl"><div class="tln">4</div><div><strong>Post-run within 45 min:</strong> carbs plus protein together. Whey shake with a banana works.</div></div>
+    <div class="tl"><div class="tln">5</div><div><strong>Hydration and salt:</strong> you sweat heavily. Take fluid on runs over 10 km, and add a pinch of salt to water afterwards — earlier we cut sodium for appearance, but in a heavy sweating block you need some back.</div></div>
+  </div>
+
+  <p class="st">Supplements — no change</p>
+  <div class="bn bg2">Creatine, whey, B12, D3, magnesium — all stay exactly as they are, all still appropriate for an endurance block. Creatine in particular is often wrongly assumed to be lifting-only; it's fine and useful here. <strong>Still no stimulant fat burners</strong> — and now doubly so, since you'll be running at elevated heart rates in heat with no blood pressure baseline on file. Getting that BP reading is still outstanding.</div>
+</div>
+
+<!-- ══ RULES ══ -->
+<div id="rules" class="sec">
+  <p class="st">Non-negotiables for this block</p>
+  <div class="cd" style="padding:0 13px">
+    <div class="tl"><div class="tln">1</div><div><strong>Thursday quality and Sunday long run are sacred.</strong> Everything else in the week exists to let those two happen well. When something has to give, it's never these two.</div></div>
+    <div class="tl"><div class="tln">2</div><div><strong>Easy runs stay genuinely easy.</strong> 6:45–7:15/km. If you can't hold a conversation, slow down.</div></div>
+    <div class="tl"><div class="tln">3</div><div><strong>Three runs in weeks 1–2, four from week 3.</strong> No plyometrics until week 3 either. Don't skip ahead because you feel good in week 1 — tissue adapts slower than fitness.</div></div>
+    <div class="tl"><div class="tln">4</div><div><strong>One lower-body gym session per week. Only one.</strong> Tuesday. Adding a second is the fastest way to ruin Thursday and Sunday.</div></div>
+    <div class="tl"><div class="tln">5</div><div><strong>Step down from the box, never jump down.</strong> Every rep, no exceptions.</div></div>
+    <div class="tl"><div class="tln">6</div><div><strong>Sleep is now a performance variable, not just a health one.</strong> 7+ hours, target 11pm. You cannot absorb 12 sessions a week on 6 hours. If sleep slips for a week, cut a session rather than pushing through.</div></div>
+    <div class="tl"><div class="tln">7</div><div><strong>Pain that changes your gait = stop running.</strong> Shin, knee, achilles, plantar. Swim and bike while it settles.</div></div>
+    <div class="tl"><div class="tln">8</div><div><strong>Take the down weeks.</strong> Week 7 and week 12. Not optional, not weakness — that's where adaptation consolidates.</div></div>
+    <div class="tl"><div class="tln">9</div><div><strong>Nothing new in the final two weeks.</strong> No new shoes, foods, supplements, or sessions.</div></div>
+    <div class="tl"><div class="tln">10</div><div><strong>Bike stays easy and flat until 14 December.</strong> Technical mountain biking after the race.</div></div>
+  </div>
+
+  <p class="st">Before Monday 24 August</p>
+  <div class="cd" style="padding:0 13px">
+    <div class="tl"><div class="tln">☐</div><div><strong>Check your running shoes.</strong> Replace if over ~500 km or unknown history.</div></div>
+    <div class="tl"><div class="tln">☐</div><div><strong>Set up Zepp Coach</strong> — HM 13 Dec, 1:59 target, Sunday long, Thursday quality. Manually cap at 3 runs for weeks 1–2.</div></div>
+    <div class="tl"><div class="tln">☐</div><div><strong>Run the LTHR test</strong> on the Active 3 Premium.</div></div>
+    <div class="tl"><div class="tln">☐</div><div><strong>Book a BCA</strong> for the first week of September.</div></div>
+    <div class="tl"><div class="tln">☐</div><div><strong>Get your blood pressure measured.</strong> Still outstanding from the failed BCA reading in July — more relevant now you'll be running at elevated heart rate in heat.</div></div>
+  </div>
+
+  <p class="st">Honest expectations</p>
+  <div class="bn bgd"><strong>1:59:00 from your current position is ambitious but real.</strong> You're asking for 35 seconds per kilometre over 7 km further than you've ever run, in 16 weeks, from a low running base. What makes it plausible: you already have a genuine aerobic engine (14 km at 6:14 off almost no training is a good sign), a football background, you're 21, and roughly half the required improvement can come from bodyweight alone.<br><br>What would make it fail: starting at four runs immediately, running easy days too fast, skipping down weeks, or adding plyometrics before your legs are ready. Every one of those is a choice you control.</div>
+  <div class="bn bb"><strong>Checkpoint at week 13.</strong> The dress rehearsal tells us the truth — 10 km at race pace inside a long run. If it goes well, race 1:59. If it doesn't, we set an honest target on the day and you still run a big PB. The only losing move is going out at 5:39/km on race day without evidence you can hold it.</div>
+</div>
+
+<script>
+function sh(id,btn){document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));document.querySelectorAll('.nb').forEach(b=>b.classList.remove('active'));document.getElementById(id).classList.add('active');btn.classList.add('active');window.scrollTo(0,0)}
+function tg(h){const b=h.nextElementSibling,c=h.querySelector('.cv'),o=b.classList.contains('open');b.classList.toggle('open',!o);c.classList.toggle('open',!o)}
+</script>
+</body>
+</html>
