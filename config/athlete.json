@@ -19,7 +19,7 @@
     "resolution": "zepp_training_thresholds is now fetched live every weekly report per REPORT_SPEC.md and CLAUDE.md; no further manual app-reading action needed."
   },
   "hr_max_observed": 200,
-  "weight_kg": 90.8,
+  "weight_kg": 92.8,
   "run_target_total": 60,
   "run_target_deadline": "2026-12-13",
   "runs_completed_on_watch": 33,
@@ -433,7 +433,7 @@
   ],
   "_vo2max_history_source": "Dhaval's own zepp-app-mcp source + a direct query of his Zepp account's workout_history for every outdoor_running record to date (13 runs, 2026-08-08 to 2026-09-27), supplied 2026-09-27. Field origin: summary.VO2_max on each run record (COMMON_FIELDS in workouts.py); zepp_training_thresholds (server.py:338-343) takes the latest running record's value. Update every week: after the weekly run, append the new (date, value, distance_km, track_id) row rather than only overwriting the top-level vo2max/vo2max_updated fields -- the top-level fields are the current snapshot, this array is the full trajectory.",
   "threshold_pace_sec_per_km": 393,
-  "weight_updated": "2026-11-03",
+  "weight_updated": "2026-12-15",
   "weight_history": [
     {
       "kg": 87,
@@ -449,6 +449,16 @@
       "kg": 95,
       "date": "2026-09-05",
       "source": "self-reported"
+    },
+    {
+      "kg": 90.8,
+      "date": "2026-11-03",
+      "source": "zepp_body_composition"
+    },
+    {
+      "kg": 92.8,
+      "date": "2026-12-15",
+      "source": "zepp_body_composition (48h post-HM)"
     }
   ],
   "height_cm": 183,
@@ -470,5 +480,5 @@
     "evening_snack": "murmura and namkeen",
     "flexibility": "wants the plan adjusted to him, not him to the plan; 'can adjust a little'"
   },
-  "weight_source": "zepp_body_composition live fetch (2026-11-03T07:42:57Z): 90.8 kg (down from 95.0 kg on 2026-09-05). BMI 27.1 at 183cm."
+  "weight_source": "zepp_body_composition live fetch (2026-12-15T04:12:59Z): 92.8 kg (48h post-HM inflammation/glycogen + 6-wk travel; prior 90.8 kg on 2026-11-03). BMI 27.7 at 183cm."
 }

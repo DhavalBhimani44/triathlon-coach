@@ -162,14 +162,14 @@ def main() -> None:
     )
 
     dataset = {
-        "syncedAsOf": athlete.get("runs_completed_asof", "2026-12-13"),
+        "syncedAsOf": "2026-12-15",
         "athlete": {
             "name": "Dhaval",
             "age": 22,
             "heightCm": athlete.get("height_cm", 183),
-            "weightKgLastSynced": athlete.get("weight_kg", 90.8),
-            "weightDate": athlete.get("weight_updated", "2026-11-03"),
-            "targetWeightKg": 82.5,
+            "weightKgLastSynced": athlete.get("weight_kg", 92.8),
+            "weightDate": athlete.get("weight_updated", "2026-12-15"),
+            "targetWeightKg": 85.0,
             "runsOnWatch": athlete.get("runs_completed_on_watch", 33),
             "longestRunKm": athlete.get("longest_run_km", 21.3),
             "vo2max": athlete.get("vo2max", 58),
@@ -181,11 +181,11 @@ def main() -> None:
             "maxHrObserved": athlete.get("hr_max_observed", 200),
             "proteinFloorG": athlete.get("protein_floor_g", 150),
             "latestSleep": {
-                "date": "2026-12-13",
-                "durationLabel": "4h 47m",
-                "window": "21:07 -> 01:54",
-                "score": 57,
-                "rhrBpm": 57,
+                "date": "2026-12-15",
+                "durationLabel": "6h 37m",
+                "window": "00:07 -> 07:09",
+                "score": 71,
+                "rhrBpm": 58,
             },
         },
         "vo2maxHistory": vo2_hist,
@@ -426,7 +426,7 @@ def main() -> None:
             {"name": "Calves / Hams Post-HM", "status": "Active Monitor", "pill": "warn", "detail": "Km 15 left calf & Km 19 bilateral cramps (13 Dec). Must pass stairs + 10x SL calf raises pain-free before running."},
             {"name": "Left ATFL Ankle", "status": "100% Pain-Free", "pill": "pos", "detail": "Held clean through Pune HM 21.30 km; keep cadence 155+ spm & 2x/wk SL balance."},
             {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "5m prep mandatory before every Mon/Fri lift; W52-53 neutral grips only; swimming opens Jan."},
-            {"name": "Resting HR Gate", "status": "57 bpm (<60)", "pill": "pos", "detail": "Threshold: >=60 bpm on 2 consecutive mornings = hold mileage / rest (Dec norm 52-57 bpm)."},
+            {"name": "Resting HR Gate", "status": "58 bpm (<60)", "pill": "pos", "detail": "Rebounded 61 (14 Dec) -> 58 bpm (15 Dec). Threshold: >=60 bpm on 2 consecutive mornings = hold mileage / rest."},
         ],
         "milestones": [
             {"phase": "W51 (14-20 Dec)", "location": "Pune -> Rajkot", "target": "Clear 845 load · Fasted weigh-in Tue 15 Dec · 0-8 km gated"},

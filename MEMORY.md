@@ -3,15 +3,15 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-13 (Sun 13 Dec PM: **PUNE HALF MARATHON FINISHED (`Track 1797116796`)!** Official chip `2:13:59` · Watch `21.30 km` in `2:14:05` (`21,098 m` HM PB **`2:12:38`** · `10K` PB **`57:50`** · `avg HR 186 / max 197 bpm` · `90.5%` in Zone 6 · `Load 845` · `VO2max 58`). Left calf cramped at `Km 15` (`1:30:12`), bilateral calves + hamstrings cramped at `Km 19` (`1:57:32`), refused to quit and dragged to finish. Transitioning to **Post-HM Recovery (`W51`) + Run-Forward Hybrid Plan** (`plans/HYBRID_RECOMP_PLAN.md` §7: `40 km/wk` ramp `W52–W57` gated by tripwires).)
+**Last updated:** 2026-12-15 (Tue 15 Dec Night: Synced Rajkot fasted weight **`92.8 kg`** [`BMI 27.7`, `09:43 AM`, `48h` post-HM edema/travel vs `90.8 kg` `03 Nov`]; RHR normalized **`61` Mon -> `58 bpm` Tue**; logged **W51 Gym 1 Upper** [`Track 1797342452`: `59:26`, `avg HR 96 / max 152`]; athlete reports *"almost perfect apart from a lil calf soreness"*)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
 > LTHR **180** (live `zepp_training_thresholds` `2026-12-09` `6:33/km`; `2026-12-13` race `foot` provisionally showed `190 bpm / 6:00/km`, awaiting thresholds endpoint confirmation; VO2max **58**, held).
-> Weight **90.8 kg** (latest Zepp reading `2026-11-03`; BMI 27.1; **re-weigh fasted `Tue 15 Dec` in Rajkot**) · HRmax observed **200** · Zones (live watch): recovery 117–144 · aerobic 145–165 · threshold 166–177 · max 178+.
+> Weight **92.8 kg** (live fetch `2026-12-15T04:12:59Z`; `BMI 27.7`; includes 48h post-HM water/inflammation vs `90.8 kg` `03 Nov` -> Path A `-7–8 kg` target **`~85.0 kg`**) · HRmax observed **200** · Zones (live watch): recovery 117–144 · aerobic 145–165 · threshold 166–177 · max 178+.
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
 > **Runs on watch: 33.**
 > Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796); **ALL-TIME LIFETIME RECORD**.
-> **Current Health Status (13 Dec PM — Immediate Post-HM):** Finished `21.30 km` (`Load 845`, `max 197 bpm`) after sleeping `4h 47m` (`21:07 → 01:54`). Left calf cramped `Km 15`, bilateral calves/hams `Km 19`. Left ATFL ankle held clean; systemic fatigue + muscle soreness expected through `Thu 17 Dec`. Strict **W51 post-race recovery gate** active (`0–8 km` only after stairs + `10×` SL calf-raise pain-free test).
+> **Current Health Status (15 Dec Night — `W51` Day 2):** Recovering ahead of schedule (`RHR 61 -> 58 bpm`). Completed W51 Gym 1 Upper cleanly (`59:26`); only mild residual calf soreness remains from `Km 15/19` HM cramps. Left ATFL & right shoulder clean; keep `Wed–Fri` impact-free (`Z1–Z2` spin + `Fri` upper) before `Sat` stairs + `10×` SL calf-raise gate.
 
 ---
 
