@@ -3,7 +3,7 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-17 (Thu 17 Dec Night: **`VO2max` HIT NEW ALL-TIME WATCH HIGH `59`!!** [`2026-12-16` Run #34 `Track 1797425992`: **5.50 km in 42:04**, `7:34/km`, `avg HR 154/169`, `Load 50`, `LTHR 189 bpm` / `6:25/km`]; **Thu `17 Dec` ALL-TIME LONGEST RIDE** [`Track 1797510407`: **31.07 km** in `1:34:18` elapsed / `1:22:41` moving = **`22.6 km/h`**, `avg HR 137/166`, **`92.1%` Z1–2**, **`Load 72`**]; RHR `53` Wed -> `55 bpm` Thu)
+**Last updated:** 2026-12-17 (Thu 17 Dec Night: **`VO2max` HIT NEW ALL-TIME WATCH HIGH `59`!!** [`2026-12-16` Run #34 `Track 1797425992`: **5.50 km in 42:04**, `7:34/km`, `avg HR 154/169`, `Load 50`, `LTHR 189 bpm` / `6:25/km`]; **Thu `17 Dec` ALL-TIME LONGEST RIDE** [`Track 1797510407`: **31.07 km** in `1:23:01` moving (`11:17` German-notes xerox pit stop → `1:34:18` elapsed) = **`22.5 km/h`**, `20 km` PR `51:31`, `avg HR 137/166`, **`92.1%` Z1–2**, **`Load 72`**]; RHR `53` Wed -> `55 bpm` Thu)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
 > LTHR **189** (live `zepp_training_thresholds` `2026-12-16`, `6:25/km`; VO2max **59**, NEW ALL-TIME WATCH HIGH updated `2026-12-16`).
