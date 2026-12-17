@@ -3,15 +3,15 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-15 (Tue 15 Dec Night: Synced Rajkot fasted weight **`92.8 kg`** [`BMI 27.7`, `09:43 AM`, `48h` post-HM edema/travel vs `90.8 kg` `03 Nov`]; RHR normalized **`61` Mon -> `58 bpm` Tue**; logged **W51 Gym 1 Upper** [`Track 1797342452`: `59:26`, `avg HR 96 / max 152`]; athlete reports *"almost perfect apart from a lil calf soreness"*)
+**Last updated:** 2026-12-17 (Thu 17 Dec Night: **`VO2max` HIT NEW ALL-TIME WATCH HIGH `59`!!** [`2026-12-16` Run #34 `Track 1797425992`: **5.50 km in 42:04**, `7:34/km`, `avg HR 154/169`, `Load 50`, `LTHR 189 bpm` / `6:25/km`]; **Thu `17 Dec` ALL-TIME LONGEST RIDE** [`Track 1797510407`: **31.07 km** in `1:34:18` elapsed / `1:22:41` moving = **`22.6 km/h`**, `avg HR 137/166`, **`92.1%` Z1–2**, **`Load 72`**]; RHR `53` Wed -> `55 bpm` Thu)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
-> LTHR **180** (live `zepp_training_thresholds` `2026-12-09` `6:33/km`; `2026-12-13` race `foot` provisionally showed `190 bpm / 6:00/km`, awaiting thresholds endpoint confirmation; VO2max **58**, held).
-> Weight **92.8 kg** (live fetch `2026-12-15T04:12:59Z`; `BMI 27.7`; includes 48h post-HM water/inflammation vs `90.8 kg` `03 Nov` -> Path A `-7–8 kg` target **`~85.0 kg`**) · HRmax observed **200** · Zones (live watch): recovery 117–144 · aerobic 145–165 · threshold 166–177 · max 178+.
+> LTHR **189** (live `zepp_training_thresholds` `2026-12-16`, `6:25/km`; VO2max **59**, NEW ALL-TIME WATCH HIGH updated `2026-12-16`).
+> Weight **92.8 kg** (live fetch `2026-12-15T04:12:59Z`; `BMI 27.7`; includes 48h post-HM water/inflammation vs `90.8 kg` `03 Nov` -> Path A `-7–8 kg` target **`~85.0 kg`**) · HRmax observed **200** · Zones (live watch `16 Dec`): recovery 123–153 · aerobic 153–167 · threshold 167–176 · max 188+.
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
-> **Runs on watch: 33.**
-> Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796); **ALL-TIME LIFETIME RECORD**.
-> **Current Health Status (15 Dec Night — `W51` Day 2):** Recovering ahead of schedule (`RHR 61 -> 58 bpm`). Completed W51 Gym 1 Upper cleanly (`59:26`); only mild residual calf soreness remains from `Km 15/19` HM cramps. Left ATFL & right shoulder clean; keep `Wed–Fri` impact-free (`Z1–Z2` spin + `Fri` upper) before `Sat` stairs + `10×` SL calf-raise gate.
+> **Runs on watch: 34.**
+> Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796) · **Longest bike ride to date: 31.07 km** (17 Dec 2026, track 1797510407).
+> **Current Health Status (17 Dec Night — `W51` Day 4):** Calves & cardiovascular system rebounded super fast (`RHR 61 -> 58 -> 53 -> 55 bpm`; `8h 10m` sleep `score 83`, though bedtime drifted late `02:09 -> 10:25 AM`). Hold zero running Friday (`Gym 2` upper only), take 1 true rest day Sat/Sun, and pull lights-out back before `23:45` ahead of **`W52` (`21 Dec`)** kickoff.
 
 ---
 

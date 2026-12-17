@@ -498,7 +498,7 @@
         <div class="kpi-cell">
           <span class="kpi-label">Live LTHR / Pace</span>
           <span class="kpi-value num">${a.lthrLiveBpm} <span class="kpi-unit">bpm</span></span>
-          <span class="kpi-sub">${esc(a.lthrLivePace)} (HM prov. ${a.hmProvisionalLthrBpm})</span>
+          <span class="kpi-sub">${esc(a.lthrLivePace)} · Synced ${esc(a.lthrUpdated)}</span>
         </div>
         <div class="kpi-cell">
           <span class="kpi-label">Weight -> Target</span>
