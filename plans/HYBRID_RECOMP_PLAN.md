@@ -59,7 +59,7 @@
 | Day | AM Session | PM Session | Weekly Hrs | Focus & Rules |
 |---|---|---|---|---|
 | **Mon *(Double)*** | **Swim #1 (`40–45m`)** *(Dec: `40m` Z2 bike/row)* | **Gym 1 (`55m`):** Upper Push/Pull + **Biceps** + Weighted Abs | `~1h 35m` | 5m shoulder prep; chest/back compounds, 4–5 sets biceps, cable crunches |
-| **Tue *(Single)*** | **Quality Run #1 (`45–50m`)** + `10m` ATFL balance | *Off Gym* | `~50m` | Cadence lock (`162–166 spm`) + cruise intervals/tempo (`W54+`); carbs timed pre/post |
+| **Tue *(Single)*** | **Quality Run #1 (`45–50m`)** + `10m` ATFL balance | *Off Gym* | `~50m` | `§6` Speed Engine (`W53` strides → alt `6×2m @ ~5:00` / `4–5×1k @ ~5:30` / `3×2k`); carbs pre/post |
 | **Wed *(Double)*** | **Easy Run #2 (`35–40m`, `5–6 km`, `<155 bpm`)** | **Gym 2 (`55m`):** **Lower Cramp Armor** + Core | `~1h 35m` | Eccentric RDL/leg curl, straight + bent-knee calves, split squat/leg press, tibialis, Pallof (`2–3 RIR`) |
 | **Thu *(REST)*** | **OFF** | **OFF** *(10k steps walk + foam roll only)* | `0m` | **Cortisol & facial-bloat reset**; keeps Friday lifts explosive |
 | **Fri *(Double)*** | **Swim #2 (`45m`)** *(Dec: `45m` Z2 `Montra`/bike)* | **Gym 3 (`55m`):** Back Width, Delts, **Biceps #2** & Hanging Leg Raises | `~1h 40m` | V-taper + stretch incline curls + hammer curls (`12–14` dir. bicep sets/wk w/ Mon) + abs |
@@ -114,3 +114,22 @@
 | **5** | **`45°` Incline Dumbbell Curls *(Deep Stretch)*** | **4 × 8–12** | 75s | Maximum long-head bicep hypertrophy (`1–2 RIR`) |
 | **6** | **Cross-Body *or* Rope Hammer Curls** | **4 × 10–12** | 60s | Brachialis + forearm thickness (`1–2 RIR`; **12 total bicep sets/wk**) |
 | **7** | **Hanging / Captain's Chair Leg Raises** | **3 × 10–15** | 60s | Curl pelvis upward slowly, zero swinging (`9–12` heavy ab sets/wk total) |
+
+---
+
+## 6 · Q1 Speed & Durability Running Progression (`W52–W63` · `21 Dec → Mid-Mar 2027`)
+
+> **Why this structure:** Watch cardio (`VO2max 59`, `LTHR 189`) already outpaces tissue durability (`12.1 km/wk` HM avg, `6:25/km` live LT pace, `Km 15/19` cramps, `92.8 kg`). While cutting `~0.6–0.7 kg/wk` on Path A (`-15–20 s/km` speed dividend as weight drops toward `~83–85 kg`), run **strictly 1 Tuesday quality workout + Saturday strides + progressive Sunday finishes** (`0` double-speed weeks in a calorie deficit), protected by `Wed PM` Lower Cramp Armor.
+
+| Phase | Weeks & Dates | Run Km | **Tue Quality Session** *(1×/wk Hard Cap)* | **Wed / Sat Easy** & **Sun Long Anchor** | Primary Speed Goal |
+|---|---|---:|---|---|---|
+| **0 · Cold Clear** | **`W52`** (`21–27 Dec`) | `20 km` | **`4.5 km` Easy `<148 bpm`** *(zero hard work until cold clears & RHR `<57`)* | **Wed:** `5k` · **Sat:** `3.5k` easy · **Sun:** `60m` Bike + `7k` Easy | Clear nasal URI + open `Wed Gym 2` (`2` starter sets) |
+| **1 · Turnover** | **`W53–W54`** (`28 Dec–10 Jan`) | `22 → 25 km` | `5–6 km` easy + **`6 × 20s` crisp strides (`~4:30–4:45/km`, `60s` walk rec)** | **Wed:** `5–6k` · **Sat:** `4k` easy + strides · **Sun:** `9–11k` Z2 (`<156 bpm`) | Neuromuscular leg speed & `165+ spm` cadence with `0` lactic strain |
+| **2 · Threshold + 10K Gears** | **`W55–W56`** (`11–24 Jan`) | `27 → 29 km` | **Alternating Weeks:**<br>• **W55 (`10K` VO2):** `12m` WU + **`6 × 2m @ 4:55–5:05/km`** (`2m` jog) + CD<br>• **W56 (`HM` Cruise):** `15m` WU + **`4–5 × 1 km @ 5:25–5:35/km`** (`90s` rec) + CD | **Wed:** `6k` easy (`<154`) · **Sat:** `4.5k` easy + strides · **Sun:** `12–13 km` Z2 w/ **final `2 km @ 5:50–6:05/km`** *(gel + Electral)* | Push LT pace `<5:45/km` & cure `Km 9+` race fade |
+| **3 · Deload** | **`W57`** (`25–31 Jan`) | `~21 km` | **Easy + `4×15s` strides ONLY** *(3:1 deload + `PATTERNS.md` rescan)* | **Sat:** `3.5k` easy · **Sun:** `60–75 km` `Montra` Z2 ride (`0` run impact) | Full tissue & tendon consolidation before faster Feb block |
+| **4 · Speed Extension** | **`W58–W60`** (`1–21 Feb`) | `26 → 30 km` | **Alternating Weeks:**<br>• **Cruise Tempo:** **`3 × 2 km @ 5:20–5:30/km`** or **`20–25m` @ `5:25/km`**<br>• **Sub-50 `10K` Repeats:** **`5 × 1 km @ 4:50–5:00/km`** (`90s` rec) | **Wed:** `6k` easy · **Sat:** `4–5k` easy + strides · **Sun:** `13–14 km` Z2 w/ **final `3 km @ 5:40–5:55/km`** | Lock aerobic durability at `Sub-2 HM` & `Sub-50 10K` speeds |
+| **5 · Deload + Benchmark** | **`W61–W63`** (`22 Feb–Mid Mar`) | `22 → 28 km` | **`W61` Deload (`21 km`)** → `W62–W63` (`28–30 km`) + **5K Time Trial (`23:30–24:15`, `~4:45/km`)** | Easy Sat (`4k`) + Long Sun (`12–14 km` or `Montra` brick) | Validate **`Sub-50 10K`** readiness @ `~85–86 kg` ahead of Germany |
+
+- **Non-Negotiable Execution Rules:**
+  1. **Easy Days Stay Strictly Easy (`Wed`, `Sat`):** Cap HR `<152–154 bpm`; grey-zone hero runs on Wednesday/Saturday kill Tuesday speed and sabotage Wednesday evening calf armor.
+  2. **Abort / Downgrade Trigger:** If Wed Gym 2 leg DOMS lingers to Friday OR RHR hits `≥60 bpm` ×2 days, drop Tuesday to `6×20s` strides or straight easy (`never` force track splits on cramped/tired calves).

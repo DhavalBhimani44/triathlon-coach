@@ -686,8 +686,8 @@ window.COACH_DATA = {
             {
               "type": "Run",
               "dur": "45-50 min",
-              "zone": "Quality",
-              "detail": "Cadence lock 162-166 spm + cruise/tempo (W54+). Extra carbs around this session."
+              "zone": "Speed",
+              "detail": "W53 strides (6x20s) -> W55+ alt 6x2m @ 5:00/km (10K) & 4-5x1k / 3x2k @ 5:20-5:35/km (LT). Carbs pre/post."
             },
             {
               "type": "Prehab",
@@ -787,8 +787,8 @@ window.COACH_DATA = {
             {
               "type": "Run",
               "dur": "45-100 min",
-              "zone": "Z2 Fueled",
-              "detail": "10-14 km Long Run (standalone or off-bike brick). Practice 1 gel + Electral every >=70m session."
+              "zone": "Z2 + Finish",
+              "detail": "10-14 km Long Run (last 2-3 km @ 5:40-6:05/km steady W55+). Practice 1 gel + Electral >=70m."
             }
           ]
         }
@@ -1105,7 +1105,7 @@ window.COACH_DATA = {
     {
       "phase": "W52-Q1 (21 Dec-Mar)",
       "location": "Rajkot",
-      "target": "Illness-guarded W52 (20k) -> Path A -5-6 kg cut \u00b7 22->30 km/wk \u00b7 Jan Swim 2x/wk"
+      "target": "W52 cold guard -> W53-63 Speed Ladder (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg + Jan Swim"
     },
     {
       "phase": "Q2 (Apr-Jun 2027)",

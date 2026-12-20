@@ -257,7 +257,7 @@ def main() -> None:
                         "status": "~50 min",
                         "kind": "run",
                         "sessions": [
-                            {"type": "Run", "dur": "45-50 min", "zone": "Quality", "detail": "Cadence lock 162-166 spm + cruise/tempo (W54+). Extra carbs around this session."},
+                            {"type": "Run", "dur": "45-50 min", "zone": "Speed", "detail": "W53 strides (6x20s) -> W55+ alt 6x2m @ 5:00/km (10K) & 4-5x1k / 3x2k @ 5:20-5:35/km (LT). Carbs pre/post."},
                             {"type": "Prehab", "dur": "10 min", "zone": "Ankle", "detail": "Single-leg balance + banded ankle inversion/eversion."},
                         ],
                     },
@@ -313,7 +313,7 @@ def main() -> None:
                         "kind": "double",
                         "sessions": [
                             {"type": "Bike", "dur": "60-150 min", "zone": "Z2 (<145 bpm)", "detail": "Long Montra Z2 ride (45-75m pre-run brick OR 60-75 km standalone cycling week)."},
-                            {"type": "Run", "dur": "45-100 min", "zone": "Z2 Fueled", "detail": "10-14 km Long Run (standalone or off-bike brick). Practice 1 gel + Electral every >=70m session."},
+                            {"type": "Run", "dur": "45-100 min", "zone": "Z2 + Finish", "detail": "10-14 km Long Run (last 2-3 km @ 5:40-6:05/km steady W55+). Practice 1 gel + Electral >=70m."},
                         ],
                     },
                 ],
@@ -400,7 +400,7 @@ def main() -> None:
             {"name": "Resting HR Gate", "status": "57 bpm (Cooling)", "pill": "warn", "detail": "Spiked 60/60 on 18-19 Dec during nasal cold -> cooled to 57 on 20 Dec (10h 11m sleep). Wait for <57 before tempo/Sun long."},
         ],
         "milestones": [
-            {"phase": "W52-Q1 (21 Dec-Mar)", "location": "Rajkot", "target": "Illness-guarded W52 (20k) -> Path A -5-6 kg cut · 22->30 km/wk · Jan Swim 2x/wk"},
+            {"phase": "W52-Q1 (21 Dec-Mar)", "location": "Rajkot", "target": "W52 cold guard -> W53-63 Speed Ladder (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg + Jan Swim"},
             {"phase": "Q2 (Apr-Jun 2027)", "location": "Germany", "target": "Reach ~82-83 kg · Road/Tri Bike (100 km ride, 28-30 km/h) · 30->40 km/wk · Sub-2:00 HM"},
             {"phase": "Q3 (Jul-Sep 2027)", "location": "Germany", "target": "Sub-50:00 10K · Olympic Distance Tri (1.5k / 40k / 10k) · 70-90 km steady bike"},
             {"phase": "Q4 (Oct-Dec 2027)", "location": "Germany", "target": "90 km Bike <3:00 (>=30 km/h / ~240-260W) · Optional Sub-4:00 FM only if green @ maintenance"},
