@@ -817,118 +817,6 @@ window.COACH_DATA = {
       }
     ],
     "cards": {
-      "w51Upper1": {
-        "id": "w51Upper1",
-        "label": "W51 Tue \u00b7 Upper Light",
-        "subtitle": "45 min \u00b7 RPE 6-7 \u00b7 Zero legs \u00b7 3+ RIR",
-        "requireShoulderPrep": true,
-        "exercises": [
-          {
-            "id": "w51u1",
-            "name": "Chest-Supported Machine Row",
-            "sets": 3,
-            "reps": "10",
-            "restSec": 90,
-            "note": "Zero lower-back load"
-          },
-          {
-            "id": "w51u2",
-            "name": "30d Neutral Incline DB Press",
-            "sets": 3,
-            "reps": "10",
-            "restSec": 90,
-            "note": "Stop 3 reps before failure"
-          },
-          {
-            "id": "w51u3",
-            "name": "DB Lateral Raises",
-            "sets": 3,
-            "reps": "12",
-            "restSec": 60,
-            "note": "2s controlled lower"
-          },
-          {
-            "id": "w51u4",
-            "name": "DB / Cable Bicep Curls",
-            "sets": 2,
-            "reps": "12",
-            "restSec": 60,
-            "note": "Strict elbows"
-          },
-          {
-            "id": "w51u5",
-            "name": "Rope Hammer Curls",
-            "sets": 2,
-            "reps": "12",
-            "restSec": 60,
-            "note": "Forearm and brachialis pump"
-          },
-          {
-            "id": "w51u6",
-            "name": "Kneeling Rope Cable Crunches",
-            "sets": 3,
-            "reps": "12",
-            "restSec": 60,
-            "note": "Flex ribcage down"
-          }
-        ]
-      },
-      "w51Upper2": {
-        "id": "w51Upper2",
-        "label": "W51 Fri \u00b7 Back/Arms",
-        "subtitle": "45 min \u00b7 RPE 6-7 \u00b7 Zero legs \u00b7 2-3 RIR",
-        "requireShoulderPrep": true,
-        "exercises": [
-          {
-            "id": "w51b1",
-            "name": "Neutral-Grip Lat Pulldown",
-            "sets": 3,
-            "reps": "10",
-            "restSec": 90,
-            "note": "Chest proud, zero shoulder pinch"
-          },
-          {
-            "id": "w51b2",
-            "name": "Seated Cable Row",
-            "sets": 3,
-            "reps": "10",
-            "restSec": 75,
-            "note": "Squeeze mid-back"
-          },
-          {
-            "id": "w51b3",
-            "name": "Rope Face Pulls",
-            "sets": 3,
-            "reps": "15",
-            "restSec": 60,
-            "note": "Pull to forehead and rotate"
-          },
-          {
-            "id": "w51b4",
-            "name": "45d Incline DB Curls",
-            "sets": 3,
-            "reps": "12",
-            "restSec": 60,
-            "note": "Full stretch at bottom"
-          },
-          {
-            "id": "w51b5",
-            "name": "Rope Hammer Curls",
-            "sets": 3,
-            "reps": "12",
-            "restSec": 60,
-            "note": "Smooth squeeze"
-          },
-          {
-            "id": "w51b6",
-            "name": "Hanging / Chair Leg Raises",
-            "sets": 3,
-            "reps": "10",
-            "restSec": 60,
-            "note": "Curl pelvis, zero swing"
-          }
-        ]
-      },
       "gym1": {
         "id": "gym1",
         "label": "Gym 1 (Mon) \u00b7 Upper",
@@ -1127,22 +1015,13 @@ window.COACH_DATA = {
     "creatineExcluded": true,
     "dayProfiles": [
       {
-        "id": "w51",
-        "label": "W51 Recovery",
-        "kcal": "2,200-2,350",
-        "proteinFloor": 155,
-        "carbs": "240-260g",
-        "fat": "60-70g",
-        "note": "Recovery week (14-20 Dec): heal 845 HM load, zero crash dieting."
-      },
-      {
         "id": "double",
         "label": "Double / Gym",
         "kcal": "2,050-2,200",
         "proteinFloor": 155,
         "carbs": "200-230g",
         "fat": "55-65g",
-        "note": "Mon, Wed, Fri, Sat: Path A cut active starting 21 Dec (~0.6-0.7 kg/wk)."
+        "note": "Mon, Wed, Fri, Sat: Path A cut active (~0.6-0.7 kg/wk)."
       },
       {
         "id": "fuel",
@@ -1213,7 +1092,7 @@ window.COACH_DATA = {
       "name": "Right Shoulder",
       "status": "95% \u00b7 Controlled",
       "pill": "warn",
-      "detail": "W51 Gym 1+2 clean; mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."
+      "detail": "Upper lifts clean; mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."
     },
     {
       "name": "Resting HR Gate",
@@ -1223,11 +1102,6 @@ window.COACH_DATA = {
     }
   ],
   "milestones": [
-    {
-      "phase": "W51 (14-20 Dec) DONE",
-      "location": "Pune -> Rajkot",
-      "target": "61.8/100 \u00b7 Load -83.6% (151) \u00b7 VO2max 59 PR \u00b7 31.07k Bike PR \u00b7 ATFL Closed"
-    },
     {
       "phase": "W52-Q1 (21 Dec-Mar)",
       "location": "Rajkot",

@@ -4,14 +4,12 @@
   const currentDay = weekdayMap[new Date().getDay()] || "Mon";
   const defaultWeekId = D.weeks.active ? "active" : "q1Template";
 
-  const isRecovery = Boolean(D.weeks.active && D.weeks.active.isRecoveryWeek);
-
   const view = {
     tab: "today",
     weekId: defaultWeekId,
     day: currentDay,
-    gymCardId: isRecovery ? "w51Upper1" : "gym1",
-    fuelProfileId: isRecovery ? "w51" : "double"
+    gymCardId: "gym1",
+    fuelProfileId: "double"
   };
 
   function esc(str) {
@@ -84,14 +82,6 @@
       )
       .join("");
 
-    const gateBanner = week.isRecoveryWeek
-      ? `
-      <section class="notice-card" aria-label="W51 recovery gate">
-        <p class="notice-title">W51 Run Re-Entry Gate (Pre-Sat/Sun)</p>
-        <p class="notice-body">Zero running Mon-Fri. Jog 3.5-4.0 km on Sat/Sun strictly after walking down stairs 0/10 pain-free AND passing 10x single-leg calf raises per side.</p>
-      </section>`
-      : "";
-
     const gymJump = dayObj.gymCard
       ? `<div style="margin-top:12px;"><button class="btn-primary" type="button" data-action="open-gym-card" data-card="${esc(
           dayObj.gymCard
@@ -123,8 +113,6 @@
         ${gymJump}
       </section>
 
-      ${gateBanner}
-
       <section class="kpi-strip" aria-label="Weekly targets and readiness">
         <div class="kpi-cell">
           <span class="kpi-label">Run Target</span>
@@ -150,7 +138,7 @@
 
   function renderGym() {
     const cards = D.gymCards.cards;
-    const card = cards[view.gymCardId] || cards.w51Upper1;
+    const card = cards[view.gymCardId] || cards.gym1 || Object.values(cards)[0];
     const totalSets = card.exercises.reduce((sum, ex) => sum + ex.sets, 0);
 
     const cardChips = Object.values(cards)

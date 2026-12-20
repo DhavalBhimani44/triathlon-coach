@@ -42,10 +42,7 @@ def build_active_week_from_plan(plan_filename: str, plan: dict) -> dict:
         d = item.get("day", "Mon")
         sessions_by_day.setdefault(d, []).append(item)
 
-    gym_map_w51 = {"Tue": "w51Upper1", "Fri": "w51Upper2"}
-    gym_map_default = {"Mon": "gym1", "Wed": "gym2", "Fri": "gym3"}
-    is_w51 = "W51" in plan.get("week", "")
-    gym_map = gym_map_w51 if is_w51 else gym_map_default
+    gym_map = {"Mon": "gym1", "Wed": "gym2", "Fri": "gym3"}
 
     days_out = []
     for d in day_order:
@@ -76,13 +73,13 @@ def build_active_week_from_plan(plan_filename: str, plan: dict) -> dict:
             status = "Rest"
         elif "run" in disciplines and len(items) == 1:
             kind = "run"
-            status = "Gated" if is_w51 else "Run"
+            status = "Run"
         elif len(items) >= 2:
             kind = "double"
             status = "Double"
         elif "strength" in disciplines:
             kind = "gym"
-            status = "Upper Only" if is_w51 else "Gym"
+            status = "Gym"
         else:
             kind = "bike"
             status = "Z2 Flush"
@@ -122,9 +119,9 @@ def build_active_week_from_plan(plan_filename: str, plan: dict) -> dict:
         "weekCode": plan.get("week", "Active"),
         "label": f"{plan.get('week', 'Active').split('_')[0]} · Active Plan",
         "headline": plan.get("phase", "Active weekly block"),
-        "isRecoveryWeek": is_w51,
+        "isRecoveryWeek": False,
         "targets": {
-            "runKm": f"0-{wt.get('run_km', 0)} km" if is_w51 else f"{wt.get('run_km', 0)} km",
+            "runKm": f"{wt.get('run_km', 0)} km",
             "bikeMin": f"{wt.get('bike_min', 0)} min",
             "swim": f"{wt.get('swim_sessions', 0)} (Jan)" if wt.get("swim_sessions", 0) == 0 else f"{wt.get('swim_sessions')} sess",
             "gym": f"{wt.get('strength_sessions', 0)}x lifts",
@@ -327,34 +324,6 @@ def main() -> None:
                 {"id": "sp3", "name": "Scapular Wall Slides", "spec": "2 x 10 reps", "cue": "Ribs down, smooth slide overhead"},
             ],
             "cards": {
-                "w51Upper1": {
-                    "id": "w51Upper1",
-                    "label": "W51 Tue · Upper Light",
-                    "subtitle": "45 min · RPE 6-7 · Zero legs · 3+ RIR",
-                    "requireShoulderPrep": True,
-                    "exercises": [
-                        {"id": "w51u1", "name": "Chest-Supported Machine Row", "sets": 3, "reps": "10", "restSec": 90, "note": "Zero lower-back load"},
-                        {"id": "w51u2", "name": "30d Neutral Incline DB Press", "sets": 3, "reps": "10", "restSec": 90, "note": "Stop 3 reps before failure"},
-                        {"id": "w51u3", "name": "DB Lateral Raises", "sets": 3, "reps": "12", "restSec": 60, "note": "2s controlled lower"},
-                        {"id": "w51u4", "name": "DB / Cable Bicep Curls", "sets": 2, "reps": "12", "restSec": 60, "note": "Strict elbows"},
-                        {"id": "w51u5", "name": "Rope Hammer Curls", "sets": 2, "reps": "12", "restSec": 60, "note": "Forearm and brachialis pump"},
-                        {"id": "w51u6", "name": "Kneeling Rope Cable Crunches", "sets": 3, "reps": "12", "restSec": 60, "note": "Flex ribcage down"},
-                    ],
-                },
-                "w51Upper2": {
-                    "id": "w51Upper2",
-                    "label": "W51 Fri · Back/Arms",
-                    "subtitle": "45 min · RPE 6-7 · Zero legs · 2-3 RIR",
-                    "requireShoulderPrep": True,
-                    "exercises": [
-                        {"id": "w51b1", "name": "Neutral-Grip Lat Pulldown", "sets": 3, "reps": "10", "restSec": 90, "note": "Chest proud, zero shoulder pinch"},
-                        {"id": "w51b2", "name": "Seated Cable Row", "sets": 3, "reps": "10", "restSec": 75, "note": "Squeeze mid-back"},
-                        {"id": "w51b3", "name": "Rope Face Pulls", "sets": 3, "reps": "15", "restSec": 60, "note": "Pull to forehead and rotate"},
-                        {"id": "w51b4", "name": "45d Incline DB Curls", "sets": 3, "reps": "12", "restSec": 60, "note": "Full stretch at bottom"},
-                        {"id": "w51b5", "name": "Rope Hammer Curls", "sets": 3, "reps": "12", "restSec": 60, "note": "Smooth squeeze"},
-                        {"id": "w51b6", "name": "Hanging / Chair Leg Raises", "sets": 3, "reps": "10", "restSec": 60, "note": "Curl pelvis, zero swing"},
-                    ],
-                },
                 "gym1": {
                     "id": "gym1",
                     "label": "Gym 1 (Mon) · Upper",
@@ -405,8 +374,7 @@ def main() -> None:
         "nutrition": {
             "creatineExcluded": True,
             "dayProfiles": [
-                {"id": "w51", "label": "W51 Recovery", "kcal": "2,200-2,350", "proteinFloor": 155, "carbs": "240-260g", "fat": "60-70g", "note": "Recovery week (14-20 Dec): heal 845 HM load, zero crash dieting."},
-                {"id": "double", "label": "Double / Gym", "kcal": "2,050-2,200", "proteinFloor": 155, "carbs": "200-230g", "fat": "55-65g", "note": "Mon, Wed, Fri, Sat: Path A cut active starting 21 Dec (~0.6-0.7 kg/wk)."},
+                {"id": "double", "label": "Double / Gym", "kcal": "2,050-2,200", "proteinFloor": 155, "carbs": "200-230g", "fat": "55-65g", "note": "Mon, Wed, Fri, Sat: Path A cut active (~0.6-0.7 kg/wk)."},
                 {"id": "fuel", "label": "Tue / Sun Anchor", "kcal": "2,200-2,350", "proteinFloor": 155, "carbs": "240-270g", "fat": "55-65g", "note": "Fuel quality Tue run & Sun >=70m run/ride with Electral + gel."},
                 {"id": "rest", "label": "Thu Rest", "kcal": "1,750-1,900", "proteinFloor": 155, "carbs": "120-145g", "fat": "60-70g", "note": "Lower starchy carbs cleanly while holding protein steady."},
             ],
@@ -426,11 +394,10 @@ def main() -> None:
         "tripwires": [
             {"name": "Above-Neck Cold Guard", "status": "Mon-Tue <=148 bpm", "pill": "warn", "detail": "3-4d blocked nose + levocetirizine pushed RHR 60/60 (18-19 Dec) -> 57 (20 Dec). Zero Z4+ intensity until nose clears 100%."},
             {"name": "Left ATFL Ankle", "status": "CLOSED (100%)", "pill": "pos", "detail": "Confirmed 100% pain-free 20 Dec after 21.3k HM, 5.5k run & 31.07k ride; keep 155+ spm cadence & Wed SL balance."},
-            {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "W51 Gym 1+2 clean; mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
+            {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "Upper lifts clean; mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
             {"name": "Resting HR Gate", "status": "57 bpm (Cooling)", "pill": "warn", "detail": "Spiked 60/60 on 18-19 Dec during nasal cold -> cooled to 57 on 20 Dec (10h 11m sleep). Wait for <57 before tempo/Sun long."},
         ],
         "milestones": [
-            {"phase": "W51 (14-20 Dec) DONE", "location": "Pune -> Rajkot", "target": "61.8/100 · Load -83.6% (151) · VO2max 59 PR · 31.07k Bike PR · ATFL Closed"},
             {"phase": "W52-Q1 (21 Dec-Mar)", "location": "Rajkot", "target": "Illness-guarded W52 (20k) -> Path A -5-6 kg cut · 22->30 km/wk · Jan Swim 2x/wk"},
             {"phase": "Q2 (Apr-Jun 2027)", "location": "Germany", "target": "Reach ~82-83 kg · Road/Tri Bike (100 km ride, 28-30 km/h) · 30->40 km/wk · Sub-2:00 HM"},
             {"phase": "Q3 (Jul-Sep 2027)", "location": "Germany", "target": "Sub-50:00 10K · Olympic Distance Tri (1.5k / 40k / 10k) · 70-90 km steady bike"},
