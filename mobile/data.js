@@ -606,7 +606,22 @@ window.COACH_DATA = {
         {
           "day": "Sat",
           "date": "2026-W52",
-          "title": "AM Montra Z2: 60m fat-burn endurance ride",
+          "title": "Easy Single",
+          "status": "Run",
+          "kind": "run",
+          "sessions": [
+            {
+              "type": "Run",
+              "dur": "25 min",
+              "zone": "Easy (<150 bpm) + 4x15s strides",
+              "detail": "Keep Saturday strictly easy (no bike + run double before Sunday's anchor); skip strides if nose not 100% clear."
+            }
+          ]
+        },
+        {
+          "day": "Sun",
+          "date": "2026-W52",
+          "title": "Sun Anchor Bike + Sun Anchor Run 4",
           "status": "Double",
           "kind": "double",
           "sessions": [
@@ -614,28 +629,13 @@ window.COACH_DATA = {
               "type": "Bike",
               "dur": "60 min",
               "zone": "Zone 2 (<144 bpm, 85-90 rpm)",
-              "detail": "Steady aerobic cycling base ahead of Q1 60-75 km weekend build."
+              "detail": "Anchor Z2 ride before Run 4 (swap to 75-90m Z2 Montra ride only if nasal congestion isn't 100% cleared)."
             },
-            {
-              "type": "Run",
-              "dur": "25 min",
-              "zone": "Easy (<150 bpm) + 4x15s strides",
-              "detail": "Keep relaxed; skip 4x15s strides if nasal congestion has not cleared 100%."
-            }
-          ]
-        },
-        {
-          "day": "Sun",
-          "date": "2026-W52",
-          "title": "Run 4 (7.0 km fueled anchor \u2014 swap to 75m bike if congested)",
-          "status": "Run",
-          "kind": "run",
-          "sessions": [
             {
               "type": "Run",
               "dur": "51 min",
               "zone": "Easy Long Run (<152-156 bpm)",
-              "detail": "Fuel with 500-750 ml water + Electral; run ONLY if 100% cleared & RHR <57 bpm, else 75m Z2 Montra ride."
+              "detail": "Fuel with 500-750 ml water + Electral; run ONLY if 100% cleared & RHR <57 bpm."
             }
           ]
         }
@@ -758,37 +758,37 @@ window.COACH_DATA = {
         },
         {
           "day": "Sat",
-          "date": "Double",
-          "title": "AM Montra Z2 + PM Strides Run",
-          "status": "~1h 35m",
-          "kind": "double",
+          "date": "Easy",
+          "title": "Easy Run #3 + Crisp Strides (No Double)",
+          "status": "~30 min",
+          "kind": "run",
           "sessions": [
-            {
-              "type": "Bike",
-              "dur": "60-75 min",
-              "zone": "<145 bpm",
-              "detail": "Zero-impact fat burn at 85-90 rpm cadence."
-            },
             {
               "type": "Run",
               "dur": "30 min",
               "zone": "Easy+Strides",
-              "detail": "Easy run + 4x15s crisp strides @ 165+ spm."
+              "detail": "Keep Saturday strictly light (never bike+run double on Sat) + 4x15s crisp strides @ 165+ spm."
             }
           ]
         },
         {
           "day": "Sun",
           "date": "Anchor",
-          "title": "Long Run (3/4 wks) or Long Montra Bike",
-          "status": "75-150m",
-          "kind": "bike",
+          "title": "Long Bike + Long Run Brick or Long Endurance",
+          "status": "90-150m",
+          "kind": "double",
           "sessions": [
             {
-              "type": "Endurance",
-              "dur": "75-150 min",
+              "type": "Bike",
+              "dur": "60-150 min",
+              "zone": "Z2 (<145 bpm)",
+              "detail": "Long Montra Z2 ride (45-75m pre-run brick OR 60-75 km standalone cycling week)."
+            },
+            {
+              "type": "Run",
+              "dur": "45-100 min",
               "zone": "Z2 Fueled",
-              "detail": "3 of 4 weeks: 10-14 km Long Run (practice 1 gel + Electral). 1-2x/mo: 60-75 km Montra Z2 ride."
+              "detail": "10-14 km Long Run (standalone or off-bike brick). Practice 1 gel + Electral every >=70m session."
             }
           ]
         }

@@ -54,7 +54,7 @@
 
 ## 4 · Approved Weekly Architecture (`Q1` · `~9.5–10.0 hrs/week` Starting `W52`)
 
-*Rule: Minimum `6–8h` between AM & PM sessions. **Thursday stays 100% OFF.** In `W52–W53` (21 Dec–3 Jan), **Mon AM & Fri AM Swim slots run as `40–45 min` Z2 `Montra` / stationary bike / rower** until the pool opens in January.*
+*Rule: Minimum `6–8h` between AM & PM sessions. **Thursday stays 100% OFF.** **Saturday stays strictly EASY (single light session — NEVER schedule a bike + run double on Saturday so Sunday starts fresh).** In `W52–W53` (21 Dec–3 Jan), **Mon AM & Fri AM Swim slots run as `35–45 min` Z2 `Montra` / stationary bike / rower** until the pool opens in January.*
 
 | Day | AM Session | PM Session | Weekly Hrs | Focus & Rules |
 |---|---|---|---|---|
@@ -63,8 +63,8 @@
 | **Wed *(Double)*** | **Easy Run #2 (`35–40m`, `5–6 km`, `<155 bpm`)** | **Gym 2 (`55m`):** **Lower Cramp Armor** + Core | `~1h 35m` | Eccentric RDL/leg curl, straight + bent-knee calves, split squat/leg press, tibialis, Pallof (`2–3 RIR`) |
 | **Thu *(REST)*** | **OFF** | **OFF** *(10k steps walk + foam roll only)* | `0m` | **Cortisol & facial-bloat reset**; keeps Friday lifts explosive |
 | **Fri *(Double)*** | **Swim #2 (`45m`)** *(Dec: `45m` Z2 `Montra`/bike)* | **Gym 3 (`55m`):** Back Width, Delts, **Biceps #2** & Hanging Leg Raises | `~1h 40m` | V-taper + stretch incline curls + hammer curls (`12–14` dir. bicep sets/wk w/ Mon) + abs |
-| **Sat *(Double)*** | **`Montra` Z2 Bike (`60–75m`, `<145 bpm`)** | **Easy Run #3 (`30m` + `4×15s` strides)** *(optional brick)* | `~1h 35m` | Low-impact calorie burn + relaxed leg turnover (`165+ spm` strides) |
-| **Sun *(Single Anchor)*** | **Long Endurance (`75–150m`):**<br>• **Even / Run Wks (3 of 4):** Long Run #4 (`10–14 km` Z2 w/ gel + Electral)<br>• **Odd / Bike Wks (1–2×/mo):** Long **`Montra` Z2 Bike (`90–150m`, → `60–75 km`)** | *Off Gym* | `~1h 30m–2h 30m` | Keeps running strictly `22–30 km/wk` while building 70.3 aerobic endurance & fueling habits |
+| **Sat *(Easy Single)*** | **Easy Run #3 (`30m` + `4×15s` strides)** *(no bike+run double)* | *Off Gym* | `~30m` | Keep Saturday deliberately light & bouncy ahead of Sunday's long anchor |
+| **Sun *(Long Anchor)*** | **Long Run / Long Bike / Long Bike + Run Brick (`75–150m`):**<br>• **Run Week:** Long Run #4 (`10–14 km` Z2 w/ gel + Electral)<br>• **Bike + Run Brick:** `45–75m` `Montra` Z2 (`<145 bpm`) + `6–10 km` fueled Z2 Run<br>• **Long Bike Week (`1–2×/mo`):** Long `Montra` Z2 Ride (`90–150m`, `60–75 km`) | *Off Gym* | `~1h 30m–2h 30m` | Primary endurance anchor; keeps Sat easy and builds fueled 70.3 brick durability |
 
 - **Travel Fallback (`Minimum 5 Sessions/Wk`):** Never drop to zero on travel weeks — hold `3` Runs (`2×30m` easy + `1×45m` steady) + `2` Gym/Hotel sessions (`Upper + Biceps + Core` & `Lower Armor`).
 

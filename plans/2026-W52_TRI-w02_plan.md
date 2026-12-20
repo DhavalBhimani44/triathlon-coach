@@ -11,7 +11,7 @@
 | Discipline | Target Sessions | Target Duration / Distance | Target Zone / Effort | Focus |
 |---|---|---|---|---|
 | **Running** | **4** | **`20.0 km`** (`145 min`) | **Strictly Easy (`<148–154 bpm`, `0` hard)** | Illness-guarded entry (`4.5 + 5.0 + 3.5 + 7.0 km`); crisp `155+ spm` cadence |
-| **Cycling (`Montra` / Erg)** | **3** | **`140 min`** (`35 + 45 + 60m`) | Easy Z1–Z2 (`<138–144 bpm`) | Dec pool-slot replacements (Mon/Fri AM) + Sat `60m` `Montra` Z2 calorie burn |
+| **Cycling (`Montra` / Erg)** | **3** | **`140 min`** (`35 + 45 + 60m`) | Easy Z1–Z2 (`<138–144 bpm`) | Dec pool-slot replacements (Mon/Fri AM) + Sun `60m` `Montra` Z2 anchor brick |
 | **Swimming** | **0** *(Opens Jan)* | `0 min` | — | Rajkot pool opens **Jan 2027** |
 | **Gym / Strength** | **3** | **`155 min`** (`50 + 50 + 55m`) | `RPE 6–7` (`2–4 RIR`) | `Mon` Upper · **`Wed` Lower Cramp Armor (`2` sets/lift starter)** · `Fri` Back/Delts/Arms |
 | **Total Active** | **10 sessions** (`1` double × 4 + Sun) | **`7.33 hrs`** (`440 min`) | Controlled `W52` ramp (`0` hard) | Bridge smoothly out of URI + `W51` (`3.83h`) into full `9.5–10h` Path A in `W53–W54` |
@@ -27,8 +27,8 @@
 | **Wed 23 Dec** | **AM Run 2 + PM Gym 2 (Cramp Armor)** | **36m** (`5.0 km`) + **50m** | Easy `<152 bpm` / `RPE 6` (`3–4 RIR`) | **AM:** `5.0 km` easy aerobic (`155+ spm`).<br>**PM (`Gym 2`):** **`2` starter sets per lift (`W52–53` anti-DOMS rule, `0` failure):** Leg Press, `3s`-ecc Leg Curl, DB RDL, Bulgarian Split Squat, Standing + Seated Calf Raises (`2s` stretch), Tibialis + SL Balance, Pallof + Ab Wheel. |
 | **Thu 24 Dec** | **REST FIREWALL** | **0 min** | Complete rest | **Reset Day:** `~10k` light walking steps + mobility only. Lower-carb **`1,750–1,900 kcal` (`155 g` protein)**, dinner by `20:30`, lights out `≤23:30`. |
 | **Fri 25 Dec** | **AM Bike + PM Gym 3** | **45m** + **55m** | Z2 (`<142 bpm`) / `RPE 7` (`1–2 RIR`) | **AM:** `45 min` Z2 `Montra` / stationary bike (Dec pool placeholder #2).<br>**PM (`Gym 3`):** `5m` shoulder prep + Neutral Pulldown, Cable Row, Laterals, Face Pulls, `45°` Incline Curls (`4×8–12`), Hammer Curls (`4×10–12`), Hanging Leg Raises. |
-| **Sat 26 Dec** | **AM Bike + PM Run 3** | **60m** + **25m** (`3.5 km`) | Z2 (`<144 bpm`) / Easy `<150 bpm` | **AM:** `60 min` `Montra Blues 1.1` Z2 spin (`85–90 rpm`).<br>**PM:** `3.5 km` easy run + `4 × 15s` crisp strides @ `165+ spm` *(skip strides if nose not 100% clear)*. |
-| **Sun 27 Dec** | **Long Endurance Anchor** *(Run 4)* | **51m** (`7.0 km`) | Easy Z2 (`<152–156 bpm`) | `7.0 km` fueled Z2 long run (`500–750 ml` water w/ `Electral`) **ONLY if** congestion is 100% cleared & morning RHR `<57 bpm` — else swap cleanly to `75m` `Montra` Z2 ride. |
+| **Sat 26 Dec** | **Run 3 (`Easy Single`)** | **25m** (`3.5 km`) | Easy `<150 bpm` + `4×15s` strides | **Keep Saturday Easy (`0` double):** `3.5 km` relaxed shakeout + `4 × 15s` crisp strides @ `165+ spm` *(skip strides if nose not 100% clear)* so legs hit Sunday fresh. |
+| **Sun 27 Dec** | **Long Endurance Brick** *(Bike + Run 4)* | **60m** + **51m** (`7.0 km`) | Z2 `<144` bike / `<152–156` run | **Sun Anchor:** `60 min` `Montra` Z2 ride + `7.0 km` fueled easy long run (`500–750 ml` water w/ `Electral`) **ONLY if** congestion is 100% cleared & morning RHR `<57 bpm` — else ride `75–90m` Z2 solo. |
 
 ---
 
@@ -44,7 +44,7 @@
 2. **Right Shoulder (`INJURY_LOG.md` OPEN, `95%` Stiff):** Mandatory 5-min scapular/rotator warmup before Mon Gym 1 & Fri Gym 3; neutral grips & `2–3 RIR` (`0` max OHP / deep dips); swimming remains paused until Jan 2027 pool access.
 3. **Left ATFL Ankle (`CLOSED 2026-12-20`):** Cleared `100%` pain-free; retain `155+ spm` running cadence and Wed `Gym 2` single-leg balance + tibialis prehab as standard insurance.
 4. **Calf/Hamstring Cramp Armor (`13 Dec` / `04 Oct` Pattern):** First lower-body session since Pune HM starts Wed PM at `2` sets/lift (`3–4 RIR`, `≥72h` clear of Sun run).
-5. **Dec Pool Access Closure:** Mon AM & Fri AM pool slots executed as `35–45m` Z2 bike spins cleanly.
+5. **Dec Pool Access Closure & Easy-Saturday Rule:** Mon AM & Fri AM pool slots executed as `35–45m` Z2 bike spins cleanly. **Saturday kept strictly single-session easy (`25m` run only); Sunday carries the long bike + long run anchor (`2026-12-21` rule).**
 6. **Path A Nutrition Shift (`21 Dec` Launch):** Transition from `W51` recovery maintenance (`2,200–2,350 kcal`) to Path A deficit (`2,050–2,200 kcal` training / `1,750–1,900 kcal` Thu rest), **`155+ g` veg protein**, dinner wrapped by **`20:30`**, **`0` creatine**, lights out **`≤23:30`**.
 
 ---

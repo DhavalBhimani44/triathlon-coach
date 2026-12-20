@@ -63,6 +63,7 @@
   4. **Sub-4:00 Full Marathon *(Ambitious — 2027 Q4 only if `55–65 km/wk` + zero ankle/calf issues @ `~82–83 kg`)***.
   5. **Optional Hyrox (`2027`)** *(keep secondary to running/70.3/Germany transition)*.
 - **Active Approved Architecture (`plans/HYBRID_RECOMP_PLAN.md` · `2026-12-13` PM Interview):** **`10 hrs/week`** · **Football & Hyrox DROPPED** · **Path A (Cut-First):** `W51` recovery gate (`plans/2026-W51_TRI-w01_plan.md`) → `Q1` (`Dec 21–Mid-Mar`) **`~0.6–0.7 kg/wk` cut (`-5–6 kg`) + `3×/wk` Upper/Lower-Armor/Arms-Core gym + `22–30 km/wk` running (3:1 deloads) + `Montra Blues 1.1` Z2 cycling (`40–45m` Dec pool-slot replacements → `Jan` swimming `2×/wk`)** → `Q2` Germany road bike + `30–40 km/wk` at lighter BW!
+- **Standing Weekend Scheduling Rule (`2026-12-21`, Dhaval direct):** **Keep Saturday strictly easy (single light session ONLY — NEVER schedule a bike + run double on Saturday).** **Sunday is the Long Endurance Anchor** (`Long Run`, `Long Bike`, or `Long Bike + Long Run` brick). Place any bike + run double on Sunday or non-Saturday days so legs stay fresh into Sunday.
 - *Superseded:* **IRONMAN 70.3 Erkner (`Sept 2027`)** removed `2026-12-08` (`2027_IRONMAN_70.3_Erkner_Budget_Plan.md` in `archive/legacy-plans/`); pre-consultation `10-session Hyrox` & `Jan-31 40 km` drafts superseded cleanly `2026-12-13`.
 
 ---

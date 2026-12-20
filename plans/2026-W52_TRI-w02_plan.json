@@ -76,21 +76,21 @@
     },
     {
       "day": "Sat",
-      "discipline": "bike",
-      "duration_min": 60,
-      "target_pace": null,
-      "target_zone": "Zone 2 (<144 bpm, 85-90 rpm)",
-      "purpose": "AM Montra Z2: 60m fat-burn endurance ride",
-      "notes": "Steady aerobic cycling base ahead of Q1 60-75 km weekend build."
-    },
-    {
-      "day": "Sat",
       "discipline": "run",
       "duration_min": 25,
       "target_pace": "7:05-7:25/km",
       "target_zone": "Easy (<150 bpm) + 4x15s strides",
-      "purpose": "PM Run 3 (3.5 km easy + 165+ spm strides if clear)",
-      "notes": "Keep relaxed; skip 4x15s strides if nasal congestion has not cleared 100%."
+      "purpose": "Easy Single: 3.5 km shakeout + 165+ spm strides",
+      "notes": "Keep Saturday strictly easy (no bike + run double before Sunday's anchor); skip strides if nose not 100% clear."
+    },
+    {
+      "day": "Sun",
+      "discipline": "bike",
+      "duration_min": 60,
+      "target_pace": null,
+      "target_zone": "Zone 2 (<144 bpm, 85-90 rpm)",
+      "purpose": "Sun Anchor Bike: 60m Montra Z2 (pre-run brick or solo)",
+      "notes": "Anchor Z2 ride before Run 4 (swap to 75-90m Z2 Montra ride only if nasal congestion isn't 100% cleared)."
     },
     {
       "day": "Sun",
@@ -98,8 +98,8 @@
       "duration_min": 51,
       "target_pace": "7:10-7:30/km",
       "target_zone": "Easy Long Run (<152-156 bpm)",
-      "purpose": "Run 4 (7.0 km fueled anchor — swap to 75m bike if congested)",
-      "notes": "Fuel with 500-750 ml water + Electral; run ONLY if 100% cleared & RHR <57 bpm, else 75m Z2 Montra ride."
+      "purpose": "Sun Anchor Run 4: 7.0 km fueled easy (post-bike brick)",
+      "notes": "Fuel with 500-750 ml water + Electral; run ONLY if 100% cleared & RHR <57 bpm."
     }
   ],
   "weekly_targets": {
