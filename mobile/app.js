@@ -313,7 +313,7 @@
       <section class="card" aria-labelledby="hygiene-heading">
         <div class="card-head">
           <h2 class="card-title" id="hygiene-heading">Anti-Bloat & Weighing Rules</h2>
-          <span class="meta">Weigh-in: Tue 15 Dec AM</span>
+          <span class="meta">Last scale: ${esc(D.athlete.weightDate)}</span>
         </div>
         <div class="list">
           ${D.nutrition.rules.map((r) => `<div class="row"><div class="row-sub" style="color:var(--text);">${esc(r)}</div></div>`).join("")}

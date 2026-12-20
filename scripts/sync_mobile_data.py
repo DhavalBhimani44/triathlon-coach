@@ -9,6 +9,7 @@ plans change. Strictly read-only presentation data (zero user auth/logging).
 from __future__ import annotations
 
 import glob
+import hashlib
 import json
 import os
 import re
@@ -17,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ATHLETE_PATH = ROOT / "config" / "athlete.json"
 OUT_PATH = ROOT / "mobile" / "data.js"
+INDEX_PATH = ROOT / "mobile" / "index.html"
 
 
 def sec_to_pace(sec: int | float | None) -> str:
@@ -416,6 +418,21 @@ def main() -> None:
     )
     js_body = f"window.COACH_DATA = {json.dumps(dataset, indent=2)};\n"
     OUT_PATH.write_text(header + js_body, encoding="utf-8")
+
+    # Bust browser/GitHub Pages 10-min cache cleanly on styles.css, data.js & app.js
+    if INDEX_PATH.exists():
+        html = INDEX_PATH.read_text(encoding="utf-8")
+        for asset in ("styles.css", "data.js", "app.js"):
+            asset_path = ROOT / "mobile" / asset
+            if asset_path.exists():
+                digest = hashlib.sha256(asset_path.read_bytes()).hexdigest()[:8]
+                html = re.sub(
+                    rf'({re.escape(asset)})(\?v=[a-zA-Z0-9_-]+)?',
+                    rf'\g<1>?v={digest}',
+                    html,
+                )
+        INDEX_PATH.write_text(html, encoding="utf-8")
+
     print(f"Synced {OUT_PATH} | vo2max={dataset['athlete']['vo2max']} ({len(vo2_hist)} pts) | active={plan_file}")
 
 
