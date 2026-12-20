@@ -3,7 +3,7 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-17 (Thu 17 Dec Night: **`VO2max` HIT NEW ALL-TIME WATCH HIGH `59`!!** [`2026-12-16` Run #34 `Track 1797425992`: **5.50 km in 42:04**, `7:34/km`, `avg HR 154/169`, `Load 50`, `LTHR 189 bpm` / `6:25/km`]; **Thu `17 Dec` ALL-TIME LONGEST RIDE** [`Track 1797510407`: **31.07 km** in `1:23:01` moving (`11:17` German-notes xerox pit stop → `1:34:18` elapsed) = **`22.5 km/h`**, `20 km` PR `51:31`, `avg HR 137/166`, **`92.1%` Z1–2**, **`Load 72`**]; RHR `53` Wed -> `55 bpm` Thu)
+**Last updated:** 2026-12-21 (W51 Closed `61.8/100` [`reports/2026-recomp-hybrid/2026-W51_RECOMP-w01.md`], **`Left ATFL CLOSED` (`100% pain-free`)**, & **`W52` Path A Illness-Guarded Plan Issued** [`plans/2026-W52_TRI-w02_plan.md`]: `3–4` day blocked nose + levocetirizine pushed RHR `60/60 → 57` on Sun `20 Dec` after `10h 11m` sleep; Fri Gym 2 `Track 1797599449` `45:12`, `Load 27`; **`VO2max 59` PR**, **`LTHR 189` / `6:25/km`**, **`31.07 km` Bike PR**)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
 > LTHR **189** (live `zepp_training_thresholds` `2026-12-16`, `6:25/km`; VO2max **59**, NEW ALL-TIME WATCH HIGH updated `2026-12-16`).
@@ -11,7 +11,7 @@
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
 > **Runs on watch: 34.**
 > Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796) · **Longest bike ride to date: 31.07 km** (17 Dec 2026, track 1797510407).
-> **Current Health Status (17 Dec Night — `W51` Day 4):** Calves & cardiovascular system rebounded super fast (`RHR 61 -> 58 -> 53 -> 55 bpm`; `8h 10m` sleep `score 83`, though bedtime drifted late `02:09 -> 10:25 AM`). Hold zero running Friday (`Gym 2` upper only), take 1 true rest day Sat/Sun, and pull lights-out back before `23:45` ahead of **`W52` (`21 Dec`)** kickoff.
+> **Current Health Status (21 Dec — `W52` Day 1):** **Left ATFL ankle formally CLOSED (`100%` pain-free)**; **Right shoulder remains OPEN (`95%` stiff — 5m warmups & neutral grips `W52–W53`)**. Mild above-neck nasal congestion tail (RHR `60/60 → 57 bpm` on `20 Dec`): cap Mon–Tue `<148 bpm` / `0` hard surges until nose clears 100% and RHR holds `<57 bpm`. Normal full Rajkot week `21–27 Dec`.
 
 ---
 

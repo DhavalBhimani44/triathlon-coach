@@ -23,9 +23,9 @@
   "run_target_total": 60,
   "run_target_deadline": "2026-12-13",
   "runs_completed_on_watch": 34,
-  "runs_completed_asof": "2026-12-16",
+  "runs_completed_asof": "2026-12-20",
   "longest_run_km": 21.3,
-  "run_target_streak_weeks": 1,
+  "run_target_streak_weeks": 2,
   "run_days": {
     "Tue": {
       "session": "Easy run",

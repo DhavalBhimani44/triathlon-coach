@@ -162,7 +162,7 @@ def main() -> None:
     )
 
     dataset = {
-        "syncedAsOf": "2026-12-17",
+        "syncedAsOf": "2026-12-21",
         "athlete": {
             "name": "Dhaval",
             "age": 22,
@@ -182,11 +182,11 @@ def main() -> None:
             "maxHrObserved": athlete.get("hr_max_observed", 200),
             "proteinFloorG": athlete.get("protein_floor_g", 150),
             "latestSleep": {
-                "date": "2026-12-17",
-                "durationLabel": "8h 10m",
-                "window": "02:09 -> 10:25",
-                "score": 83,
-                "rhrBpm": 55,
+                "date": "2026-12-20",
+                "durationLabel": "10h 11m",
+                "window": "23:25 -> 09:42",
+                "score": 78,
+                "rhrBpm": 57,
             },
         },
         "vo2maxHistory": vo2_hist,
@@ -424,14 +424,14 @@ def main() -> None:
             ],
         },
         "tripwires": [
-            {"name": "Calves / Hams Post-HM", "status": "Cleared 5.5k + 31k", "pill": "pos", "detail": "Cleared 5.50 km easy run (16 Dec) & 31.07 km Z2 ride (17 Dec); cap Fri-Sun at <=3.5 km easy before W52."},
-            {"name": "Left ATFL Ankle", "status": "100% Pain-Free", "pill": "pos", "detail": "Held clean through Pune HM 21.30 km & 5.50 km return; keep cadence 155+ spm & 2x/wk SL balance."},
-            {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "5m prep mandatory before every Mon/Fri lift; W52-53 neutral grips only; swimming opens Jan."},
-            {"name": "Resting HR Gate", "status": "55 bpm (<60)", "pill": "pos", "detail": "Rebounded 61 (14 Dec) -> 58 (15 Dec) -> 53 (16 Dec) -> 55 bpm (17 Dec). Threshold: >=60 on 2 mornings."},
+            {"name": "Above-Neck Cold Guard", "status": "Mon-Tue <=148 bpm", "pill": "warn", "detail": "3-4d blocked nose + levocetirizine pushed RHR 60/60 (18-19 Dec) -> 57 (20 Dec). Zero Z4+ intensity until nose clears 100%."},
+            {"name": "Left ATFL Ankle", "status": "CLOSED (100%)", "pill": "pos", "detail": "Confirmed 100% pain-free 20 Dec after 21.3k HM, 5.5k run & 31.07k ride; keep 155+ spm cadence & Wed SL balance."},
+            {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "W51 Gym 1+2 clean; mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
+            {"name": "Resting HR Gate", "status": "57 bpm (Cooling)", "pill": "warn", "detail": "Spiked 60/60 on 18-19 Dec during nasal cold -> cooled to 57 on 20 Dec (10h 11m sleep). Wait for <57 before tempo/Sun long."},
         ],
         "milestones": [
-            {"phase": "W51 (14-20 Dec)", "location": "Pune -> Rajkot", "target": "Clear 845 load · Fasted weigh-in Tue 15 Dec · 0-8 km gated"},
-            {"phase": "Q1 (Dec 21-Mid Mar)", "location": "Rajkot", "target": "-5 to -6 kg (Path A) · 22->30 km/wk (3:1 deload) · Montra 60-75 km · Jan Swim 2x/wk"},
+            {"phase": "W51 (14-20 Dec) DONE", "location": "Pune -> Rajkot", "target": "61.8/100 · Load -83.6% (151) · VO2max 59 PR · 31.07k Bike PR · ATFL Closed"},
+            {"phase": "W52-Q1 (21 Dec-Mar)", "location": "Rajkot", "target": "Illness-guarded W52 (20k) -> Path A -5-6 kg cut · 22->30 km/wk · Jan Swim 2x/wk"},
             {"phase": "Q2 (Apr-Jun 2027)", "location": "Germany", "target": "Reach ~82-83 kg · Road/Tri Bike (100 km ride, 28-30 km/h) · 30->40 km/wk · Sub-2:00 HM"},
             {"phase": "Q3 (Jul-Sep 2027)", "location": "Germany", "target": "Sub-50:00 10K · Olympic Distance Tri (1.5k / 40k / 10k) · 70-90 km steady bike"},
             {"phase": "Q4 (Oct-Dec 2027)", "location": "Germany", "target": "90 km Bike <3:00 (>=30 km/h / ~240-260W) · Optional Sub-4:00 FM only if green @ maintenance"},

@@ -1,0 +1,113 @@
+{
+  "week": "2026-W52_TRI-w02",
+  "phase": "Q1 Path A Entry — Illness-Guarded (W52 · Dec Pool Replacement)",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "bike",
+      "duration_min": 35,
+      "target_pace": null,
+      "target_zone": "Zone 1-2 (<138 bpm, guarded)",
+      "purpose": "AM Bike #1: Dec pool-slot easy flush",
+      "notes": "Easy Montra or stationary spin while nasal congestion clears; stop if below-neck symptoms appear."
+    },
+    {
+      "day": "Mon",
+      "discipline": "strength",
+      "duration_min": 50,
+      "target_pace": null,
+      "target_zone": "RPE 6 (2 RIR, shoulder prep)",
+      "purpose": "PM Gym 1 (Upper): Push/Pull + Biceps #1",
+      "notes": "Mandatory 5m shoulder warmup; neutral 30d incline DB press, chest-supported row, fly, EZ/cable curls (4 sets), rope pushdowns, cable crunches."
+    },
+    {
+      "day": "Tue",
+      "discipline": "run",
+      "duration_min": 33,
+      "target_pace": "7:10-7:30/km",
+      "target_zone": "Strictly Easy (<148 bpm, zero surges)",
+      "purpose": "Illness-guarded Run 1 (4.5 km) + 10m ATFL balance",
+      "notes": "Quality work swapped to easy aerobic per blocked-nose guard; lock crisp 155+ spm cadence + barefoot SL balance."
+    },
+    {
+      "day": "Wed",
+      "discipline": "run",
+      "duration_min": 36,
+      "target_pace": "7:05-7:25/km",
+      "target_zone": "Easy (<152 bpm, 155+ spm)",
+      "purpose": "AM Run 2 (5.0 km easy aerobic)",
+      "notes": "Calm conversational aerobic rhythm; stay >=8h clear before PM lower gym."
+    },
+    {
+      "day": "Wed",
+      "discipline": "strength",
+      "duration_min": 50,
+      "target_pace": null,
+      "target_zone": "RPE 6 (2 starter sets/lift, 3-4 RIR)",
+      "purpose": "PM Gym 2 (Armor): Lower Cramp Armor (2 sets)",
+      "notes": "W52-53 starter dose: 2 sets/lift, zero failure. Leg press, 3s-ecc leg curl, DB RDL, split squat, straight + seated calves, tibialis, Pallof + Ab wheel."
+    },
+    {
+      "day": "Thu",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest (Rest Firewall)",
+      "purpose": "Cortisol, RHR & facial-bloat reset",
+      "notes": "10k light walking steps + mobility only; 1,750-1,900 kcal lower-carb reset, 155g protein, dinner by 20:30, bed <=23:30."
+    },
+    {
+      "day": "Fri",
+      "discipline": "bike",
+      "duration_min": 45,
+      "target_pace": null,
+      "target_zone": "Zone 2 (<142 bpm, 85-90 rpm)",
+      "purpose": "AM Bike #2: Dec pool-slot Z2 flush",
+      "notes": "Smooth low-impact Z2 burn on Montra or stationary bike."
+    },
+    {
+      "day": "Fri",
+      "discipline": "strength",
+      "duration_min": 55,
+      "target_pace": null,
+      "target_zone": "RPE 7 (1-2 RIR, shoulder prep)",
+      "purpose": "PM Gym 3 (Pull/Arms): Back, Delts, Biceps #2",
+      "notes": "5m shoulder warmup; neutral pulldowns, cable rows, lateral raises, face pulls, 45d incline curls (4 sets), hammer curls (4 sets), hanging leg raises."
+    },
+    {
+      "day": "Sat",
+      "discipline": "bike",
+      "duration_min": 60,
+      "target_pace": null,
+      "target_zone": "Zone 2 (<144 bpm, 85-90 rpm)",
+      "purpose": "AM Montra Z2: 60m fat-burn endurance ride",
+      "notes": "Steady aerobic cycling base ahead of Q1 60-75 km weekend build."
+    },
+    {
+      "day": "Sat",
+      "discipline": "run",
+      "duration_min": 25,
+      "target_pace": "7:05-7:25/km",
+      "target_zone": "Easy (<150 bpm) + 4x15s strides",
+      "purpose": "PM Run 3 (3.5 km easy + 165+ spm strides if clear)",
+      "notes": "Keep relaxed; skip 4x15s strides if nasal congestion has not cleared 100%."
+    },
+    {
+      "day": "Sun",
+      "discipline": "run",
+      "duration_min": 51,
+      "target_pace": "7:10-7:30/km",
+      "target_zone": "Easy Long Run (<152-156 bpm)",
+      "purpose": "Run 4 (7.0 km fueled anchor — swap to 75m bike if congested)",
+      "notes": "Fuel with 500-750 ml water + Electral; run ONLY if 100% cleared & RHR <57 bpm, else 75m Z2 Montra ride."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 145,
+    "run_km": 20,
+    "swim_sessions": 0,
+    "bike_min": 140,
+    "strength_sessions": 3,
+    "hard_sessions_max": 0
+  }
+}

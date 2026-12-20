@@ -4,12 +4,14 @@
   const currentDay = weekdayMap[new Date().getDay()] || "Mon";
   const defaultWeekId = D.weeks.active ? "active" : "q1Template";
 
+  const isRecovery = Boolean(D.weeks.active && D.weeks.active.isRecoveryWeek);
+
   const view = {
     tab: "today",
     weekId: defaultWeekId,
     day: currentDay,
-    gymCardId: "w51Upper1",
-    fuelProfileId: "w51"
+    gymCardId: isRecovery ? "w51Upper1" : "gym1",
+    fuelProfileId: isRecovery ? "w51" : "double"
   };
 
   function esc(str) {
@@ -503,7 +505,7 @@
         <div class="kpi-cell">
           <span class="kpi-label">Weight -> Target</span>
           <span class="kpi-value num">${a.weightKgLastSynced.toFixed(1)}<span class="kpi-unit">-> ${a.targetWeightKg}</span></span>
-          <span class="kpi-sub">Last scale ${esc(a.weightDate)} · Weigh 15 Dec</span>
+          <span class="kpi-sub">Last scale ${esc(a.weightDate)} · Target -7-8 kg</span>
         </div>
       </section>
 

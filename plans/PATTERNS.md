@@ -21,6 +21,7 @@ notice by feel, made explicit and tracked. Most confident first.
   Gym B and Gym C unrecorded on the watch; corrected from a first-pass count of 1) vs 4 runs, running
   minutes 197.7 vs recorded strength 64.1, no upper-body sessions in the record (orthopaedic freeze).
   Unchanged, still confirmed as a historical pattern. The margin is 4 vs 3, thinner than first reported.
+- **Re-test log:** 2026-12-20 (W51) — fired nominally on count (`2` strength vs `1` run), driven intentionally by post-HM `845`-load running freeze (`Mon–Fri`) and Sun `20 Dec` URI/levocetirizine long-run veto rather than gym displacing prescribed runs (`83 min` Z2 cycling also executed). Remains historical Confirmed pattern; monitor cleanly as `W52` restores `4` runs vs `3` gym.
 
 ## Suspected
 
@@ -72,6 +73,7 @@ re-tests these at the rescan and promotes to Suspected, or drops them.
    a fever day and a lower-back/hip-flexor complaint in the same week (both since reported cleared by
    Dhaval, 2026-10-04); RHR up two weeks running (53.6 → 56.2 → 57.0). One week of evidence,
    causation unknown — logged so it is checked when the next build step lands.
+   - **2026-12-20 (W51 post-HM follow-up):** Following `W50`'s `845`-load Pune HM (`+67` peak load spike) and `00:50–02:09` late bedtimes Tue/Thu/Fri, a `3–4` day blocked nose pushed RHR `53 → 60 → 60 bpm` (`18–19 Dec`) before `23:25` sleep (`10h 11m`) cooled RHR to `57 bpm`. Confirms protecting post-midnight sleep immunity during high-strain weeks.
 6. **Leg cramping at race-pace effort.** W40 long run (Sun 4 Oct): per Dhaval, his legs cramped when
    he tried race-pace effort; he held it for only a few minutes, cut the efforts short, was back at
    easy effort within 0.5-1 km and reports no cramps since. One event; **cause not established** (not
