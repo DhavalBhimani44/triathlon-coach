@@ -56,7 +56,7 @@ injury windows. Chronological. Past entries are kept, not deleted — they are t
 - **2027-01-30 to 2027-01-31 (`W57` Weekend) — RACE #2 (REGISTERED ✅): JAWAI TRAIL RUN `25K` (`Aaramgah Jawai Resort & Spa`, Rajasthan · Aerobic Target `<2:40`):**
   - **Status:** Registered & confirmed (`2026-12-22`, Dhaval direct).
   - **Sat `30 Jan`:** Drive personal car Rajkot → Jawai (`~460–500 km`, morning start w/ 2h stretch stops, **0 run**), `3:00 PM` Bib pickup + mandatory kit check (`1L` vest, phone, whistle), `6:30 PM` briefing.
-  - **Sun `31 Jan`:** `05:45 AM` report · **`06:30 AM` Flag-off** (`25.12 km`, `~213–260m` climb, `85%` trail, `5:00h` cutoff). Wear firmer **New Balance** shoes (no soft `Novablast 5` on granite).
+  - **Sun `31 Jan`:** `05:45 AM` report · **`06:30 AM` Flag-off** (`25.12 km`, `~213–260m` climb, `85%` trail, `5:00h` cutoff). Wear firmer **New Balance** shoes (no soft `Novablast 5` on granite). Full race rules & `<2:40` playbook: `plans/JAWAI_25K_RACE_PLAN.md`.
 - **2026-12-21 to ~2027-03 — Q1 Rajkot Ramp & Recomp (`plans/HYBRID_RECOMP_PLAN.md` §3–6):** `W53–W57` Jawai `25K` bridge (`18 km` peak sim) → `W58` post-Jawai decompression → `W59–W64` `Sub-50 10K` / `Sub-2 HM` speed block + `-5 to -6 kg` cut + Jan swimming + `Montra` Z2.
 - **~2027-03/04 — Relocate to Germany & Bike Upgrade:** Transition training base to Germany; upgrade from `Montra Blues 1.1` to drop-bar road/tri bike. Optional Hyrox if schedule & recovery align.
 - **2027 Q2–Q3 (Apr–Sep) — 2027 Speed & Tri Benchmarks:** Target **Sub-2:00 HM**, **Sub-50:00 10K**, **100 km Century Ride / `45–60 km @ 28–30 km/h` solo**, and optional **Olympic Distance Triathlon** (`1.5k / 40k / 10k`) while stabilizing at `~82–83 kg`.
