@@ -22,8 +22,8 @@
   "weight_kg": 92.8,
   "run_target_total": 60,
   "run_target_deadline": "2026-12-13",
-  "runs_completed_on_watch": 34,
-  "runs_completed_asof": "2026-12-20",
+  "runs_completed_on_watch": 35,
+  "runs_completed_asof": "2026-12-21",
   "longest_run_km": 21.3,
   "run_target_streak_weeks": 2,
   "run_days": {
@@ -447,6 +447,12 @@
       "value": 59,
       "distance_km": 5.5,
       "track_id": "1797425992"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 59,
+      "distance_km": 5.12,
+      "track_id": "1797817477"
     }
   ],
   "_vo2max_history_source": "Dhaval's own zepp-app-mcp source + a direct query of his Zepp account's workout_history for every outdoor_running record to date (13 runs, 2026-08-08 to 2026-09-27), supplied 2026-09-27. Field origin: summary.VO2_max on each run record (COMMON_FIELDS in workouts.py); zepp_training_thresholds (server.py:338-343) takes the latest running record's value. Update every week: after the weekly run, append the new (date, value, distance_km, track_id) row rather than only overwriting the top-level vo2max/vo2max_updated fields -- the top-level fields are the current snapshot, this array is the full trajectory.",

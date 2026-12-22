@@ -161,7 +161,7 @@ def main() -> None:
     )
 
     dataset = {
-        "syncedAsOf": "2026-12-21",
+        "syncedAsOf": "2026-12-22",
         "athlete": {
             "name": "Dhaval",
             "age": 22,
@@ -181,11 +181,11 @@ def main() -> None:
             "maxHrObserved": athlete.get("hr_max_observed", 200),
             "proteinFloorG": athlete.get("protein_floor_g", 150),
             "latestSleep": {
-                "date": "2026-12-20",
-                "durationLabel": "10h 11m",
-                "window": "23:25 -> 09:42",
-                "score": 78,
-                "rhrBpm": 57,
+                "date": "2026-12-22",
+                "durationLabel": "7h 49m",
+                "window": "00:13 -> 08:15",
+                "score": 75,
+                "rhrBpm": 63,
             },
         },
         "vo2maxHistory": vo2_hist,
@@ -342,18 +342,18 @@ def main() -> None:
                 },
                 "gym2": {
                     "id": "gym2",
-                    "label": "Gym 2 (Wed) · Armor",
-                    "subtitle": "55 min · Cramp Armor (>=72h before Sun) · W52-53: 2 sets @ 3 RIR",
+                    "label": "Gym 2 (Wed) · Trail Armor",
+                    "subtitle": "55 min · Ankle + Quad + Hamstring + Calf Armor · W52-53: 2 sets @ 3 RIR",
                     "requireShoulderPrep": False,
                     "exercises": [
-                        {"id": "g2_1", "name": "Leg Press (Shoulder-Width)", "sets": 3, "reps": "8-10", "restSec": 120, "note": "2-3 RIR; never train legs to failure"},
-                        {"id": "g2_2", "name": "Lying / Seated Leg Curl (3s lower)", "sets": 3, "reps": "10-12", "restSec": 75, "note": "Priority #1 vs Km 19 hamstring cramps"},
-                        {"id": "g2_3", "name": "Dumbbell Romanian Deadlift (RDL)", "sets": 3, "reps": "8-10", "restSec": 90, "note": "Feel hamstring stretch, flat back"},
-                        {"id": "g2_4", "name": "Bulgarian Split Squat", "sets": 2, "reps": "8 / leg", "restSec": 75, "note": "Single-leg hip stability (2-3 RIR)"},
+                        {"id": "g2_1", "name": "Leg Press (Shoulder-Width)", "sets": 3, "reps": "8-10", "restSec": 120, "note": "Quad climb & braking power (2-3 RIR, never failure)"},
+                        {"id": "g2_2", "name": "Lying / Seated Leg Curl (3s lower)", "sets": 3, "reps": "10-12", "restSec": 75, "note": "#1 hamstring armor vs Km 19 cramps & steep hills"},
+                        {"id": "g2_3", "name": "Dumbbell Romanian Deadlift (RDL)", "sets": 3, "reps": "8-10", "restSec": 90, "note": "Posterior-chain eccentric durability, flat back"},
+                        {"id": "g2_4", "name": "Bulgarian Split Squat / 3s Step-Downs", "sets": 3, "reps": "8 / leg", "restSec": 75, "note": "Downhill quad braking + single-leg trail stability"},
                         {"id": "g2_5", "name": "Standing Straight-Knee Calf Raises", "sets": 3, "reps": "12-15", "restSec": 60, "note": "2s pause at full bottom stretch"},
-                        {"id": "g2_6", "name": "Seated Bent-Knee Calf Raises", "sets": 3, "reps": "15", "restSec": 60, "note": "Soleus armor vs Km 15 left-calf cramp"},
-                        {"id": "g2_7", "name": "Tibialis Wall Raises + SL Balance", "sets": 2, "reps": "15-20 + 20s", "restSec": 45, "note": "Shin & left ATFL protection"},
-                        {"id": "g2_8", "name": "Pallof Press + Ab Wheel Rollouts", "sets": 3, "reps": "10/side + 8-12", "restSec": 60, "note": "Deep waist corset stability"},
+                        {"id": "g2_6", "name": "Seated Bent-Knee Calf Raises", "sets": 3, "reps": "15", "restSec": 60, "note": "Soleus uphill & distance-running armor"},
+                        {"id": "g2_7", "name": "Banded Ankle Inv/Ev + Clock Balance", "sets": 2, "reps": "15/way + 25s", "restSec": 45, "note": "Direct ATFL & non-trail-shoe ankle stability + tibialis"},
+                        {"id": "g2_8", "name": "Pallof Press + Ab Wheel Rollouts", "sets": 3, "reps": "10/side + 8-12", "restSec": 60, "note": "Off-camber trail torso stability + waist control"},
                     ],
                 },
                 "gym3": {
@@ -394,13 +394,14 @@ def main() -> None:
             ],
         },
         "tripwires": [
-            {"name": "Above-Neck Cold Guard", "status": "Mon-Tue <=148 bpm", "pill": "warn", "detail": "3-4d blocked nose + levocetirizine pushed RHR 60/60 (18-19 Dec) -> 57 (20 Dec). Zero Z4+ intensity until nose clears 100%."},
-            {"name": "Left ATFL Ankle", "status": "CLOSED (100%)", "pill": "pos", "detail": "Confirmed 100% pain-free 20 Dec after 21.3k HM, 5.5k run & 31.07k ride; keep 155+ spm cadence & Wed SL balance."},
-            {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "Upper lifts clean; mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
-            {"name": "Resting HR Gate", "status": "57 bpm (Cooling)", "pill": "warn", "detail": "Spiked 60/60 on 18-19 Dec during nasal cold -> cooled to 57 on 20 Dec (10h 11m sleep). Wait for <57 before tempo/Sun long."},
+            {"name": "Resting HR Gate (Tue 22 Dec)", "status": "63 bpm (REST TODAY)", "pill": "neg", "detail": "Spiked 57->63 (+10 vs 53) after Mon 5.12k (HR 161/178, Load 85) on 5h58m sleep + cold. Zero running Tue 22 Dec."},
+            {"name": "Jawai 25K (31 Jan) Kit", "status": "Vest Ready · NB Shoes", "pill": "pos", "detail": "Drive Rajkot->Jawai Sat 30 Jan. Mandatory: 1L hydration vest + phone + whistle. Wear firmer New Balance (no Novablast 5 on rocks)."},
+            {"name": "Left ATFL Ankle", "status": "CLOSED · Trail Guard", "pill": "pos", "detail": "100% pain-free 20 Dec; upgraded Wed Gym 2 w/ banded ankle inv/ev, barefoot clock balance & 3s downhill step-downs."},
+            {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "Mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
         ],
         "milestones": [
-            {"phase": "W52-Q1 (21 Dec-Mar)", "location": "Rajkot", "target": "W52 cold guard -> W53-63 Speed Ladder (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg + Jan Swim"},
+            {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "RHR reset -> 18 km Peak Sim (17 Jan) -> JAWAI 25K Trail (<2:40 aerobic, 1L vest, NB shoes)"},
+            {"phase": "W58-Q1 (1 Feb-Mid Mar)", "location": "Rajkot", "target": "Post-Jawai flush -> Speed Block (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg + Jan Swim"},
             {"phase": "Q2 (Apr-Jun 2027)", "location": "Germany", "target": "Reach ~82-83 kg · Road/Tri Bike (100 km ride, 28-30 km/h) · 30->40 km/wk · Sub-2:00 HM"},
             {"phase": "Q3 (Jul-Sep 2027)", "location": "Germany", "target": "Sub-50:00 10K · Olympic Distance Tri (1.5k / 40k / 10k) · 70-90 km steady bike"},
             {"phase": "Q4 (Oct-Dec 2027)", "location": "Germany", "target": "90 km Bike <3:00 (>=30 km/h / ~240-260W) · Optional Sub-4:00 FM only if green @ maintenance"},

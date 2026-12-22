@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | **W51 · Post-HM Decompression** | **14–20 Dec 2026** | `0–8 km` *(stairs + calf-raise gated)* | `2×35–40m` + Sun `60m` easy Z2 `Montra` spin | `2×` light upper/core (`RPE 6–7`) | Clear `845` HM load; fasted **Tue `15 Dec`** weigh-in |
 | **W52–W53 · Dec Pool Replacement** | **21 Dec–3 Jan** | **`20 → 23 km`** (`4` runs) | `2×40–45m` **Z2 `Montra` / stationary bike / rower** (swim-slot placeholders) + `60–75m` Sat `Montra` + alt Sun ride | Full `3×/wk` (`Upper` / `Lower Armor` / `Arms-Back`) | Start Path A cut (`~0.6–0.7 kg/wk`) + re-anchor strength & cramp armor |
-| **Q1 (`W54–W64`) · Rajkot Cut + Tri Base** | **4 Jan → ~Mid-Mar** | **`25 → 28–30 km/wk`** with strict **3:1 deloads** (`-30%` every 4th wk) | **Swimming OPENS (`2×/wk`, `40–45m` → `1.5–1.9 km` continuous)** + `2×/wk` `Montra` Z2 building to **`60–75 km`** | `3×/wk` progressive (`12–14` bicep sets/wk + weighted core) | Drop **`-5 to -6 kg`** cleanly before Germany while locking swim habit & calf armor |
+| **Q1 (`W54–W64`) · Rajkot Cut + Jawai 25K + Speed** | **4 Jan → ~Mid-Mar** | **`W54–56` Jawai Sim (`24→28 km`, peak `18 km` long)** → **`W57` Jawai `25K` (`31 Jan`)** → `W58` recovery → `W59–64` `26–30 km/wk` Speed | **Swimming OPENS (`2×/wk`, `40–45m` → `1.5–1.9 km`)** + `Montra` Z2 (`→ 60–75 km`) | `3×/wk` progressive (incl. **Gym 2 Ankle/Quad/Ham trail armor**) | Drop **`-5 to -6 kg`**, finish **Jawai `25K` `<2:40` cleanly (`31 Jan`)**, launch Feb speed |
 | **Q2 (`Apr–Jun 2027`, Germany)** | **Apr → Jun 2027** | Ramp at `~83–84 kg`: **`30 → 40 km/wk`** (3:1 deloads) | **Upgrade to Road/Tri Bike:** `45–60 km @ 28–30 km/h` aerobic + **first `100 km` Century**; `2–3×` swim | `2–3×/wk` strength maintenance | Finish `-7–8 kg` cut (`~82–83 kg`); hit **Sub-2:00 Half Marathon (`5:41/km`)** |
 | **Q3 (`Jul–Sep 2027`, Germany)** | **Jul → Sep 2027** | `38–44 km/wk` w/ threshold/VO2 focus | `70–90 km` steady aerobic (`29–31 km/h`) + brick runs; open-water swim `1.5–2.2 km` | `2×/wk` maintenance + armor | **Sub-50:00 10K (`5:00/km`)** + **Olympic Tri (`1.5k/40k/10k`)** |
 | **Q4 (`Oct–Dec 2027`, Gated)** | **Oct → Dec 2027** | **Gate:** `55–65 km/wk` FM build *ONLY if* all Q3 metrics green, else `35–42 km/wk` | Winter **90 km Bike Base (`<3:00` / `≥30 km/h` / `~240–260 W`)** + `2.2 km+` swim | `2×/wk` injury armor | Optional **Sub-4:00 Marathon** OR clean runway into **2028 Sub-6:00 IRONMAN 70.3** |
@@ -89,19 +89,19 @@
 | **5** | **Rope Tricep Pushdowns** | **3 × 10–12** | 60s | Lock elbows softly at ribs for overall arm size (`1–2 RIR`) |
 | **6** | **Heavy Kneeling Rope Cable Crunches** | **3 × 12–15** | 60s | Curl ribcage toward pelvis (don't hinge hips!), add weight weekly |
 
-### Gym 2 · Wed PM (`~55 min`) — Lower Cramp Armor + ATFL Shield + Deep Core
-*(Placed `≥72 hrs` clear before Sunday Long Run/Bike to eliminate `Km 15/19` calf & hamstring cramps!)*
+### Gym 2 · Wed PM (`~55 min`) — Trail Ankle, Quad, Hamstring & Calf Cramp Armor + Core
+*(Placed `≥72 hrs` clear before Sunday Long Run/Bike — built specifically to armor calves/hams vs `Km 15/19` cramping AND stabilize ankles/quads on Jawai's loose granite climbs/descents in road shoes!)*
 
 | # | Exercise | Sets × Reps | Rest | Purpose & Execution |
 |---|---|---|---|---|
-| **1** | **Leg Press *(Feet Shoulder-Width)*** | **3 × 8–10** | 120s | Quad power with **zero** barbell-on-shoulder external rotation (`2–3 RIR`) |
-| **2** | **Lying *or* Seated Leg Curl *(3-sec Lower)*** | **3 × 10–12** | 75s | **#1 armor vs `Km 19` hamstring cramps** (`2 RIR`) |
-| **3** | **Dumbbell Romanian Deadlift (RDL)** | **3 × 8–10** | 90s | Smooth hip hinge, feel hamstring stretch (`2–3 RIR`) |
-| **4** | **Bulgarian Split Squat *(DBs Light-Mod)*** | **2 × 8 / leg** | 75s | Fixes side-to-side imbalance & stabilizes pelvis (`2–3 RIR`) |
+| **1** | **Leg Press *(Feet Shoulder-Width)*** | **3 × 8–10** | 120s | Quad power without barbell shoulder strain (`2–3 RIR`) |
+| **2** | **Lying *or* Seated Leg Curl *(3-sec Lower)*** | **3 × 10–12** | 75s | **#1 hamstring armor** (`Km 19` cramps + steep trail climb drive, `2 RIR`) |
+| **3** | **Dumbbell Romanian Deadlift (RDL)** | **3 × 8–10** | 90s | Posterior-chain & hamstring eccentric durability (`2–3 RIR`) |
+| **4** | **Bulgarian Split Squat *or* 3s-Eccentric Step-Downs** | **3 × 8 / leg** | 75s | **Downhill quad braking** + single-leg hip/knee tracking on uneven granite (`2–3 RIR`) |
 | **5a** | **Standing Straight-Knee Calf Raises** | **3 × 12–15** | 60s | **2-sec pause at full bottom stretch** (gastrocnemius cramp armor) |
-| **5b** | **Seated Bent-Knee Calf Raises** | **3 × 15** | 60s | **Targets soleus** (carries ~60%+ of distance-running load!) |
-| **6** | **Tibialis Wall Raises + Barefoot SL Balance** | **2 × 15–20** + **2 × 20s** | 45s | Shin & left ATFL ankle proprioception protection |
-| **7** | **Cable Pallof Press + Ab Wheel Rollouts** | **3 × 10/side** + **3 × 8–12** | 60s | Deep core corset keeps posture upright late in races & slims waist |
+| **5b** | **Seated Bent-Knee Calf Raises** | **3 × 15** | 60s | **Targets soleus** (~60%+ of distance-running & trail uphill load) |
+| **6** | **Banded Ankle Inv/Ev + Tibialis + Barefoot Clock Balance** | **2 × 15/way** + **2×25s** | 45s | **Direct lateral ATFL & non-trail-shoe ankle stability** on rocky terrain |
+| **7** | **Cable Pallof Press + Ab Wheel Rollouts** | **3 × 10/side** + **3 × 8–12** | 60s | Deep core stability on off-camber trail surfaces + waist tightening |
 
 ### Gym 3 · Fri PM (`~55 min`) — Back Width, Delts, Biceps #2 + Lower Abs
 | # | Exercise | Sets × Reps | Rest | Cue & Target Effort |
@@ -117,19 +117,20 @@
 
 ---
 
-## 6 · Q1 Speed & Durability Running Progression (`W52–W63` · `21 Dec → Mid-Mar 2027`)
+## 6 · Q1 Running Progression: Jawai Trail `25K` (`31 Jan`) → Speed Block (`W52–W64`)
 
-> **Why this structure:** Watch cardio (`VO2max 59`, `LTHR 189`) already outpaces tissue durability (`12.1 km/wk` HM avg, `6:25/km` live LT pace, `Km 15/19` cramps, `92.8 kg`). While cutting `~0.6–0.7 kg/wk` on Path A (`-15–20 s/km` speed dividend as weight drops toward `~83–85 kg`), run **strictly 1 Tuesday quality workout + Saturday strides + progressive Sunday finishes** (`0` double-speed weeks in a calorie deficit), protected by `Wed PM` Lower Cramp Armor.
+> **Why this sequence (`2026-12-22`):** Watch cardio (`VO2max 59`, `LTHR 189`) outpaces tissue durability (`12.1 km/wk` HM avg, `6:25/km` LT pace, `Km 15/19` cramps, `92.8 kg`), and **`Jawai Trail Run 25K` (`Sun 31 Jan`, `25.12 km`, `~213–260m` rocky gain, `85%` trail)** sits just **`5.5` weeks out**. Build trail leg durability + `18 km` long-run bridge first (`W53–W57`, racing Jawai aerobically **`<2:40`** in **New Balance shoes + `1L` hydration vest**, *never* soft `Novablast 5` on granite), recover `W58`, then unleash the **Feb–Mar Fast `10K`/`HM` Speed Block (`W59–W64`)** cleanly before Germany!
 
-| Phase | Weeks & Dates | Run Km | **Tue Quality Session** *(1×/wk Hard Cap)* | **Wed / Sat Easy** & **Sun Long Anchor** | Primary Speed Goal |
+| Phase | Weeks & Dates | Run Km | **Tue Focus** *(1×/wk Hard Cap)* | **Wed / Sat Easy** & **Sun Long Anchor** | Phase Goal |
 |---|---|---:|---|---|---|
-| **0 · Cold Clear** | **`W52`** (`21–27 Dec`) | `20 km` | **`4.5 km` Easy `<148 bpm`** *(zero hard work until cold clears & RHR `<57`)* | **Wed:** `5k` · **Sat:** `3.5k` easy · **Sun:** `60m` Bike + `7k` Easy | Clear nasal URI + open `Wed Gym 2` (`2` starter sets) |
-| **1 · Turnover** | **`W53–W54`** (`28 Dec–10 Jan`) | `22 → 25 km` | `5–6 km` easy + **`6 × 20s` crisp strides (`~4:30–4:45/km`, `60s` walk rec)** | **Wed:** `5–6k` · **Sat:** `4k` easy + strides · **Sun:** `9–11k` Z2 (`<156 bpm`) | Neuromuscular leg speed & `165+ spm` cadence with `0` lactic strain |
-| **2 · Threshold + 10K Gears** | **`W55–W56`** (`11–24 Jan`) | `27 → 29 km` | **Alternating Weeks:**<br>• **W55 (`10K` VO2):** `12m` WU + **`6 × 2m @ 4:55–5:05/km`** (`2m` jog) + CD<br>• **W56 (`HM` Cruise):** `15m` WU + **`4–5 × 1 km @ 5:25–5:35/km`** (`90s` rec) + CD | **Wed:** `6k` easy (`<154`) · **Sat:** `4.5k` easy + strides · **Sun:** `12–13 km` Z2 w/ **final `2 km @ 5:50–6:05/km`** *(gel + Electral)* | Push LT pace `<5:45/km` & cure `Km 9+` race fade |
-| **3 · Deload** | **`W57`** (`25–31 Jan`) | `~21 km` | **Easy + `4×15s` strides ONLY** *(3:1 deload + `PATTERNS.md` rescan)* | **Sat:** `3.5k` easy · **Sun:** `60–75 km` `Montra` Z2 ride (`0` run impact) | Full tissue & tendon consolidation before faster Feb block |
-| **4 · Speed Extension** | **`W58–W60`** (`1–21 Feb`) | `26 → 30 km` | **Alternating Weeks:**<br>• **Cruise Tempo:** **`3 × 2 km @ 5:20–5:30/km`** or **`20–25m` @ `5:25/km`**<br>• **Sub-50 `10K` Repeats:** **`5 × 1 km @ 4:50–5:00/km`** (`90s` rec) | **Wed:** `6k` easy · **Sat:** `4–5k` easy + strides · **Sun:** `13–14 km` Z2 w/ **final `3 km @ 5:40–5:55/km`** | Lock aerobic durability at `Sub-2 HM` & `Sub-50 10K` speeds |
-| **5 · Deload + Benchmark** | **`W61–W63`** (`22 Feb–Mid Mar`) | `22 → 28 km` | **`W61` Deload (`21 km`)** → `W62–W63` (`28–30 km`) + **5K Time Trial (`23:30–24:15`, `~4:45/km`)** | Easy Sat (`4k`) + Long Sun (`12–14 km` or `Montra` brick) | Validate **`Sub-50 10K`** readiness @ `~85–86 kg` ahead of Germany |
+| **0 · Recovery / RHR `63` Reset** | **`W52`** (`21–27 Dec`) | `~16–19 km` | **Tue `22 Dec` REST** (`RHR 63` spike post-Mon `5.12k`) | **Wed:** `0–4k` `<148` + Gym 2 (`2` sets) · **Sat:** `3.5–4k` easy · **Sun:** `45–60m` Bike + `7–8k` Easy | Clear nasal cold & drop RHR `<57 bpm` |
+| **1 · Trail Turnover + Vest** | **`W53`** (`28 Dec–3 Jan`) | `21–22 km` | `5–6 km` easy + **`6 × 20s` crisp hill/flat strides** | **Wed:** `5k` + Gym 2 · **Sat:** `4k` easy · **Sun:** **`10–11 km`** dirt/gravel loop *(wear `1L` vest!)* | Unlock fast-twitch form & shake down hydration vest |
+| **2 · Jawai Hill & Distance Bridge** | **`W54–W55`** (`4–17 Jan`) | `24 → 28 km` | • **W54:** `5 × 60s` hill charges (walk down)<br>• **W55:** `3 × 8m` rolling steady (`5:35–5:45/km`) | **Wed:** `5–6k` + Gym 2 (`3` sets) · **Sat:** `4–5k` easy · **Sun:** `13–14 km` (`W54`) → **`17–18 km` Peak Trail Sim (`W55`)** | Reach **`18 km`** fueled (`gel + Electral`), build uphill/downhill toughness |
+| **3 · Sharpen + Taper (`Race Wk`)** | **`W56–W57`** (`18–31 Jan`) | `23 → 10k + 25.1k` | • **W56:** `4 × 1 km @ 5:25–5:35/km` (`90s` rec)<br>• **W57:** `5 km` easy + `4×15s` strides *(Tue)* | • **W56 Sun:** `13 km` easy-steady<br>• **W57 Sat `30 Jan`:** Drive Rajkot→Jawai (`3:00 PM` Bib/kit check, **0 run**)<br>• **Sun `31 Jan`: JAWAI `25K` (`06:30 AM`, Aerobic `<2:40`)** | Arrive fresh (`W57` cut-pause `Thu 28–Sun 31`), protect ATFL (`NB shoes`, hike steep rocks), finish strong **`<2:40`** |
+| **4 · Post-Jawai Decompression** | **`W58`** (`1–7 Feb`) | `12–14 km` | **0 km Tue** (`Mon–Tue` Z1–Z2 spin flush only) | `3` short easy jogs (`3.5–5 km`); **0** lower-body gym until RHR `<56` | Absorb `25.1 km` trail eccentric load cleanly |
+| **5 · Speed Extension + Benchmark** | **`W59–W64`** (`8 Feb–Mid Mar`) | `26 → 30 km` *(3:1 deload `W61`)* | **Alt Wks:**<br>• **`10K` VO2:** `6 × 2m @ 4:55–5:05/km` / `5×1k @ 4:50–5:00`<br>• **LT Cruise:** `3 × 2 km @ 5:20–5:30/km` → **`5K TT (~23:30–24:15)`** | **Wed:** `6k` easy · **Sat:** `4–5k` easy + strides · **Sun:** `12–14 km` Z2 w/ **last `3 km @ 5:40–5:55/km`** | Convert lighter BW (`~85–86 kg`) + trail strength into **`Sub-50 10K`** & **`Sub-2 HM`** speed |
 
 - **Non-Negotiable Execution Rules:**
-  1. **Easy Days Stay Strictly Easy (`Wed`, `Sat`):** Cap HR `<152–154 bpm`; grey-zone hero runs on Wednesday/Saturday kill Tuesday speed and sabotage Wednesday evening calf armor.
-  2. **Abort / Downgrade Trigger:** If Wed Gym 2 leg DOMS lingers to Friday OR RHR hits `≥60 bpm` ×2 days, drop Tuesday to `6×20s` strides or straight easy (`never` force track splits on cramped/tired calves).
+  1. **Easy Days Stay Strictly Easy (`Wed`, `Sat`):** Cap HR `<152–154 bpm`; grey-zone runs on Wednesday/Saturday kill Tuesday work and sabotage Wednesday evening leg armor.
+  2. **Abort / Downgrade Trigger:** If Wed Gym 2 leg DOMS lingers to Friday OR RHR hits `≥60 bpm` ×2 days, drop Tue/Sun intensity immediately (`never` force splits on spiked RHR or sore calves).
+  3. **Jawai Footwear & Kit Rule:** Wear your firmer **New Balance** shoes (verified ATFL-clean) rather than high-stack `Novablast 5` on loose granite; race-check **`1L` hydration vest + charged phone + whistle** before departing Rajkot `Sat 30 Jan`.

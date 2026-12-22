@@ -4,39 +4,39 @@
   "sessions": [
     {
       "day": "Mon",
-      "discipline": "bike",
-      "duration_min": 35,
-      "target_pace": null,
-      "target_zone": "Zone 1-2 (<138 bpm, guarded)",
-      "purpose": "AM Bike #1: Dec pool-slot easy flush",
-      "notes": "Easy Montra or stationary spin while nasal congestion clears; stop if below-neck symptoms appear."
+      "discipline": "run",
+      "duration_min": 38,
+      "target_pace": "7:29/km",
+      "target_zone": "DONE: 5.12 km (HR 161/178, Load 85)",
+      "purpose": "DONE AM Run 1: 5.12 km (Track 1797817477)",
+      "notes": "Completed on 5h 58m sleep (VO2max 59 held); drove Tue AM RHR spike to 63 bpm."
     },
     {
       "day": "Mon",
       "discipline": "strength",
-      "duration_min": 50,
+      "duration_min": 25,
       "target_pace": null,
-      "target_zone": "RPE 6 (2 RIR, shoulder prep)",
-      "purpose": "PM Gym 1 (Upper): Push/Pull + Biceps #1",
-      "notes": "Mandatory 5m shoulder warmup; neutral 30d incline DB press, chest-supported row, fly, EZ/cable curls (4 sets), rope pushdowns, cable crunches."
+      "target_zone": "DONE: HR 103/135 (Load 4)",
+      "purpose": "DONE PM Gym 1: Upper quick session (Track 1797852084)",
+      "notes": "Completed clean evening lift."
     },
     {
       "day": "Tue",
-      "discipline": "run",
-      "duration_min": 33,
-      "target_pace": "7:10-7:30/km",
-      "target_zone": "Strictly Easy (<148 bpm, zero surges)",
-      "purpose": "Illness-guarded Run 1 (4.5 km) + 10m ATFL balance",
-      "notes": "Quality work swapped to easy aerobic per blocked-nose guard; lock crisp 155+ spm cadence + barefoot SL balance."
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "REST FIREWALL (RHR 63 bpm)",
+      "purpose": "RHR 63 bpm Recovery Reset — Zero Running",
+      "notes": "Morning RHR spiked +6 (57->63) after Mon 85 Load on <6h sleep. Rest, fluids, 155g protein, lights out <=23:15."
     },
     {
       "day": "Wed",
       "discipline": "run",
-      "duration_min": 36,
-      "target_pace": "7:05-7:25/km",
-      "target_zone": "Easy (<152 bpm, 155+ spm)",
-      "purpose": "AM Run 2 (5.0 km easy aerobic)",
-      "notes": "Calm conversational aerobic rhythm; stay >=8h clear before PM lower gym."
+      "duration_min": 30,
+      "target_pace": "7:15-7:35/km",
+      "target_zone": "Gated Easy (<148 bpm if RHR <58)",
+      "purpose": "Gated AM Run 2: 4.0 km easy (skip if RHR >=58)",
+      "notes": "Execute ONLY if morning RHR drops <58 bpm and congestion eases; otherwise save energy for PM Gym 2."
     },
     {
       "day": "Wed",
@@ -44,8 +44,8 @@
       "duration_min": 50,
       "target_pace": null,
       "target_zone": "RPE 6 (2 starter sets/lift, 3-4 RIR)",
-      "purpose": "PM Gym 2 (Armor): Lower Cramp Armor (2 sets)",
-      "notes": "W52-53 starter dose: 2 sets/lift, zero failure. Leg press, 3s-ecc leg curl, DB RDL, split squat, straight + seated calves, tibialis, Pallof + Ab wheel."
+      "purpose": "PM Gym 2 (Trail Armor): Ankle, Quad, Ham & Calf Strength",
+      "notes": "2 starter sets/lift: Leg Press, 3s-ecc Leg Curl, DB RDL, Split Squat/Step-Downs, Straight+Seated Calves, Banded Ankle Inv/Ev + Clock Balance, Core."
     },
     {
       "day": "Thu",
