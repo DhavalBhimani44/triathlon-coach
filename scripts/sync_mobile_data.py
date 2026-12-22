@@ -395,12 +395,12 @@ def main() -> None:
         },
         "tripwires": [
             {"name": "Resting HR Gate (Tue 22 Dec)", "status": "63 bpm (REST TODAY)", "pill": "neg", "detail": "Spiked 57->63 (+10 vs 53) after Mon 5.12k (HR 161/178, Load 85) on 5h58m sleep + cold. Zero running Tue 22 Dec."},
-            {"name": "Jawai 25K (31 Jan) Kit", "status": "Vest Ready · NB Shoes", "pill": "pos", "detail": "Drive Rajkot->Jawai Sat 30 Jan. Mandatory: 1L hydration vest + phone + whistle. Wear firmer New Balance (no Novablast 5 on rocks)."},
+            {"name": "Jawai 25K (31 Jan)", "status": "REGISTERED · 31 Jan", "pill": "pos", "detail": "Drive Rajkot->Jawai Sat 30 Jan. Mandatory: 1L hydration vest + phone + whistle. Wear firmer New Balance (no Novablast 5 on rocks)."},
             {"name": "Left ATFL Ankle", "status": "CLOSED · Trail Guard", "pill": "pos", "detail": "100% pain-free 20 Dec; upgraded Wed Gym 2 w/ banded ankle inv/ev, barefoot clock balance & 3s downhill step-downs."},
             {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "Mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
         ],
         "milestones": [
-            {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "RHR reset -> 18 km Peak Sim (17 Jan) -> JAWAI 25K Trail (<2:40 aerobic, 1L vest, NB shoes)"},
+            {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "RHR reset -> 18 km Peak Sim (17 Jan) -> JAWAI 25K REGISTERED (<2:40 aerobic, 1L vest, NB shoes)"},
             {"phase": "W58-Q1 (1 Feb-Mid Mar)", "location": "Rajkot", "target": "Post-Jawai flush -> Speed Block (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg + Jan Swim"},
             {"phase": "Q2 (Apr-Jun 2027)", "location": "Germany", "target": "Reach ~82-83 kg · Road/Tri Bike (100 km ride, 28-30 km/h) · 30->40 km/wk · Sub-2:00 HM"},
             {"phase": "Q3 (Jul-Sep 2027)", "location": "Germany", "target": "Sub-50:00 10K · Olympic Distance Tri (1.5k / 40k / 10k) · 70-90 km steady bike"},

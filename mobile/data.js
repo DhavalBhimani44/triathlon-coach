@@ -1088,8 +1088,8 @@ window.COACH_DATA = {
       "detail": "Spiked 57->63 (+10 vs 53) after Mon 5.12k (HR 161/178, Load 85) on 5h58m sleep + cold. Zero running Tue 22 Dec."
     },
     {
-      "name": "Jawai 25K (31 Jan) Kit",
-      "status": "Vest Ready \u00b7 NB Shoes",
+      "name": "Jawai 25K (31 Jan)",
+      "status": "REGISTERED \u00b7 31 Jan",
       "pill": "pos",
       "detail": "Drive Rajkot->Jawai Sat 30 Jan. Mandatory: 1L hydration vest + phone + whistle. Wear firmer New Balance (no Novablast 5 on rocks)."
     },
@@ -1110,7 +1110,7 @@ window.COACH_DATA = {
     {
       "phase": "W52-W57 (21 Dec-31 Jan)",
       "location": "Rajkot -> Jawai",
-      "target": "RHR reset -> 18 km Peak Sim (17 Jan) -> JAWAI 25K Trail (<2:40 aerobic, 1L vest, NB shoes)"
+      "target": "RHR reset -> 18 km Peak Sim (17 Jan) -> JAWAI 25K REGISTERED (<2:40 aerobic, 1L vest, NB shoes)"
     },
     {
       "phase": "W58-Q1 (1 Feb-Mid Mar)",

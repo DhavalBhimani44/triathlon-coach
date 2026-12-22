@@ -53,8 +53,8 @@ injury windows. Chronological. Past entries are kept, not deleted — they are t
   - **Coaching Mandate:** Attend Expo on **Friday 11 Dec** so Saturday 12 Dec stays 100% off feet before race morning.
 - **2026-12-13 — RACE DAY: Pune Half Marathon (SPPU, Pune) — Locked Strategy: `1:58:59` Negative Split (`5:37/km` Half 1 → `5:33/km` Half 2 · Target: `1:58:34–1:58:50`). Reporting: `03:30 AM` · Flag-Off: `04:30 AM`.** See `plans/HM_RACE_PLAN.md` & `plans/2026-W50_HM-w16_plan.md`.
 - **2026-12-21 to 2026-12-27 — `W52` (`TRI-w02`) Illness-Guarded Path A Kickoff (Normal Full Week in Rajkot):** Mon `21 Dec` `5.12 km` (`HR 161/178`, `Load 85`) + Gym 1 (`25:04`) executed on `5h 58m` sleep → **`Tue 22 Dec` morning RHR spiked to `63 bpm` (`+6` vs `57`)**, triggering mandatory **Tue Rest Firewall (`0` run)**.
-- **2026-12-31 (Deadline) — Registration Cutoff (`11:59 PM IST`) for Jawai Trail Run `25K` (`₹2,500`):** Verify live `AllEvents` availability / organizer confirmation (`jawaitrailrun@gmail.com`) before paying non-refundable entry.
-- **2027-01-30 to 2027-01-31 (`W57` Weekend) — RACE #2: JAWAI TRAIL RUN `25K` (`Aaramgah Jawai Resort & Spa`, Rajasthan · Aerobic Target `<2:40`):**
+- **2027-01-30 to 2027-01-31 (`W57` Weekend) — RACE #2 (REGISTERED ✅): JAWAI TRAIL RUN `25K` (`Aaramgah Jawai Resort & Spa`, Rajasthan · Aerobic Target `<2:40`):**
+  - **Status:** Registered & confirmed (`2026-12-22`, Dhaval direct).
   - **Sat `30 Jan`:** Drive personal car Rajkot → Jawai (`~460–500 km`, morning start w/ 2h stretch stops, **0 run**), `3:00 PM` Bib pickup + mandatory kit check (`1L` vest, phone, whistle), `6:30 PM` briefing.
   - **Sun `31 Jan`:** `05:45 AM` report · **`06:30 AM` Flag-off** (`25.12 km`, `~213–260m` climb, `85%` trail, `5:00h` cutoff). Wear firmer **New Balance** shoes (no soft `Novablast 5` on granite).
 - **2026-12-21 to ~2027-03 — Q1 Rajkot Ramp & Recomp (`plans/HYBRID_RECOMP_PLAN.md` §3–6):** `W53–W57` Jawai `25K` bridge (`18 km` peak sim) → `W58` post-Jawai decompression → `W59–W64` `Sub-50 10K` / `Sub-2 HM` speed block + `-5 to -6 kg` cut + Jan swimming + `Montra` Z2.
