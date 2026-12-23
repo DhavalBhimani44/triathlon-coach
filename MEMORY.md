@@ -11,7 +11,7 @@
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
 > **Runs on watch: 36.**
 > Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796) · **Longest bike ride to date: 31.07 km** (17 Dec 2026, track 1797510407).
-> **Current Health Status (`23 Dec` `W52` Day 3):** Nasal blockage **"almost cleared"** (`Wed 23 Dec` AM); `Tue 22 Dec` rested cleanly after `RHR 63` morning spike (`23 Dec` `daily_summary` not yet synced). **Left ATFL ankle CLOSED (`100%` pain-free)**; **Right shoulder OPEN (`95%` stiff — 5m warmups & neutral grips `W52–W53`)**. Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, car travel Sat `30 Jan`, `<2:40` floor / `<2:30` stretch if locked, `1L` vest, firmer New Balance shoes)**.
+> **Current Health Status (`23 Dec` `W52` Day 3):** Morning RHR dropped cleanly **`63 → 56 bpm`** (`Dhaval-reported 23 Dec AM`; `zepp_daily_summary` returned empty) and nasal blockage is **"almost cleared"**. `Tue 22 Dec` rested cleanly off `63 bpm`. **Left ATFL ankle CLOSED (`100%` pain-free)**; **Right shoulder OPEN (`95%` stiff — 5m warmups & neutral grips `W52–W53`)**. Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, car travel Sat `30 Jan`, `<2:40` floor / `<2:30` stretch if locked, `1L` vest, firmer New Balance shoes)**.
 
 ---
 

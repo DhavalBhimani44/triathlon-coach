@@ -21,11 +21,11 @@ window.COACH_DATA = {
     "maxHrObserved": 200,
     "proteinFloorG": 150,
     "latestSleep": {
-      "date": "2026-12-22",
-      "durationLabel": "7h 49m",
+      "date": "2026-12-23",
+      "durationLabel": "7h 49m (22 Dec)",
       "window": "00:13 -> 08:15",
       "score": 75,
-      "rhrBpm": 63
+      "rhrBpm": 56
     }
   },
   "vo2maxHistory": [
@@ -1097,10 +1097,10 @@ window.COACH_DATA = {
   },
   "tripwires": [
     {
-      "name": "Cold Recovery + HR Cap",
-      "status": "Nose ~Clear \u00b7 Run #36",
+      "name": "Cold Recovery + RHR Gate",
+      "status": "56 bpm \u00b7 Run #36",
       "pill": "pos",
-      "detail": "Wed 4.01k done (Km 4 hit 173-181 bpm); nasal blockage almost cleared. Keep Sat/Sun strictly <152 bpm."
+      "detail": "RHR dropped 63->56 (23 Dec reported) & nose almost cleared; Wed 4.01k done (Km 4 hit 173-181 bpm). Keep Sat/Sun <152 bpm."
     },
     {
       "name": "Jawai 25K (31 Jan)",
