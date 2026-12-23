@@ -3,15 +3,15 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-22 (**`Tue 22 Dec` RHR `63 bpm` Rest Firewall!** Mon `21 Dec` `5.12 km` `Track 1797817477` `HR 161/178` `Load 85` on `5h 58m` sleep + Gym 1 `25:04`; **`Jawai Trail Run 25K` (`Sun 31 Jan 2027`, `<2:40` aerobic) integrated** into `W53–W58` + **Gym 2 upgraded w/ Ankle/Quad/Ham trail armor**)
+**Last updated:** 2026-12-23 (**`Wed 23 Dec` AM Run #36 Audited (`Track 1797992119`):** `4.01 km` in `29:29`, `7:20/km`, `HR 157/181`, `Load 64`, `VO2max 59` held, **`LTHR 188 bpm / 6:25/km`**; athlete reports *"almost nasal blockage is cleared"*; `Tue 22 Dec` rested cleanly off `RHR 63 bpm`; pending athlete confirmation on locking `30–35 km/wk` Sub-2:30 Jawai `25K` ramp)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
-> LTHR **189** (live `zepp_training_thresholds` `2026-12-16`, `6:25/km`; VO2max **59**, NEW ALL-TIME WATCH HIGH updated `2026-12-16`).
-> Weight **92.8 kg** (live fetch `2026-12-15T04:12:59Z`; `BMI 27.7`; includes 48h post-HM water/inflammation vs `90.8 kg` `03 Nov` -> Path A `-7–8 kg` target **`~85.0 kg`**) · HRmax observed **200** · Zones (live watch `16 Dec`): recovery 123–153 · aerobic 153–167 · threshold 167–176 · max 188+.
+> LTHR **188** (live `zepp_training_thresholds` `2026-12-23`, `6:25/km`; VO2max **59**, all-time watch high held across `36` runs).
+> Weight **92.8 kg** (live fetch `2026-12-15T04:12:59Z`; `BMI 27.7`; includes 48h post-HM water/inflammation vs `90.8 kg` `03 Nov` -> Path A `-7–8 kg` target **`~85.0 kg`**) · HRmax observed **200** · Zones (live watch `21–23 Dec`): recovery 122–153 · aerobic 153–166 · threshold 166–175 · max 187+.
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
-> **Runs on watch: 35.**
+> **Runs on watch: 36.**
 > Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796) · **Longest bike ride to date: 31.07 km** (17 Dec 2026, track 1797510407).
-> **Current Health Status (`22 Dec` `W52` Day 2):** Morning **RHR spiked to `63 bpm`** (`+6` vs `57` Mon) after running `5.12 km` (`HR 161/178`, `Load 85`) on `5h 58m` sleep during tail of nasal cold → **`Tue 22 Dec` = STRICT REST (`0` run)**. **Left ATFL ankle CLOSED (`100%` pain-free)**; **Right shoulder OPEN (`95%` stiff — 5m warmups & neutral grips `W52–W53`)**. Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, car travel Sat `30 Jan`, `<2:40` aerobic, `1L` vest, firmer New Balance shoes)**.
+> **Current Health Status (`23 Dec` `W52` Day 3):** Nasal blockage **"almost cleared"** (`Wed 23 Dec` AM); `Tue 22 Dec` rested cleanly after `RHR 63` morning spike (`23 Dec` `daily_summary` not yet synced). **Left ATFL ankle CLOSED (`100%` pain-free)**; **Right shoulder OPEN (`95%` stiff — 5m warmups & neutral grips `W52–W53`)**. Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, car travel Sat `30 Jan`, `<2:40` floor / `<2:30` stretch if locked, `1L` vest, firmer New Balance shoes)**.
 
 ---
 

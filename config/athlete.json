@@ -2,12 +2,12 @@
   "_comment": "LTHR IS NOW FETCHABLE: use mcp__zepp__zepp_training_thresholds. These values are a cache/fallback only - the weekly report must fetch live.",
   "_run_days_deprecated_note": "Deprecated 2026-09-13 in favor of the latest plans/YYYY-Www_<BLOCK>-w<NN>_plan.json, which covers every discipline, not only running. This field is kept as a fallback for the weekly-analyst's volume-target calculation only until the weekly-planner has produced its first plan.json.",
   "_known_disruptions_deprecated_note": "Deprecated 2026-09-13 in favor of plans/CALENDAR.md (events) and plans/INJURY_LOG.md (injuries specifically). This array is kept for history and as the seed those files were built from \u2014 new events should be added to CALENDAR.md/INJURY_LOG.md, not here.",
-  "lthr": 189,
-  "lthr_updated": "2026-12-16",
-  "lthr_source": "zepp_training_thresholds live fetch (2026-12-16, track 1797425992, 5.50km Rajkot): 189 bpm, threshold pace 6:25/km (385 s/km)",
+  "lthr": 188,
+  "lthr_updated": "2026-12-23",
+  "lthr_source": "zepp_training_thresholds live fetch (2026-12-23, track 1797992119, 4.01km Rajkot): 188 bpm, threshold pace 6:25/km (385 s/km)",
   "vo2max": 59,
-  "vo2max_updated": "2026-12-16",
-  "vo2max_source": "zepp_training_thresholds live fetch (2026-12-16, track 1797425992, 5.50km in Rajkot) - 59 is NEW ALL-TIME watch high",
+  "vo2max_updated": "2026-12-23",
+  "vo2max_source": "zepp_training_thresholds live fetch (2026-12-23, track 1797992119, 4.01km Rajkot) - holds 59 all-time watch high",
   "_vo2max_comment": "Added 2026-09-27 (Dhaval's request), corrected same day once he supplied the verified run-by-run table: VO2max is tracked in its OWN vo2max_history array below (NOT nested in lthr_history) because it updates on every outdoor run (13 runs, 2026-08-08 to present) while lthr_history only has an entry when the LTHR estimate itself changes/re-confirms (11 entries) -- two run dates (2026-08-08, 2026-09-18) never produced an lthr_history entry at all, so nesting vo2max there would silently drop those two readings. Backfill below is Dhaval's own verified table from zepp-app-mcp's raw workout_history data, not inferred from report prose. [2026-10-04 correction: 2026-09-18 DOES appear in the live LTHR history (172, 5:34/km) and is now carried in lthr_history; only 2026-08-08 has no LTHR estimate (runs_without_an_estimate: 1). The separate-array design is unchanged and still correct.]",
   "lthr_validation": {
     "_comment": "RESOLVED 2026-09-13. Originally written 2026-08-30 when the stored lthr was deliberately left at a contradicted 166 pending live confirmation. Superseded once zepp_training_thresholds (added 2026-08-30) started returning 173 directly -- the top-level lthr field has read 173 since then. Keeping this block for history rather than deleting it.",
@@ -22,8 +22,8 @@
   "weight_kg": 92.8,
   "run_target_total": 60,
   "run_target_deadline": "2026-12-13",
-  "runs_completed_on_watch": 35,
-  "runs_completed_asof": "2026-12-21",
+  "runs_completed_on_watch": 36,
+  "runs_completed_asof": "2026-12-23",
   "longest_run_km": 21.3,
   "run_target_streak_weeks": 2,
   "run_days": {
@@ -241,6 +241,18 @@
       "lthr_bpm": 189,
       "threshold_pace": "6:25/km",
       "source": "track 1797425992 5.50km Rajkot recovery run"
+    },
+    {
+      "date": "2026-12-21",
+      "lthr_bpm": 189,
+      "threshold_pace": "6:32/km",
+      "source": "track 1797817477 5.12km Rajkot morning run"
+    },
+    {
+      "date": "2026-12-23",
+      "lthr_bpm": 188,
+      "threshold_pace": "6:25/km",
+      "source": "track 1797992119 4.01km Rajkot morning run"
     }
   ],
   "vo2max_history": [
@@ -453,6 +465,12 @@
       "value": 59,
       "distance_km": 5.12,
       "track_id": "1797817477"
+    },
+    {
+      "date": "2026-12-23",
+      "value": 59,
+      "distance_km": 4.01,
+      "track_id": "1797992119"
     }
   ],
   "_vo2max_history_source": "Dhaval's own zepp-app-mcp source + a direct query of his Zepp account's workout_history for every outdoor_running record to date (13 runs, 2026-08-08 to 2026-09-27), supplied 2026-09-27. Field origin: summary.VO2_max on each run record (COMMON_FIELDS in workouts.py); zepp_training_thresholds (server.py:338-343) takes the latest running record's value. Update every week: after the weekly run, append the new (date, value, distance_km, track_id) row rather than only overwriting the top-level vo2max/vo2max_updated fields -- the top-level fields are the current snapshot, this array is the full trajectory.",

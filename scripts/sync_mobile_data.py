@@ -161,7 +161,7 @@ def main() -> None:
     )
 
     dataset = {
-        "syncedAsOf": "2026-12-22",
+        "syncedAsOf": "2026-12-23",
         "athlete": {
             "name": "Dhaval",
             "age": 22,
@@ -394,7 +394,7 @@ def main() -> None:
             ],
         },
         "tripwires": [
-            {"name": "Resting HR Gate (Tue 22 Dec)", "status": "63 bpm (REST TODAY)", "pill": "neg", "detail": "Spiked 57->63 (+10 vs 53) after Mon 5.12k (HR 161/178, Load 85) on 5h58m sleep + cold. Zero running Tue 22 Dec."},
+            {"name": "Cold Recovery + HR Cap", "status": "Nose ~Clear · Run #36", "pill": "pos", "detail": "Wed 4.01k done (Km 4 hit 173-181 bpm); nasal blockage almost cleared. Keep Sat/Sun strictly <152 bpm."},
             {"name": "Jawai 25K (31 Jan)", "status": "REGISTERED · 31 Jan", "pill": "pos", "detail": "Drive Rajkot->Jawai Sat 30 Jan. Mandatory: 1L hydration vest + phone + whistle. Wear firmer New Balance (no Novablast 5 on rocks)."},
             {"name": "Left ATFL Ankle", "status": "CLOSED · Trail Guard", "pill": "pos", "detail": "100% pain-free 20 Dec; upgraded Wed Gym 2 w/ banded ankle inv/ev, barefoot clock balance & 3s downhill step-downs."},
             {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "Mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},

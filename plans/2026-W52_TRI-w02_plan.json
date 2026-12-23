@@ -32,11 +32,11 @@
     {
       "day": "Wed",
       "discipline": "run",
-      "duration_min": 30,
-      "target_pace": "7:15-7:35/km",
-      "target_zone": "Gated Easy (<148 bpm if RHR <58)",
-      "purpose": "Gated AM Run 2: 4.0 km easy (skip if RHR >=58)",
-      "notes": "Execute ONLY if morning RHR drops <58 bpm and congestion eases; otherwise save energy for PM Gym 2."
+      "duration_min": 29,
+      "target_pace": "7:20/km",
+      "target_zone": "DONE: 4.01 km (HR 157/181, Load 64)",
+      "purpose": "DONE AM Run 2: 4.01 km comeback (Track 1797992119)",
+      "notes": "Splits 7:18/8:02/7:24/6:38; nasal blockage almost cleared. Keep Sat/Sun strictly <152 bpm."
     },
     {
       "day": "Wed",
