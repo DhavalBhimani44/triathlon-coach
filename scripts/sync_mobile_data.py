@@ -394,13 +394,13 @@ def main() -> None:
             ],
         },
         "tripwires": [
-            {"name": "Cold Recovery + RHR Gate", "status": "56 bpm · Run #36", "pill": "pos", "detail": "RHR dropped 63->56 (23 Dec reported) & nose almost cleared; Wed 4.01k done (Km 4 hit 173-181 bpm). Keep Sat/Sun <152 bpm."},
-            {"name": "Jawai 25K (31 Jan)", "status": "REGISTERED · 31 Jan", "pill": "pos", "detail": "Drive Rajkot->Jawai Sat 30 Jan. Mandatory: 1L hydration vest + phone + whistle. Wear firmer New Balance (no Novablast 5 on rocks)."},
+            {"name": "Cold Recovery + RHR Gate", "status": "56 bpm · Wed Double Done", "pill": "pos", "detail": "RHR 63->56 (23 Dec); Wed 4.01k + Gym 2 Trail Armor done (gym unrecorded). Easy days <150-152 bpm; auto-downshift if RHR >=60 x2."},
+            {"name": "Jawai 25K (31 Jan)", "status": "SUB-2:30 LOCKED", "pill": "pos", "detail": "30-36 km/wk build (W55 peak 17-18k vest sim; <2:40 floor). Drive Sat 30 Jan; 1L vest + phone + whistle; firmer NB shoes."},
             {"name": "Left ATFL Ankle", "status": "CLOSED · Trail Guard", "pill": "pos", "detail": "100% pain-free 20 Dec; upgraded Wed Gym 2 w/ banded ankle inv/ev, barefoot clock balance & 3s downhill step-downs."},
             {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "Mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
         ],
         "milestones": [
-            {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "RHR reset -> 18 km Peak Sim (17 Jan) -> JAWAI 25K REGISTERED (<2:40 aerobic, 1L vest, NB shoes)"},
+            {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "SUB-2:30 LOCKED: 25->31->36 km/wk (W55 18k vest sim) -> JAWAI 25K (<2:30 A / <2:40 floor, NB shoes)"},
             {"phase": "W58-Q1 (1 Feb-Mid Mar)", "location": "Rajkot", "target": "Post-Jawai flush -> Speed Block (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg + Jan Swim"},
             {"phase": "Q2 (Apr-Jun 2027)", "location": "Germany", "target": "Reach ~82-83 kg · Road/Tri Bike (100 km ride, 28-30 km/h) · 30->40 km/wk · Sub-2:00 HM"},
             {"phase": "Q3 (Jul-Sep 2027)", "location": "Germany", "target": "Sub-50:00 10K · Olympic Distance Tri (1.5k / 40k / 10k) · 70-90 km steady bike"},

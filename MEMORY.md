@@ -3,7 +3,7 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-23 (**`Wed 23 Dec` AM Run #36 Audited (`Track 1797992119`):** `4.01 km` in `29:29`, `7:20/km`, `HR 157/181`, `Load 64`, `VO2max 59` held, **`LTHR 188 bpm / 6:25/km`**; athlete reports *"almost nasal blockage is cleared"*; `Tue 22 Dec` rested cleanly off `RHR 63 bpm`; pending athlete confirmation on locking `30–35 km/wk` Sub-2:30 Jawai `25K` ramp)
+**Last updated:** 2026-12-23 (**`Wed 23 Dec` Double DONE & `Sub-2:30` Jawai `25K` LOCKED!** AM Run #36 `4.01 km` `7:20/km`, `HR 157/181`, `Load 64`, `VO2max 59`, **`LTHR 188 / 6:25/km`**, **`RHR 56 bpm`** [Dhaval-reported], PM **Gym 2 Trail Armor DONE** [unrecorded on Zepp]; **`30–35 km/wk` Sub-2:30 Jawai blueprint LOCKED** in `HYBRID_RECOMP_PLAN.md` §6 & `JAWAI_25K_RACE_PLAN.md`)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
 > LTHR **188** (live `zepp_training_thresholds` `2026-12-23`, `6:25/km`; VO2max **59**, all-time watch high held across `36` runs).
@@ -11,7 +11,7 @@
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
 > **Runs on watch: 36.**
 > Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796) · **Longest bike ride to date: 31.07 km** (17 Dec 2026, track 1797510407).
-> **Current Health Status (`23 Dec` `W52` Day 3):** Morning RHR dropped cleanly **`63 → 56 bpm`** (`Dhaval-reported 23 Dec AM`; `zepp_daily_summary` returned empty) and nasal blockage is **"almost cleared"**. `Tue 22 Dec` rested cleanly off `63 bpm`. **Left ATFL ankle CLOSED (`100%` pain-free)**; **Right shoulder OPEN (`95%` stiff — 5m warmups & neutral grips `W52–W53`)**. Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, car travel Sat `30 Jan`, `<2:40` floor / `<2:30` stretch if locked, `1L` vest, firmer New Balance shoes)**.
+> **Current Health Status (`23 Dec` Night, `W52` Day 3):** Morning RHR dropped cleanly **`63 → 56 bpm`** (`Dhaval-reported 23 Dec AM`; `zepp_daily_summary` returned empty) and nasal blockage is **"almost cleared"**. Completed **Wed PM Gym 2 Trail Armor** (unrecorded on watch). **Left ATFL ankle CLOSED (`100%` pain-free)**; **Right shoulder OPEN (`95%` stiff — 5m warmups & neutral grips `W52–W53`)**. Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, **`Sub-2:30` LOCKED A-goal** / `<2:40` floor, `30–35 km/wk` build w/ `RHR ≥60 ×2` auto-downshift, car travel Sat `30 Jan`, `1L` vest, firmer New Balance shoes)**.
 
 ---
 

@@ -567,7 +567,7 @@ window.COACH_DATA = {
         {
           "day": "Wed",
           "date": "2026-W52",
-          "title": "DONE AM Run 2 + PM Gym 2 (Trail Armor)",
+          "title": "DONE AM Run 2 + DONE PM Gym 2 (Trail Armor)",
           "status": "Double",
           "kind": "double",
           "sessions": [
@@ -580,8 +580,8 @@ window.COACH_DATA = {
             {
               "type": "Strength",
               "dur": "50 min",
-              "zone": "RPE 6 (2 starter sets/lift, 3-4 RIR)",
-              "detail": "2 starter sets/lift: Leg Press, 3s-ecc Leg Curl, DB RDL, Split Squat/Step-Downs, Straight+Seated Calves, Banded Ankle Inv/Ev + Clock Balance, Core."
+              "zone": "DONE (unrecorded on Zepp)",
+              "detail": "Completed per Dhaval 2026-12-23 night (not recorded on watch)."
             }
           ],
           "gymCard": "gym2"
@@ -1098,15 +1098,15 @@ window.COACH_DATA = {
   "tripwires": [
     {
       "name": "Cold Recovery + RHR Gate",
-      "status": "56 bpm \u00b7 Run #36",
+      "status": "56 bpm \u00b7 Wed Double Done",
       "pill": "pos",
-      "detail": "RHR dropped 63->56 (23 Dec reported) & nose almost cleared; Wed 4.01k done (Km 4 hit 173-181 bpm). Keep Sat/Sun <152 bpm."
+      "detail": "RHR 63->56 (23 Dec); Wed 4.01k + Gym 2 Trail Armor done (gym unrecorded). Easy days <150-152 bpm; auto-downshift if RHR >=60 x2."
     },
     {
       "name": "Jawai 25K (31 Jan)",
-      "status": "REGISTERED \u00b7 31 Jan",
+      "status": "SUB-2:30 LOCKED",
       "pill": "pos",
-      "detail": "Drive Rajkot->Jawai Sat 30 Jan. Mandatory: 1L hydration vest + phone + whistle. Wear firmer New Balance (no Novablast 5 on rocks)."
+      "detail": "30-36 km/wk build (W55 peak 17-18k vest sim; <2:40 floor). Drive Sat 30 Jan; 1L vest + phone + whistle; firmer NB shoes."
     },
     {
       "name": "Left ATFL Ankle",
@@ -1125,7 +1125,7 @@ window.COACH_DATA = {
     {
       "phase": "W52-W57 (21 Dec-31 Jan)",
       "location": "Rajkot -> Jawai",
-      "target": "RHR reset -> 18 km Peak Sim (17 Jan) -> JAWAI 25K REGISTERED (<2:40 aerobic, 1L vest, NB shoes)"
+      "target": "SUB-2:30 LOCKED: 25->31->36 km/wk (W55 18k vest sim) -> JAWAI 25K (<2:30 A / <2:40 floor, NB shoes)"
     },
     {
       "phase": "W58-Q1 (1 Feb-Mid Mar)",
