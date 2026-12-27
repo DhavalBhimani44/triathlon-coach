@@ -58,6 +58,7 @@ re-tests these at the rescan and promotes to Suspected, or drops them.
    (355 min); the three non-run nights averaged 8.0 h (482 min). Onset 00:13 / 00:39 / 01:11 on
    three run nights; the fourth (22:55) was the earliest night of the week. Recovery-rhythm
    candidate; ties to the late-onset finding in `MEMORY.md` §5b.
+   - **2026-12-27 (W52 strong confirmation):** All 7 nights started past midnight (`00:12–01:22`). The 4 pre-run nights (`Mon 358m`, `Wed 366m`, `Sat 443m`, `Sun 287m`) averaged **`363.5m` (`6h 04m`, onset `00:55 AM`)**, vs non-run nights (`Tue 470m`, `Thu 431m`, `Fri 519m`) averaging **`473.3m` (`7h 53m`)** — a **`1h 50m` shortfall before runs**, including `4h 47m` right before the `174`-Load Sunday Brick. **Candidate for promotion to Confirmed at the next rescan.**
 2. **Early HR hump on long runs.** Both long runs on record with this structure (W39, W40) show
    km 3 as the highest-HR km (165.3, 165.5), minutes ~5-25 at ~95-97% LTHR, then HR settling
    ~10 bpm lower at similar effort. 2 of 2.

@@ -1,0 +1,104 @@
+{
+  "week": "2026-W53_TRI-w03",
+  "phase": "Q1 Jawai 25K Sub-2:30 Build (W53 · 28 km + 1L Vest Shakedown)",
+  "sessions": [
+    {
+      "day": "Mon",
+      "discipline": "rest",
+      "duration_min": 0,
+      "target_pace": null,
+      "target_zone": "complete rest (Rest Firewall)",
+      "purpose": "Mon OFF: Absorb Sun 34.3k+8.4k Brick (174 Load)",
+      "notes": "Dhaval requested Mon off. 1,750-1,900 kcal lower-carb reset, 155g protein, 3.5-4L fluids, lights out <=23:15."
+    },
+    {
+      "day": "Tue",
+      "discipline": "run",
+      "duration_min": 43,
+      "target_pace": "7:00-7:25/km",
+      "target_zone": "<152 bpm + 6x20s hill strides",
+      "purpose": "AM Run 1 (6.0 km) + 6x20s hill/flat strides",
+      "notes": "Wear buff/gaiter in 9-10C morning air. Lock 165+ spm on strides (60s walk rec); 10m ATFL balance after."
+    },
+    {
+      "day": "Tue",
+      "discipline": "strength",
+      "duration_min": 50,
+      "target_pace": null,
+      "target_zone": "RPE 7 (2 RIR, 5m shoulder prep)",
+      "purpose": "PM Gym 1 (Upper): Push/Pull, Biceps #1 & Core",
+      "notes": "5m shoulder warmup; neutral 30d incline DB press, chest-supported row, fly, EZ/cable curls (4 sets), pushdowns, cable crunches."
+    },
+    {
+      "day": "Wed",
+      "discipline": "run",
+      "duration_min": 43,
+      "target_pace": "7:05-7:25/km",
+      "target_zone": "Strictly Easy (<150-152 bpm)",
+      "purpose": "AM Run 2 (6.0 km strictly aerobic)",
+      "notes": "Zero closing kick! Hold easy conversational rhythm (155+ spm) >=8h clear of PM leg armor."
+    },
+    {
+      "day": "Wed",
+      "discipline": "strength",
+      "duration_min": 55,
+      "target_pace": null,
+      "target_zone": "RPE 7 (2-3 RIR, zero failure)",
+      "purpose": "PM Gym 2 (Trail Armor): Ankle, Quad, Ham & Calf",
+      "notes": "~86h clear before Sun 11.5k! Leg press, 3s-ecc leg curl, DB RDL, split squat/3s step-downs, straight+seated calves, banded ankle inv/ev + clock balance, core."
+    },
+    {
+      "day": "Thu",
+      "discipline": "bike",
+      "duration_min": 35,
+      "target_pace": null,
+      "target_zone": "Zone 1-2 (<138 bpm, winter swap)",
+      "purpose": "Easy Bike Flush #1 (Rajkot winter swim swap)",
+      "notes": "Unheated outdoor pools deferred in 9-10C mornings. Optional full rest if NYE evening runs late."
+    },
+    {
+      "day": "Fri",
+      "discipline": "bike",
+      "duration_min": 40,
+      "target_pace": null,
+      "target_zone": "Zone 2 (<142 bpm, winter swap)",
+      "purpose": "AM Bike Flush #2 (Rajkot winter swim swap)",
+      "notes": "Smooth low-impact Z2 burn on Montra or stationary bike."
+    },
+    {
+      "day": "Fri",
+      "discipline": "strength",
+      "duration_min": 55,
+      "target_pace": null,
+      "target_zone": "RPE 7 (1-2 RIR, 5m shoulder prep)",
+      "purpose": "PM Gym 3 (Pull/Arms): Back, Delts, Biceps #2",
+      "notes": "5m shoulder warmup; neutral pulldown, cable row, laterals, face pulls, 45d incline curls (4 sets), hammer curls (4 sets), hanging leg raises."
+    },
+    {
+      "day": "Sat",
+      "discipline": "run",
+      "duration_min": 32,
+      "target_pace": "7:05-7:25/km",
+      "target_zone": "Strictly Easy (<150 bpm) + 4x15s",
+      "purpose": "Easy Single: 4.5 km shakeout + 4x15s strides",
+      "notes": "Keep Saturday strictly single easy (NO double, NO fast treadmill finish!)."
+    },
+    {
+      "day": "Sun",
+      "discipline": "run",
+      "duration_min": 80,
+      "target_pace": "6:45-7:10/km",
+      "target_zone": "Z2 Fueled (<156 bpm, 1L Vest)",
+      "purpose": "Long Anchor: 11.5 km dirt/gravel (1L vest test)",
+      "notes": "Test full Jawai kit: 1L water setup, phone, whistle, firmer New Balance shoes + 1 gel @ Km 7 + Electral."
+    }
+  ],
+  "weekly_targets": {
+    "run_min": 198,
+    "run_km": 28,
+    "swim_sessions": 0,
+    "bike_min": 75,
+    "strength_sessions": 3,
+    "hard_sessions_max": 0
+  }
+}

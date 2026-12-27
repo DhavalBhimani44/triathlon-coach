@@ -44,7 +44,18 @@ def build_active_week_from_plan(plan_filename: str, plan: dict) -> dict:
         d = item.get("day", "Mon")
         sessions_by_day.setdefault(d, []).append(item)
 
-    gym_map = {"Mon": "gym1", "Wed": "gym2", "Fri": "gym3"}
+    # Match gym card dynamically from session purpose (handles shifted days like Tue Gym 1 in W53)
+    def resolve_gym_card(day_items: list[dict]) -> str | None:
+        for s in day_items:
+            if s.get("discipline") == "strength":
+                p = s.get("purpose", "").lower()
+                if "gym 1" in p:
+                    return "gym1"
+                if "gym 2" in p:
+                    return "gym2"
+                if "gym 3" in p:
+                    return "gym3"
+        return None
 
     days_out = []
     for d in day_order:
@@ -110,8 +121,9 @@ def build_active_week_from_plan(plan_filename: str, plan: dict) -> dict:
             "kind": kind,
             "sessions": formatted_sessions,
         }
-        if d in gym_map and "strength" in disciplines:
-            entry["gymCard"] = gym_map[d]
+        gym_card_id = resolve_gym_card(items)
+        if gym_card_id:
+            entry["gymCard"] = gym_card_id
         days_out.append(entry)
 
     wt = plan.get("weekly_targets", {})
@@ -125,7 +137,7 @@ def build_active_week_from_plan(plan_filename: str, plan: dict) -> dict:
         "targets": {
             "runKm": f"{wt.get('run_km', 0)} km",
             "bikeMin": f"{wt.get('bike_min', 0)} min",
-            "swim": f"{wt.get('swim_sessions', 0)} (Jan)" if wt.get("swim_sessions", 0) == 0 else f"{wt.get('swim_sessions')} sess",
+            "swim": "0 (Winter)" if wt.get("swim_sessions", 0) == 0 else f"{wt.get('swim_sessions')} sess",
             "gym": f"{wt.get('strength_sessions', 0)}x lifts",
         },
         "days": days_out,
@@ -161,7 +173,7 @@ def main() -> None:
     )
 
     dataset = {
-        "syncedAsOf": "2026-12-23",
+        "syncedAsOf": "2026-12-27",
         "athlete": {
             "name": "Dhaval",
             "age": 22,
@@ -169,23 +181,23 @@ def main() -> None:
             "weightKgLastSynced": athlete.get("weight_kg", 92.8),
             "weightDate": athlete.get("weight_updated", "2026-12-15"),
             "targetWeightKg": 85.0,
-            "runsOnWatch": athlete.get("runs_completed_on_watch", 34),
+            "runsOnWatch": athlete.get("runs_completed_on_watch", 38),
             "longestRunKm": athlete.get("longest_run_km", 21.3),
-            "longestBikeKm": 31.07,
+            "longestBikeKm": 34.33,
             "vo2max": athlete.get("vo2max", 59),
-            "vo2maxUpdated": athlete.get("vo2max_updated", "2026-12-16"),
-            "lthrLiveBpm": athlete.get("lthr", 189),
-            "lthrLivePace": sec_to_pace(athlete.get("threshold_pace_sec_per_km", 385)),
-            "lthrUpdated": athlete.get("lthr_updated", "2026-12-16"),
+            "vo2maxUpdated": athlete.get("vo2max_updated", "2026-12-27"),
+            "lthrLiveBpm": athlete.get("lthr", 188),
+            "lthrLivePace": sec_to_pace(athlete.get("threshold_pace_sec_per_km", 374)),
+            "lthrUpdated": athlete.get("lthr_updated", "2026-12-27"),
             "hmProvisionalLthrBpm": 190,
             "maxHrObserved": athlete.get("hr_max_observed", 200),
             "proteinFloorG": athlete.get("protein_floor_g", 150),
             "latestSleep": {
-                "date": "2026-12-23",
-                "durationLabel": "7h 49m (22 Dec)",
-                "window": "00:13 -> 08:15",
-                "score": 75,
-                "rhrBpm": 56,
+                "date": "2026-12-27",
+                "durationLabel": "4h 47m",
+                "window": "01:22 -> 06:11",
+                "score": 57,
+                "rhrBpm": 58,
             },
         },
         "vo2maxHistory": vo2_hist,
@@ -394,14 +406,14 @@ def main() -> None:
             ],
         },
         "tripwires": [
-            {"name": "Cold Recovery + RHR Gate", "status": "56 bpm · Wed Double Done", "pill": "pos", "detail": "RHR 63->56 (23 Dec); Wed 4.01k + Gym 2 Trail Armor done (gym unrecorded). Easy days <150-152 bpm; auto-downshift if RHR >=60 x2."},
-            {"name": "Jawai 25K (31 Jan)", "status": "SUB-2:30 LOCKED", "pill": "pos", "detail": "30-36 km/wk build (W55 peak 17-18k vest sim; <2:40 floor). Drive Sat 30 Jan; 1L vest + phone + whistle; firmer NB shoes."},
-            {"name": "Left ATFL Ankle", "status": "CLOSED · Trail Guard", "pill": "pos", "detail": "100% pain-free 20 Dec; upgraded Wed Gym 2 w/ banded ankle inv/ev, barefoot clock balance & 3s downhill step-downs."},
-            {"name": "Right Shoulder", "status": "95% · Controlled", "pill": "warn", "detail": "Mandatory 5m prep before every Mon/Fri lift; W52-53 neutral grips only; swim opens Jan."},
+            {"name": "Sleep Debt + Easy HR", "status": "00:55 Avg · Fix Bed", "pill": "neg", "detail": "ALL 7 W52 nights past midnight (Sun 4h47m pre-brick); easy runs 59.3% <=166 bpm. Hit <=23:30 + Wed/Sat <152 bpm."},
+            {"name": "Jawai 25K (31 Jan)", "status": "SUB-2:30 LOCKED", "pill": "pos", "detail": "W53: 28 km + Sun 11.5k 1L vest shakedown. Wear firmer NB shoes + cold-air buff (9-10C AM)."},
+            {"name": "Calves & Left ATFL", "status": "100% Fit (Brick PR)", "pill": "pos", "detail": "Cleared 34.33k bike + 8.38k run (5:27/4:44 finish) w/ zero cramps/pain; keep Wed Gym 2 armor."},
+            {"name": "Right Shoulder & Swim", "status": "Fit · Swim Deferred", "pill": "pos", "detail": "Shoulder reported fit post-Gym 3 (keep 5m warmups). Rajkot morning outdoor pools deferred in 9-10C winter."},
         ],
         "milestones": [
-            {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "SUB-2:30 LOCKED: 25->31->36 km/wk (W55 18k vest sim) -> JAWAI 25K (<2:30 A / <2:40 floor, NB shoes)"},
-            {"phase": "W58-Q1 (1 Feb-Mid Mar)", "location": "Rajkot", "target": "Post-Jawai flush -> Speed Block (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg + Jan Swim"},
+            {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "W52 63.8/100 (34.3k PR) -> W53 28k (11.5k vest) -> W55 18k sim -> JAWAI 25K (<2:30 A / <2:40 floor)"},
+            {"phase": "W58-Q1 (1 Feb-Mid Mar)", "location": "Rajkot", "target": "Post-Jawai flush -> Speed Block (5:00/km 10K & 5:25/km LT + 5K TT) + Path A -5-6 kg (no winter swim)"},
             {"phase": "Q2 (Apr-Jun 2027)", "location": "Germany", "target": "Reach ~82-83 kg · Road/Tri Bike (100 km ride, 28-30 km/h) · 30->40 km/wk · Sub-2:00 HM"},
             {"phase": "Q3 (Jul-Sep 2027)", "location": "Germany", "target": "Sub-50:00 10K · Olympic Distance Tri (1.5k / 40k / 10k) · 70-90 km steady bike"},
             {"phase": "Q4 (Oct-Dec 2027)", "location": "Germany", "target": "90 km Bike <3:00 (>=30 km/h / ~240-260W) · Optional Sub-4:00 FM only if green @ maintenance"},

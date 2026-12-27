@@ -1,0 +1,62 @@
+# Weekly Training Plan — Week 53 (`TRI-w03` · `28 km` Jawai Build + `1L` Vest Shakedown)
+**Monday 28 December 2026 → Sunday 3 January 2027** · Asia/Kolkata  
+*Phase: Q1 Jawai `25K` Sub-2:30 Build (5 Weeks Out · Winter Pool Deferral) · File: `plans/2026-W53_TRI-w03_plan.md`*
+
+---
+
+## A · This Week at a Glance
+
+**Headline:** Absorb Sunday's `174`-Load Brick with **`Mon 28 Dec` completely OFF**, step running cleanly to your requested **`28.0 km` (`4` runs — keep `Wed`/`Sat` strictly `<152 bpm`!)**, pause Rajkot outdoor swimming through winter (`no heated pools`), and shake down your **`1L` hydration vest + firmer New Balance shoes on `Sun 3 Jan`'s `11.5 km` dirt/gravel run**.
+
+| Discipline | Target Sessions | Target Duration / Distance | Target Zone / Effort | Focus |
+|---|---|---|---|---|
+| **Running** | **4** | **`28.0 km`** (`198 min`) | Easy **`<150–152 bpm`** (`6×20s` strides only) | `Mon` OFF · `Tue` `6k`+strides · `Wed` `6k` · **`Sat` `4.5k` easy** · **`Sun` `11.5k` `1L` vest** |
+| **Cycling (`Montra` / Erg)** | **2** | **`75 min`** (`35 + 40m`) | Z1–Z2 (`<140–142 bpm`) | Replaces unheated winter outdoor swimming cleanly (`Thu` opt + `Fri` AM) |
+| **Swimming** | **0** *(Winter Pause)* | `0 min` | — | Deferred until heated pool / Germany spring (`9–10 °C` open morning pools only) |
+| **Gym / Strength** | **3** | **`160 min`** (`50 + 55 + 55m`) | `RPE 7` (`2–3 RIR`) | `Tue` Upper · **`Wed` Trail Ankle/Quad/Ham Armor (`2–3` sets)** · `Fri` Back/Arms |
+| **Total Active** | **9 sessions** | **`~7.2 hrs`** (`433 min`) | Controlled build (`0` threshold blocks) | Lock `≤23:30` bedtime streak + cold-air buff + weigh-in check (`vs 92.8 kg`) |
+
+---
+
+## B · Day-by-Day Prescription
+
+| Day | Discipline | Duration | Target Zone / Effort | Session Purpose & Execution Details |
+|---|---|---|---|---|
+| **Mon 28 Dec** | **REST FIREWALL** *(Dhaval Request)* | **0 min** | Complete rest | **Full Off-Day:** Absorb `W52` Sun Brick (`34.3k` bike + `8.4k` run, `174` Load on `4h 47m` sleep). `1,750–1,900 kcal` lower-carb reset (`155 g` protein), hydrate `3.5–4.0 L`, light walking only, **lights out `≤23:15`**. |
+| **Tue 29 Dec** | **AM Run 1 + PM Gym 1** *(Upper)* | **43m** (`6.0 km`) + **50m** | `<152 bpm` + `6×20s` strides / `RPE 7` | **AM:** `6.0 km` easy + **`6 × 20s` crisp hill/flat strides** (`60s` walk rec, `165+ spm`; wear neck buff in `9–10 °C`).<br>**PM (`Gym 1`):** `5m` shoulder warmup + Neutral `30°` Incline DB Press, Chest-Supp Row, Machine Fly, EZ/Cable Curl (`4×8–10`), Rope Pushdowns, Heavy Cable Crunches (`0` leg load). |
+| **Wed 30 Dec** | **AM Run 2 + PM Gym 2** *(Trail Armor)* | **43m** (`6.0 km`) + **55m** | **Strictly `<150–152 bpm`** / `2–3 RIR` | **AM:** `6.0 km` strictly aerobic — **no closing kick!** (`155+ spm`).<br>**PM (`Gym 2`, `~86h` before Sun):** Leg Press (`3×8–10`), `3s-ecc` Leg Curl (`3×10–12`), DB RDL (`3×8–10`), Bulgarian Split Squat / `3s` Step-Downs (`2–3×8/leg`), Straight + Seated Calves (`3×12–15`), **Banded Ankle Inv/Ev + Barefoot Clock Balance**, Pallof + Ab Wheel. |
+| **Thu 31 Dec** | **Easy Bike Flush** *(Winter Swim #1)* | **35m** | Z1–Z2 (`<138 bpm`) | Zero-impact winter pool replacement (`Montra` / stationary bike). Optional rest if NYE evening runs late — protect **`≤23:30–00:00`** recovery! |
+| **Fri 1 Jan** | **AM Bike #2 + PM Gym 3** *(Back/Arms)* | **40m** + **55m** | Z2 (`<142 bpm`) / `RPE 7` (`1–2 RIR`) | **AM:** `40 min` Z2 spin (winter swim replacement #2).<br>**PM (`Gym 3`):** `5m` shoulder warmup + Neutral Pulldown, Cable Row, Laterals, Face Pulls, `45°` Incline Curls (`4×8–12`), Hammer Curls (`4×10–12`), Hanging Leg Raises. |
+| **Sat 2 Jan** | **Run 3 (`EASY SINGLE`)** | **32m** (`4.5 km`) | **Strictly `<150 bpm`** + `4×15s` strides | **Keep Saturday Easy (`0` double, `0` fast TM kick!):** Smooth `4.5 km` shakeout + `4 × 15s` strides so Sunday starts bouncy and fresh. |
+| **Sun 3 Jan** | **LONG ANCHOR — `1L` Vest Shakedown** | **80m** (`11.5 km`) | Z2 (`<156 bpm`, fueled) | **Dirt/gravel loop (`28.0 km` wk total):** Wear **running vest w/ `1L` water setup + phone + whistle** + **firmer New Balance shoes**. Check bottle/flask bounce, take **`1` gel @ `Km 7`** + `Electral` sips. *(Keep easy steady — save `17–18 km` peak sim for `W55`!)* |
+
+---
+
+## C · Why This Week Looks Like This
+
+`W52` (`63.8 / 100`) proved your durability is roaring back (**`34.33 km` bike PR → `8.38 km` off-bike run closing `5:27 / 4:44/km`**, **`0` calf/ATFL/shoulder pain**), so pushing **`28.0 km`** (`4` runs) this week moves you squarely onto the **`Sub-2:30` Jawai `25K`** track (`5` weeks out). At the same time, **ALL 7 nights of `W52` began past midnight (`00:55` pre-run avg; `4h 47m` pre-brick)** and **every run crept above `177 bpm` (`59.3% ≤166 bpm`)**. Putting **`Mon 28 Dec` completely OFF**, locking **`Wed`/`Sat` strictly `<152 bpm`**, and swapping unheated winter swimming (`9–10 °C`) cleanly to `2×` short Z2 spins keeps immune load safe while testing your `1L` vest setup early.
+
+---
+
+## D · Constraints Applied
+
+1. **`Mon 28 Dec` OFF (`Dhaval 2026-12-27`):** Complete recovery off Sunday's `174`-Load Brick (`4h 47m` pre-brick sleep).
+2. **Easy-Saturday Rule (`2026-12-21` Standing Rule):** Saturday holds strictly single `4.5 km` shakeout (`0` bike+run double).
+3. **Rajkot Winter Swim Deferral (`2026-12-27`):** Zero outdoor morning swimming while Rajkot morning lows sit near `9–10 °C` without heated pools; swapped to `Thu`/`Fri` Z2 bike spins (`75m` total).
+4. **Cold-Air Runny Nose Hygiene:** Wear buff/neck gaiter over nose/mouth on `06:30–08:00 AM` starts + plain saline rinse after dusty outdoor runs/rides.
+5. **Right Shoulder (`fit` reported `2026-12-27`):** Keep 5m scapular warmup before `Gym 1` & `Gym 3` as preventive hygiene (entry pending explicit close confirmation).
+6. **Nutrition & Sleep (`Path A` Cut):** `2,050–2,200 kcal` training / `2,200–2,350` Tue & Sun / `1,750–1,900` Mon rest (`155+ g` veg protein, `0` creatine, daily probiotic/dahi/chaas, dinner by `20:30`). **Sleep goal:** `≤23:30` lights out (`≥7.5 hrs` on pre-run nights!).
+
+---
+
+## E · Deviations from `HYBRID_RECOMP_PLAN.md`
+
+1. **`28.0 km` vs `25–26 km` `W53` Default (`+33.2%` vs `W52`'s `21.02 km`):** Requested directly by Dhaval (`2026-12-27`) and accepted because `W52` had a cold-reset Tue off day, calves/ATFL/shoulder all tested `100%` pain-free off Sunday's brick, and `W53` adds **zero** threshold/VO2 intervals (only strides + steady `11.5 km`).
+2. **Swimming Deferred (`0` vs `2×45m`):** Unheated outdoor morning pools in `9–10 °C` Rajkot winter replaced cleanly by `Thu/Fri` Z2 bike flushes (`75m`) to avoid URI/cold relapse ahead of Jawai (`decisions log 2026-12-27`).
+
+---
+
+## F · Open Items
+
+1. **Morning Scale Weigh-In (`vs 92.8 kg` `15 Dec`):** Log 1 fresh fasted Rajkot reading this week to check true Path A cut trajectory.
+2. **Explicit Right Shoulder Close Check:** Confirm if you want `Right shoulder` moved `OPEN → CLOSED` in `INJURY_LOG.md` now that it tested *"fit"*.
