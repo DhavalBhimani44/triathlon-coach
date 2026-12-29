@@ -3,13 +3,13 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-27 (**`W52` Closed `63.8/100`!** [`reports/2026-recomp-hybrid/2026-W52_RECOMP-w02.md`]: `21.02 km` `4/4` runs [incl. Sat TM], **`34.33 km` Bike PR (`+100.1m` climb) → `95s` T2 → `8.38 km` Brick (`5:27 / 4:44` finish, LT pace `6:14/km`!)**, `0` calf/ATFL/shoulder pain; **`W53` Issued [`28 km`, `Mon 28 Dec` OFF, `11.5k` `1L` vest shakedown, Rajkot winter swimming DEFERRED (`9–10 °C` open pools)]**)
+**Last updated:** 2026-12-29 (**`W53` Day 2 DONE (`Tue 29 Dec`): AM `6.27 km` (`Track 1798510480`, `RPE 1`, `Km 1` dog chase + reported cadence lock; progressive `8:04→6:38/km`, `VO2max 59`, live `LTHR 187 / 6:37/km`) + PM `Gym 1` (`Track 1798550734`, `43:56`, `12` sets, `Load 10`).** `Mon 28 Dec` OFF (`8h 28m` sleep, score `86`); `Tue` sleep `6h 07m` (`00:51→07:03`), **RHR `57 bpm`**.)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
-> LTHR **188** (`2026-12-27` workout payload **`6:14/km` / `374 s`**; live endpoint `23 Dec` `6:25/km`; VO2max **59**, all-time watch high held across `38` runs).
-> Weight **92.8 kg** (live fetch `2026-12-15T04:12:59Z`; `BMI 27.7`; fresh Rajkot weigh-in due `W53` -> Path A `-7–8 kg` target **`~85.0 kg`**) · HRmax observed **200** · Zones (live watch `24–27 Dec`): recovery 122–152 · aerobic 152–165 · threshold 165–174 · max 186+.
+> LTHR **187** (`2026-12-29` live endpoint **`6:37/km` / `397 s`**, `+23 s/km` vs `27 Dec` `6:14/km` — dog chase + `+9 bpm` HR post-brick/6h07m sleep/12 °C wind; VO2max **59**, all-time watch high held across `39` runs).
+> Weight **92.8 kg** (live fetch `2026-12-15T04:12:59Z`; `BMI 27.7`; fresh Rajkot weigh-in due `W53` -> Path A `-7–8 kg` target **`~85.0 kg`**) · HRmax observed **200** · Zones (live watch `24–29 Dec`): recovery 122–152 · aerobic 152–165 · threshold 165–174 · max 186+.
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
-> **Runs on watch: 38.** *(incl. Sat `26 Dec` treadmill `3.50 km` logged as `walking`)*
+> **Runs on watch: 39.** *(incl. Sat `26 Dec` treadmill `3.50 km` logged as `walking`)*
 > Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796) · **Longest bike ride to date: 34.33 km** (27 Dec 2026, track 1798333917, `+100.1m` climb).
 > **Current Health Status (`27 Dec` `W52` Close):** **Calves & Left ATFL `100%` fit** (zero pain/cramps off `34.3k+8.4k` brick); **Right shoulder `"fit"`** (OPEN pending explicit close; keep 5m warmups). Cold-air runny nose only (`9–10 °C` windchill — wear neck buff). **Rajkot swimming deferred through winter** (no heated pools). **Watch sleep closely:** all 7 `W52` nights past midnight (`00:55` pre-run avg; Sun `4h 47m` pre-brick). Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, **`Sub-2:30` LOCKED A-goal** / `<2:40` floor, `1L` vest, firmer New Balance shoes)**.
 

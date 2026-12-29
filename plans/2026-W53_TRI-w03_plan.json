@@ -9,7 +9,7 @@
       "target_pace": null,
       "target_zone": "complete rest (Rest Firewall)",
       "purpose": "Mon OFF: Absorb Sun 34.3k+8.4k Brick (174 Load)",
-      "notes": "Dhaval requested Mon off. 1,750-1,900 kcal lower-carb reset, 155g protein, 3.5-4L fluids, lights out <=23:15."
+      "notes": "DONE (rest): 5,038 steps, sleep 8h 28m (00:35->09:10, score 86, deep 93m, REM 130m), RHR 58 bpm."
     },
     {
       "day": "Tue",
@@ -18,7 +18,7 @@
       "target_pace": "7:00-7:25/km",
       "target_zone": "<152 bpm + 6x20s hill strides",
       "purpose": "AM Run 1 (6.0 km) + 6x20s hill/flat strides",
-      "notes": "Wear buff/gaiter in 9-10C morning air. Lock 165+ spm on strides (60s walk rec); 10m ATFL balance after."
+      "notes": "DONE (Track 1798510480, 07:44 AM, 12C dry/11.6 km/h wind): 6.27 km in 46:16 mov (46:51 elap), 7:22/km avg (laps 8:04, 7:54, 7:43, 7:10, 6:52, 6:38 + 25s 5:07/km surge), avg HR 166/max 186, Load 134, RPE 1, VO2max 59, LTHR 187 (6:37/km). Km 1 dog chase spiked HR 147->168 bpm @ 02:00-02:35. Athlete reported cadence lock (stream audit: HR dropped 21-25 bpm on walks & tracked progressive pace r=+0.66, EF 0.81->0.82 flat, so sustained cadence lock not confirmed; +9 bpm vs 23 Dec @ 7:20/km reflects post-brick/6h07m sleep/cold-wind/possible mild optical offset). Do NOT penalize as unprescribed hard session (RPE 1)."
     },
     {
       "day": "Tue",
@@ -27,7 +27,7 @@
       "target_pace": null,
       "target_zone": "RPE 7 (2 RIR, 5m shoulder prep)",
       "purpose": "PM Gym 1 (Upper): Push/Pull, Biceps #1 & Core",
-      "notes": "5m shoulder warmup; neutral 30d incline DB press, chest-supported row, fly, EZ/cable curls (4 sets), pushdowns, cable crunches."
+      "notes": "DONE (Track 1798550734, 18:55-19:39): 43:56, 12 sets, avg HR 110/max 141, 313 kcal, Load 10, RPE 1."
     },
     {
       "day": "Wed",
