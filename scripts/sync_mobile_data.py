@@ -409,7 +409,7 @@ def main() -> None:
             {"name": "Sleep Debt + Easy HR", "status": "00:51 · RHR 57", "pill": "warn", "detail": "Tue 6h07m pre-run (Mon 8h28m!). Tue AM avg 166 (dog + progressive 8:04->6:38). Hit <=23:30 + Wed/Sat <152 bpm."},
             {"name": "Jawai 25K (31 Jan)", "status": "SUB-2:30 LOCKED", "pill": "pos", "detail": "W53: 28 km + Sun 11.5k 1L vest shakedown. Wear firmer NB shoes + cold-air buff (9-10C AM)."},
             {"name": "Calves & Left ATFL", "status": "100% Fit (Brick PR)", "pill": "pos", "detail": "Cleared 34.33k bike + 8.38k run (5:27/4:44 finish) w/ zero cramps/pain; keep Wed Gym 2 armor."},
-            {"name": "Right Shoulder & Swim", "status": "Fit · Swim Deferred", "pill": "pos", "detail": "Shoulder reported fit post-Gym 3 (keep 5m warmups). Rajkot morning outdoor pools deferred in 9-10C winter."},
+            {"name": "Right Shoulder & Swim", "status": "~90% · Mild Strain", "pill": "warn", "detail": "29 Dec stone-throw tweak (OPEN). 5m warmup, skip Ab Wheel/dead-hang/45d curls if tug; 2-3 RIR. Swim deferred in winter."},
         ],
         "milestones": [
             {"phase": "W52-W57 (21 Dec-31 Jan)", "location": "Rajkot -> Jawai", "target": "W52 63.8/100 (34.3k PR) -> W53 28k (11.5k vest) -> W55 18k sim -> JAWAI 25K (<2:30 A / <2:40 floor)"},

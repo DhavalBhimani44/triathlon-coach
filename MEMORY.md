@@ -11,7 +11,7 @@
 > **Standing directive (2026-11-04): ALWAYS pull latest weight record live from Zepp MCP (`zepp_body_composition`), never hardcode or assume.**
 > **Runs on watch: 39.** *(incl. Sat `26 Dec` treadmill `3.50 km` logged as `walking`)*
 > Longest run to date: **21.30 km / 134.1 min** (13 Dec 2026, Pune HM track 1797116796) · **Longest bike ride to date: 34.33 km** (27 Dec 2026, track 1798333917, `+100.1m` climb).
-> **Current Health Status (`27 Dec` `W52` Close):** **Calves & Left ATFL `100%` fit** (zero pain/cramps off `34.3k+8.4k` brick); **Right shoulder `"fit"`** (OPEN pending explicit close; keep 5m warmups). Cold-air runny nose only (`9–10 °C` windchill — wear neck buff). **Rajkot swimming deferred through winter** (no heated pools). **Watch sleep closely:** all 7 `W52` nights past midnight (`00:55` pre-run avg; Sun `4h 47m` pre-brick). Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, **`Sub-2:30` LOCKED A-goal** / `<2:40` floor, `1L` vest, firmer New Balance shoes)**.
+> **Current Health Status (`29 Dec` PM):** **Calves & Left ATFL `100%` fit** (zero pain/cramps off `34.3k+8.4k` brick); **Right shoulder `~90%` (OPEN — mild stone-throw strain `29 Dec` during dog chase; `Gym 1` tolerated lightly; `Wed/Fri` overhead/stretch guardrails active)**. Cold-air runny nose only (`11–12 °C` wind — wear neck buff). **Rajkot swimming deferred through winter** (no heated pools). **Watch sleep closely:** `Mon` `8h 28m` → `Tue` `6h 07m` (`00:51→07:03`, `RHR 57`). Upcoming race: **Jawai Trail Run `25K` — REGISTERED ✅ (`Sun 31 Jan 2027`, **`Sub-2:30` LOCKED A-goal** / `<2:40` floor, `1L` vest, firmer New Balance shoes)**.
 
 ---
 

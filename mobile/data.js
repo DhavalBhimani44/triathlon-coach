@@ -573,7 +573,7 @@ window.COACH_DATA = {
               "type": "Run",
               "dur": "43 min",
               "zone": "<152 bpm + 6x20s hill strides",
-              "detail": "DONE (Track 1798510480, 07:44 AM, 12C dry/11.6 km/h wind): 6.27 km in 46:16 mov (46:51 elap), 7:22/km avg (laps 8:04, 7:54, 7:43, 7:10, 6:52, 6:38 + 25s 5:07/km surge), avg HR 166/max 186, Load 134, RPE 1, VO2max 59, LTHR 187 (6:37/km). Km 1 dog chase spiked HR 147->168 bpm @ 02:00-02:35. Athlete reported cadence lock (stream audit: HR dropped 21-25 bpm on walks & tracked progressive pace r=+0.66, EF 0.81->0.82 flat, so sustained cadence lock not confirmed; +9 bpm vs 23 Dec @ 7:20/km reflects post-brick/6h07m sleep/cold-wind/possible mild optical offset). Do NOT penalize as unprescribed hard session (RPE 1)."
+              "detail": "DONE (Track 1798510480, 07:44 AM, bare skin confirmed, 12C dry/11.6 km/h wind): 6.27 km in 46:16 mov (46:51 elap), 7:22/km avg (laps 8:04, 7:54, 7:43, 7:10, 6:52, 6:38 + 25s 5:07/km surge), avg HR 166/max 186, Load 134, RPE 1, VO2max 59, LTHR 187 (6:37/km). Km 1 dog chase spiked HR 147->168 bpm @ 02:00-02:35 (also threw stone -> mild R shoulder strain 100%->~90%). Athlete reported cadence lock (stream dropped 21-25 bpm on walks & tracked progressive pace r=+0.66, EF 0.81->0.82 flat, so sustained lock not confirmed; +9 bpm vs 23 Dec @ 7:20/km on bare skin = post-brick/6h07m sleep/cold-wind/possible cold-vasoconstriction optical offset). Do NOT penalize as unprescribed hard session (RPE 1)."
             },
             {
               "type": "Strength",
@@ -601,7 +601,7 @@ window.COACH_DATA = {
               "type": "Strength",
               "dur": "55 min",
               "zone": "RPE 7 (2-3 RIR, zero failure)",
-              "detail": "~86h clear before Sun 11.5k! Leg press, 3s-ecc leg curl, DB RDL, split squat/3s step-downs, straight+seated calves, banded ankle inv/ev + clock balance, core."
+              "detail": "~86h clear before Sun 11.5k! Leg press, 3s-ecc leg curl, DB RDL (keep mod weight if R shoulder tugs), split squat/3s step-downs, straight+seated calves, banded ankle inv/ev + clock balance, Pallof + deadbug/plank (skip Ab Wheel if overhead tug)."
             }
           ],
           "gymCard": "gym2"
@@ -638,7 +638,7 @@ window.COACH_DATA = {
               "type": "Strength",
               "dur": "55 min",
               "zone": "RPE 7 (1-2 RIR, 5m shoulder prep)",
-              "detail": "5m shoulder warmup; neutral pulldown, cable row, laterals, face pulls, 45d incline curls (4 sets), hammer curls (4 sets), hanging leg raises."
+              "detail": "R shoulder ~90% guardrail: 5m shoulder warmup, NO dead-hang stretch on pulldown, cable row, laterals, face pulls, swap 45d incline curls -> standing/cable curls (elbows pinned) if behind-torso tug, hammer curls, hanging leg raises (swap to captain's chair/lying if hang tugs). Stop at >=2/10 pinch; 2-3 RIR."
             }
           ],
           "gymCard": "gym3"
@@ -1130,9 +1130,9 @@ window.COACH_DATA = {
     },
     {
       "name": "Right Shoulder & Swim",
-      "status": "Fit \u00b7 Swim Deferred",
-      "pill": "pos",
-      "detail": "Shoulder reported fit post-Gym 3 (keep 5m warmups). Rajkot morning outdoor pools deferred in 9-10C winter."
+      "status": "~90% \u00b7 Mild Strain",
+      "pill": "warn",
+      "detail": "29 Dec stone-throw tweak (OPEN). 5m warmup, skip Ab Wheel/dead-hang/45d curls if tug; 2-3 RIR. Swim deferred in winter."
     }
   ],
   "milestones": [
