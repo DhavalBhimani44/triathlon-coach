@@ -552,7 +552,7 @@ window.COACH_DATA = {
       "isRecoveryWeek": false,
       "targets": {
         "runKm": "28 km",
-        "bikeMin": "75 min",
+        "bikeMin": "49 min",
         "swim": "0 (Winter)",
         "gym": "3x lifts"
       },
@@ -633,7 +633,7 @@ window.COACH_DATA = {
               "type": "Strength",
               "dur": "50 min",
               "zone": "Dialed back: 2 sets @ 3 RIR, zero failure",
-              "detail": "Cover Wed Gym 2 >=7-8h after AM ride (2 sets/exercise, 3 RIR, zero failure). Skip Ab Wheel if R shoulder tugs; keep DB RDL moderate."
+              "detail": "Confirmed intact (Thu 31 Dec PM, >=7-8h after AM ride). Keep 2 crisp sets/exercise, 3 RIR, zero failure. Skip Ab Wheel if R shoulder tugs; keep DB RDL moderate."
             }
           ],
           "gymCard": "gym2"
@@ -641,39 +641,33 @@ window.COACH_DATA = {
         {
           "day": "Fri",
           "date": "2026-W53",
-          "title": "AM Bike #2 \u2014 SCRATCHED (covered by Thu 49m / Load 100)",
-          "status": "Double",
-          "kind": "double",
-          "sessions": [
-            {
-              "type": "Bike",
-              "dur": "0 min",
-              "zone": "SCRATCHED/OPTIONAL (absorb 403 Load)",
-              "detail": "Drop Fri AM ride so Tue-Thu AM 403 Load + RHR 59 recover cleanly ahead of Fri PM Gym 3 & Sun 11.5k vest shakedown."
-            },
-            {
-              "type": "Strength",
-              "dur": "55 min",
-              "zone": "RPE 7 (1-2 RIR, 5m shoulder prep)",
-              "detail": "R shoulder ~90% guardrail: 5m shoulder warmup, NO dead-hang stretch on pulldown, cable row, laterals, face pulls, swap 45d incline curls -> standing/cable curls (elbows pinned) if behind-torso tug, hammer curls, hanging leg raises (swap to captain's chair/lying if hang tugs). Stop at >=2/10 pinch; 2-3 RIR."
-            }
-          ],
-          "gymCard": "gym3"
-        },
-        {
-          "day": "Sat",
-          "date": "2026-W53",
-          "title": "Easy Single",
+          "title": "PM Run 3 (35 min / ~4.5-5.0 km easy \u2014 shifted from Sat)",
           "status": "Run",
           "kind": "run",
           "sessions": [
             {
               "type": "Run",
-              "dur": "32 min",
-              "zone": "Strictly Easy (<150 bpm) + 4x15s",
-              "detail": "Keep Saturday strictly single easy (NO double, NO fast treadmill finish!)."
+              "dur": "35 min",
+              "zone": "Strictly Easy (<150 bpm, NO strides/kick)",
+              "detail": "NYE swap: skip Fri bike (covered by Thu 49m / Load 100) + shift Sat run here. Run LATE AFTERNOON/EVENING (NOT early AM!) after sleeping in & hydrating >=20-24h post-Thu Gym 2. Zero strides, zero closing kick \u2014 walk if HR >150."
             }
           ]
+        },
+        {
+          "day": "Sat",
+          "date": "2026-W53",
+          "title": "Gym 3 (Back/Arms, shifted from Fri \u2014 ZERO leg impact)",
+          "status": "Gym",
+          "kind": "gym",
+          "sessions": [
+            {
+              "type": "Strength",
+              "dur": "55 min",
+              "zone": "RPE 7 (2-3 RIR, R shoulder guardrails)",
+              "detail": "Legs stay 100% off impact ~44-48h before Sun long run! R shoulder ~90%: 5m warmup, NO dead-hang stretch on pulldown, cable row, laterals, face pulls, standing/cable curls (swap 45d incline if behind-torso tug), hammer curls, leg raises (captain's chair/lying if hang tugs). Stop at >=2/10 pinch."
+            }
+          ],
+          "gymCard": "gym3"
         },
         {
           "day": "Sun",
@@ -686,7 +680,7 @@ window.COACH_DATA = {
               "type": "Run",
               "dur": "80 min",
               "zone": "Z2 Fueled (<156 bpm, 1L Vest)",
-              "detail": "Test full Jawai kit: 1L water setup, phone, whistle, firmer New Balance shoes + 1 gel @ Km 7 + Electral."
+              "detail": "Test full Jawai kit: 1L water setup, phone, whistle, firmer New Balance shoes + 1 gel @ Km 7 + Electral. Stress/RHR gate: trim to 8-9 km easy if RHR >=59-60 Sat/Sun AM."
             }
           ]
         }
@@ -1129,9 +1123,9 @@ window.COACH_DATA = {
   "tripwires": [
     {
       "name": "Stress + Fatigue",
-      "status": "RHR 59 \u00b7 403 Load",
+      "status": "RHR 59 \u00b7 NYE Swap",
       "pill": "neg",
-      "detail": "2-3d life stress + 403 Load -> Thu ride +18 bpm (150 vs 132). Fri AM bike SCRATCHED; dial Thu Gym 2 (or skip); gate Sun 8-9k if RHR >=59."
+      "detail": "2-3d stress + low HRV + 403 Load. Thu Gym 2 (2 sets 3 RIR) -> Fri PM 35m easy run -> Sat Gym 3 -> Sun 11.5k (8-9k if RHR >=59)."
     },
     {
       "name": "Jawai 25K (31 Jan)",

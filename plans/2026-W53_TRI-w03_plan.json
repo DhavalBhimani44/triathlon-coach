@@ -63,34 +63,25 @@
       "target_pace": null,
       "target_zone": "Dialed back: 2 sets @ 3 RIR, zero failure",
       "purpose": "PM Gym 2 (Trail Armor, shifted from Wed)",
-      "notes": "Cover Wed Gym 2 >=7-8h after AM ride (2 sets/exercise, 3 RIR, zero failure). Skip Ab Wheel if R shoulder tugs; keep DB RDL moderate."
+      "notes": "Confirmed intact (Thu 31 Dec PM, >=7-8h after AM ride). Keep 2 crisp sets/exercise, 3 RIR, zero failure. Skip Ab Wheel if R shoulder tugs; keep DB RDL moderate."
     },
     {
       "day": "Fri",
-      "discipline": "bike",
-      "duration_min": 0,
-      "target_pace": null,
-      "target_zone": "SCRATCHED/OPTIONAL (absorb 403 Load)",
-      "purpose": "AM Bike #2 — SCRATCHED (covered by Thu 49m / Load 100)",
-      "notes": "Drop Fri AM ride so Tue-Thu AM 403 Load + RHR 59 recover cleanly ahead of Fri PM Gym 3 & Sun 11.5k vest shakedown."
-    },
-    {
-      "day": "Fri",
-      "discipline": "strength",
-      "duration_min": 55,
-      "target_pace": null,
-      "target_zone": "RPE 7 (1-2 RIR, 5m shoulder prep)",
-      "purpose": "PM Gym 3 (Pull/Arms): Back, Delts, Biceps #2",
-      "notes": "R shoulder ~90% guardrail: 5m shoulder warmup, NO dead-hang stretch on pulldown, cable row, laterals, face pulls, swap 45d incline curls -> standing/cable curls (elbows pinned) if behind-torso tug, hammer curls, hanging leg raises (swap to captain's chair/lying if hang tugs). Stop at >=2/10 pinch; 2-3 RIR."
+      "discipline": "run",
+      "duration_min": 35,
+      "target_pace": "7:15-7:45/km",
+      "target_zone": "Strictly Easy (<150 bpm, NO strides/kick)",
+      "purpose": "PM Run 3 (35 min / ~4.5-5.0 km easy — shifted from Sat)",
+      "notes": "NYE swap: skip Fri bike (covered by Thu 49m / Load 100) + shift Sat run here. Run LATE AFTERNOON/EVENING (NOT early AM!) after sleeping in & hydrating >=20-24h post-Thu Gym 2. Zero strides, zero closing kick — walk if HR >150."
     },
     {
       "day": "Sat",
-      "discipline": "run",
-      "duration_min": 32,
-      "target_pace": "7:05-7:25/km",
-      "target_zone": "Strictly Easy (<150 bpm) + 4x15s",
-      "purpose": "Easy Single: 4.5 km shakeout + 4x15s strides",
-      "notes": "Keep Saturday strictly single easy (NO double, NO fast treadmill finish!)."
+      "discipline": "strength",
+      "duration_min": 55,
+      "target_pace": null,
+      "target_zone": "RPE 7 (2-3 RIR, R shoulder guardrails)",
+      "purpose": "Gym 3 (Back/Arms, shifted from Fri — ZERO leg impact)",
+      "notes": "Legs stay 100% off impact ~44-48h before Sun long run! R shoulder ~90%: 5m warmup, NO dead-hang stretch on pulldown, cable row, laterals, face pulls, standing/cable curls (swap 45d incline if behind-torso tug), hammer curls, leg raises (captain's chair/lying if hang tugs). Stop at >=2/10 pinch."
     },
     {
       "day": "Sun",
@@ -99,14 +90,14 @@
       "target_pace": "6:45-7:10/km",
       "target_zone": "Z2 Fueled (<156 bpm, 1L Vest)",
       "purpose": "Long Anchor: 11.5 km dirt/gravel (1L vest test)",
-      "notes": "Test full Jawai kit: 1L water setup, phone, whistle, firmer New Balance shoes + 1 gel @ Km 7 + Electral."
+      "notes": "Test full Jawai kit: 1L water setup, phone, whistle, firmer New Balance shoes + 1 gel @ Km 7 + Electral. Stress/RHR gate: trim to 8-9 km easy if RHR >=59-60 Sat/Sun AM."
     }
   ],
   "weekly_targets": {
-    "run_min": 198,
+    "run_min": 203,
     "run_km": 28,
     "swim_sessions": 0,
-    "bike_min": 75,
+    "bike_min": 49,
     "strength_sessions": 3,
     "hard_sessions_max": 0
   }
