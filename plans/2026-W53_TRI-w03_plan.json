@@ -35,17 +35,17 @@
       "duration_min": 43,
       "target_pace": "7:05-7:25/km",
       "target_zone": "Strictly Easy (<150-152 bpm)",
-      "purpose": "AM Run 2 (6.0 km strictly aerobic)",
-      "notes": "Zero closing kick! Hold easy conversational rhythm (155+ spm) >=8h clear of PM leg armor."
+      "purpose": "PM Run 2 (6.15 km) — Friend stop + hard finish",
+      "notes": "DONE (Track 1798635565, 18:29-19:25 PM, 20-21C): 6.15 km in 44:55 mov (55:52 elap), avg HR 163/max 195, Ana TE 2.7, Load 159, RPE 2, VO2max 59, LTHR 186 (6:30/km), 171s (6.4%) Z6 185-203 bpm. 11.3m gap @ 2.58 km (20:25->31:41) was meeting best friend (HR 170->105). Pre-stop 7:35/km @ 157 bpm vs post-stop 6:42/km @ 169 bpm (Km 5 6:15/km HR 182, last 230m 5:30/km HR 193/max 195; last 4:41 @ 5:47/km avg 187.8 bpm). Unplanned hard finish."
     },
     {
       "day": "Wed",
       "discipline": "strength",
-      "duration_min": 55,
+      "duration_min": 0,
       "target_pace": null,
-      "target_zone": "RPE 7 (2-3 RIR, zero failure)",
-      "purpose": "PM Gym 2 (Trail Armor): Ankle, Quad, Ham & Calf",
-      "notes": "~86h clear before Sun 11.5k! Leg press, 3s-ecc leg curl, DB RDL (keep mod weight if R shoulder tugs), split squat/3s step-downs, straight+seated calves, banded ankle inv/ev + clock balance, Pallof + deadbug/plank (skip Ab Wheel if overhead tug)."
+      "target_zone": "skipped (sleep priority)",
+      "purpose": "PM Gym 2 (Trail Armor) — MOVED to Thu 31 Dec PM",
+      "notes": "Skipped Wed to sleep in (468m / 7h48m sleep, 00:55->08:44, score 82, RHR 59). Shifted to Thu 31 Dec PM."
     },
     {
       "day": "Thu",
@@ -53,17 +53,26 @@
       "duration_min": 35,
       "target_pace": null,
       "target_zone": "Zone 1-2 (<138 bpm, winter swap)",
-      "purpose": "Easy Bike Flush #1 (Rajkot winter swim swap)",
-      "notes": "Unheated outdoor pools deferred in 9-10C mornings. Optional full rest if NYE evening runs late."
+      "purpose": "AM Bike Flush #1 (Rajkot winter swim swap)",
+      "notes": "DONE (Track 1798683558, 07:49-08:38 AM, 14.8C/43% RH): 18.83 km in 49:22 (22.88 km/h, +32m), avg HR 150/max 165, 60.1% >150 bpm, Load 100, RPE 1. +18 bpm & 2.2x Load vs Thu 24 Dec (21.8 km, 21.77 km/h, HR 132, Load 45) — confirms elevated fatigue/recovery debt (403 Load Tue-Thu AM, RHR 59). H1 23.76 km/h @ 155.5 -> H2 22.58 @ 148.8 (EF flat -0.7%, real physiological HR, not drift)."
+    },
+    {
+      "day": "Thu",
+      "discipline": "strength",
+      "duration_min": 50,
+      "target_pace": null,
+      "target_zone": "Dialed back: 2 sets @ 3 RIR, zero failure",
+      "purpose": "PM Gym 2 (Trail Armor, shifted from Wed)",
+      "notes": "Cover Wed Gym 2 >=7-8h after AM ride (2 sets/exercise, 3 RIR, zero failure). Skip Ab Wheel if R shoulder tugs; keep DB RDL moderate."
     },
     {
       "day": "Fri",
       "discipline": "bike",
-      "duration_min": 40,
+      "duration_min": 0,
       "target_pace": null,
-      "target_zone": "Zone 2 (<142 bpm, winter swap)",
-      "purpose": "AM Bike Flush #2 (Rajkot winter swim swap)",
-      "notes": "Smooth low-impact Z2 burn on Montra or stationary bike."
+      "target_zone": "SCRATCHED/OPTIONAL (absorb 403 Load)",
+      "purpose": "AM Bike #2 — SCRATCHED (covered by Thu 49m / Load 100)",
+      "notes": "Drop Fri AM ride so Tue-Thu AM 403 Load + RHR 59 recover cleanly ahead of Fri PM Gym 3 & Sun 11.5k vest shakedown."
     },
     {
       "day": "Fri",
