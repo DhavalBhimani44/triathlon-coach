@@ -406,7 +406,7 @@ def main() -> None:
             ],
         },
         "tripwires": [
-            {"name": "Fatigue / Elevated HR", "status": "RHR 59 · 403 Load", "pill": "neg", "detail": "Thu AM ride +18 bpm (150 vs 132, Load 100) 12.5h post-Wed 195 bpm kick. Fri AM bike SCRATCHED; dial Thu Gym 2 to 2 sets @ 3 RIR."},
+            {"name": "Stress + Fatigue", "status": "RHR 59 · 403 Load", "pill": "neg", "detail": "2-3d life stress + 403 Load -> Thu ride +18 bpm (150 vs 132). Fri AM bike SCRATCHED; dial Thu Gym 2 (or skip); gate Sun 8-9k if RHR >=59."},
             {"name": "Jawai 25K (31 Jan)", "status": "SUB-2:30 LOCKED", "pill": "pos", "detail": "W53: 28 km + Sun 11.5k 1L vest shakedown. Wear firmer NB shoes + cold-air buff (9-10C AM)."},
             {"name": "Calves & Left ATFL", "status": "100% Fit (Brick PR)", "pill": "pos", "detail": "Cleared 34.33k bike + 8.38k run (5:27/4:44 finish) w/ zero cramps/pain; keep Wed Gym 2 armor."},
             {"name": "Right Shoulder & Swim", "status": "~90% · Mild Strain", "pill": "warn", "detail": "29 Dec stone-throw tweak (OPEN). 5m warmup, skip Ab Wheel/dead-hang/45d curls if tug; 2-3 RIR. Swim deferred in winter."},

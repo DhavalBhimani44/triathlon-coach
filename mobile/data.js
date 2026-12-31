@@ -1128,10 +1128,10 @@ window.COACH_DATA = {
   },
   "tripwires": [
     {
-      "name": "Fatigue / Elevated HR",
+      "name": "Stress + Fatigue",
       "status": "RHR 59 \u00b7 403 Load",
       "pill": "neg",
-      "detail": "Thu AM ride +18 bpm (150 vs 132, Load 100) 12.5h post-Wed 195 bpm kick. Fri AM bike SCRATCHED; dial Thu Gym 2 to 2 sets @ 3 RIR."
+      "detail": "2-3d life stress + 403 Load -> Thu ride +18 bpm (150 vs 132). Fri AM bike SCRATCHED; dial Thu Gym 2 (or skip); gate Sun 8-9k if RHR >=59."
     },
     {
       "name": "Jawai 25K (31 Jan)",
