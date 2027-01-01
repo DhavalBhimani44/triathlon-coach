@@ -173,7 +173,7 @@ def main() -> None:
     )
 
     dataset = {
-        "syncedAsOf": "2026-12-31",
+        "syncedAsOf": "2027-01-01",
         "athlete": {
             "name": "Dhaval",
             "age": 22,
@@ -193,11 +193,11 @@ def main() -> None:
             "maxHrObserved": athlete.get("hr_max_observed", 200),
             "proteinFloorG": athlete.get("protein_floor_g", 150),
             "latestSleep": {
-                "date": "2026-12-30",
-                "durationLabel": "7h 48m",
-                "window": "00:55 -> 08:44",
-                "score": 82,
-                "rhrBpm": 59,
+                "date": "2027-01-01",
+                "durationLabel": "7h 49m",
+                "window": "00:53 -> 09:13",
+                "score": 79,
+                "rhrBpm": 61,
             },
         },
         "vo2maxHistory": vo2_hist,
@@ -406,7 +406,7 @@ def main() -> None:
             ],
         },
         "tripwires": [
-            {"name": "Stress + Fatigue", "status": "RHR 59 · NYE Swap", "pill": "neg", "detail": "2-3d stress + low HRV + 403 Load. Thu Gym 2 (2 sets 3 RIR) -> Fri PM 35m easy run -> Sat Gym 3 -> Sun 11.5k (8-9k if RHR >=59)."},
+            {"name": "RHR >=60 x2 TRIPWIRE", "status": "65 -> 61 bpm · REST", "pill": "neg", "detail": "57->59->65->61 + 424 Load + 2-3d stress + 7 wakes. Full rest Fri (opt 25m <148), gate Sat RHR <59, Sun default 8-9k."},
             {"name": "Jawai 25K (31 Jan)", "status": "SUB-2:30 LOCKED", "pill": "pos", "detail": "W53: 28 km + Sun 11.5k 1L vest shakedown. Wear firmer NB shoes + cold-air buff (9-10C AM)."},
             {"name": "Calves & Left ATFL", "status": "100% Fit (Brick PR)", "pill": "pos", "detail": "Cleared 34.33k bike + 8.38k run (5:27/4:44 finish) w/ zero cramps/pain; keep Wed Gym 2 armor."},
             {"name": "Right Shoulder & Swim", "status": "~90% · Mild Strain", "pill": "warn", "detail": "29 Dec stone-throw tweak (OPEN). 5m warmup, skip Ab Wheel/dead-hang/45d curls if tug; 2-3 RIR. Swim deferred in winter."},

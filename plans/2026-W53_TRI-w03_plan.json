@@ -63,34 +63,34 @@
       "target_pace": null,
       "target_zone": "Dialed back: 2 sets @ 3 RIR, zero failure",
       "purpose": "PM Gym 2 (Trail Armor, shifted from Wed)",
-      "notes": "Confirmed intact (Thu 31 Dec PM, >=7-8h after AM ride). Keep 2 crisp sets/exercise, 3 RIR, zero failure. Skip Ab Wheel if R shoulder tugs; keep DB RDL moderate."
+      "notes": "DONE (Track 1798724376, 19:09-20:06 PM): 56:43, 11 sets, avg HR 111/max 160, 408 kcal, Load 21, RPE 3. (Thu 31 Dec sleep synced: 5h51m, 00:56->06:56, score 62, RHR SPIKED TO 65 bpm!)"
     },
     {
       "day": "Fri",
       "discipline": "run",
-      "duration_min": 35,
-      "target_pace": "7:15-7:45/km",
-      "target_zone": "Strictly Easy (<150 bpm, NO strides/kick)",
-      "purpose": "PM Run 3 (35 min / ~4.5-5.0 km easy — shifted from Sat)",
-      "notes": "NYE swap: skip Fri bike (covered by Thu 49m / Load 100) + shift Sat run here. Run LATE AFTERNOON/EVENING (NOT early AM!) after sleeping in & hydrating >=20-24h post-Thu Gym 2. Zero strides, zero closing kick — walk if HR >150."
+      "duration_min": 0,
+      "target_pace": "7:30-8:00/km (only if run)",
+      "target_zone": "REST RECOMMENDED (RHR 65->61 tripwire)",
+      "purpose": "REST RECOMMENDED (or optional 25-30m / 3.5-4k walk-jog <145-148 bpm)",
+      "notes": "RHR >=60 x2 TRIPWIRE FIRED (57->59->65->61; Fri sleep 7h49m, 31m awake/7 wakes, 599 steps by 16:30, 424 Load Tue-Thu). Best call: FULL REST + 20-30m sunset walk (24C, 18:00) + lights out <=23:30. Only run 25-30m easy if 100% fresh & throat/fever clean."
     },
     {
       "day": "Sat",
       "discipline": "strength",
       "duration_min": 55,
       "target_pace": null,
-      "target_zone": "RPE 7 (2-3 RIR, R shoulder guardrails)",
+      "target_zone": "RPE 7 (2-3 RIR, gate RHR <59)",
       "purpose": "Gym 3 (Back/Arms, shifted from Fri — ZERO leg impact)",
-      "notes": "Legs stay 100% off impact ~44-48h before Sun long run! R shoulder ~90%: 5m warmup, NO dead-hang stretch on pulldown, cable row, laterals, face pulls, standing/cable curls (swap 45d incline if behind-torso tug), hammer curls, leg raises (captain's chair/lying if hang tugs). Stop at >=2/10 pinch."
+      "notes": "Gate: proceed if Sat AM RHR <59 & no cold signs. R shoulder ~90%: 5m warmup, NO dead-hang stretch on pulldown, cable row, laterals, face pulls, standing/cable curls (swap 45d incline if behind-torso tug), hammer curls, leg raises (captain's chair/lying if hang tugs). Stop at >=2/10 pinch."
     },
     {
       "day": "Sun",
       "discipline": "run",
-      "duration_min": 80,
-      "target_pace": "6:45-7:10/km",
-      "target_zone": "Z2 Fueled (<156 bpm, 1L Vest)",
-      "purpose": "Long Anchor: 11.5 km dirt/gravel (1L vest test)",
-      "notes": "Test full Jawai kit: 1L water setup, phone, whistle, firmer New Balance shoes + 1 gel @ Km 7 + Electral. Stress/RHR gate: trim to 8-9 km easy if RHR >=59-60 Sat/Sun AM."
+      "duration_min": 65,
+      "target_pace": "6:55-7:20/km",
+      "target_zone": "Z2 Fueled (<152-155 bpm, 1L Vest)",
+      "purpose": "Long Anchor: 8-9 km (11.5k ONLY if RHR <=58 Sat+Sun)",
+      "notes": "RHR >=60 x2 tripwire active: default downshift to 8-9 km 1L vest shakedown (phone, whistle, firmer NB shoes, 1 gel @ Km 6-7 + Electral). Full 11.5 km only if Sat & Sun AM RHR return <=58."
     }
   ],
   "weekly_targets": {

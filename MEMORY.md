@@ -3,7 +3,7 @@
 > Long-term athlete file. Read first, every session. Latest explicit info from Dhaval wins.
 > Operating rules (incl. the strict Strava/Zepp rule) live in `CLAUDE.md`.
 
-**Last updated:** 2026-12-31 (**`W53` `Tue–Thu AM = 403 Load`!** `Wed 30 Dec` PM `6.15 km` [`Track 1798635565`, `11.3m` friend stop, post-stop `6:42→5:30/km`, `max 195`, `Load 159`, `VO2max 59`, `LTHR 186 / 6:30/km`, `40` runs] + `Thu 31 Dec` AM `18.83 km` ride [`Track 1798683558`, `49:22`, `22.88 km/h`, `avg HR 150/165`, `Load 100` — **`+18 bpm` vs `24 Dec`**, **RHR `57→59`**]; `Gym 2` shifted to `Thu PM` [`2` sets `3 RIR`], **`Fri AM Bike #2` SCRATCHED**.)
+**Last updated:** 2027-01-01 (**`RHR ≥60 ×2` TRIPWIRE FIRED (`57→59→65→61`)!** `Thu 31 Dec` `Gym 2` DONE [`Track 1798724376`, `56:43`, `Load 21`, `RPE 3`, `5h 51m` sleep, **`RHR 65`**] = `424` Load `Tue–Thu`; `Fri 1 Jan` sleep `7h 49m` [`31m` awake / `7` wakes], **`RHR 61`** → recommended full rest today + `Sun` default `8–9 km` unless `RHR ≤58`.)
 
 > **Live reference values (source of truth = `config/athlete.json`):**
 > LTHR **186** (`2026-12-30` live endpoint **`6:30/km` / `390 s`**; VO2max **59**, all-time watch high held across `40` runs).
